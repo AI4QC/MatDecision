@@ -28,7 +28,7 @@ pre code{background:none;padding:0;font-size:inherit}blockquote{margin:15px 0;pa
 .workflow{margin:23px 0}.workflow svg{display:block;width:100%;height:auto}.workflow figcaption{font-size:12px;text-align:center;color:var(--muted);margin-top:8px}
 .refs{font-size:12px;line-height:1.75}.refs li{margin-bottom:12px}.print-toc{display:none}
 @media(max-width:1000px){.layout{display:block;padding:16px}aside{position:static;max-height:none;padding:8px 6px 18px}aside .toc{display:none}.brand{margin-bottom:3px}.actions{margin-top:9px}main{padding:30px 22px}h1{font-size:25px}h2{font-size:21px}table{font-size:11px}}
-@page{size:A4;margin:17mm 17mm 18mm;@top-left{content:"MATDECISION  /  研究计划";font-family:"Noto Sans CJK SC",sans-serif;font-size:8pt;color:#71818a}@bottom-left{content:"2026-09-29 · 计划阶段，尚未开展训练";font-family:"Noto Sans CJK SC",sans-serif;font-size:8pt;color:#71818a}@bottom-right{content:counter(page) " / " counter(pages);font-size:8pt;color:#71818a}}
+@page{size:A4;margin:17mm 17mm 18mm;@top-left{content:"MATDECISION  /  研究计划";font-family:"Noto Sans CJK SC",sans-serif;font-size:8pt;color:#71818a}@bottom-left{content:"2026-09-30 · 计划阶段，尚未开展训练";font-family:"Noto Sans CJK SC",sans-serif;font-size:8pt;color:#71818a}@bottom-right{content:counter(page) " / " counter(pages);font-size:8pt;color:#71818a}}
 @page:first{@top-left{content:none}}
 @media print{
  body{background:white;font-size:9.6pt;line-height:1.65;color:#183340}.layout{display:block;margin:0;padding:0}aside{display:none}main{border:0;border-radius:0;box-shadow:none;padding:0}
@@ -38,11 +38,11 @@ pre code{background:none;padding:0;font-size:inherit}blockquote{margin:15px 0;pa
  table{font-size:8pt;line-height:1.5;margin:4mm 0;break-inside:auto}th,td{padding:2.3mm 2mm}thead{display:table-header-group}tr{break-inside:avoid}
  code{font-size:.84em}pre{font-size:7.8pt;line-height:1.5;padding:3mm;break-inside:avoid}pre code{font-size:inherit}
  .workflow{break-inside:avoid;margin:5mm 0}.workflow figcaption{font-size:8pt}.refs{font-size:8.3pt}.refs li{margin-bottom:3mm;break-inside:avoid}
- .stage-delivery{break-inside:avoid}.refs-heading{break-before:auto;margin-top:8mm}
+ .stage-delivery,.table-block,.compact-table{break-inside:avoid}.refs-heading{break-before:auto;margin-top:8mm}
  a{border:0;color:#126b65}.print-toc{display:block;margin-top:7mm;font-size:9pt}.print-toc p{margin:1.5mm 0}.print-toc a{display:block;padding:1mm 0}.print-toc a::after{content:leader('.') target-counter(attr(href),page)}
 }
 </style></head>
-<body><div class="layout"><aside><div class="brand">MATDECISION</div><div class="meta">研究计划 · 2026.09.29</div>
+<body><div class="layout"><aside><div class="brand">MATDECISION</div><div class="meta">研究计划 · 2026.09.30</div>
 <div class="toc">
 <ul>
 <li><a href="#一背景从结构性质学习走向结构与任务语义协同的材料预测">一、背景：从结构—性质学习走向结构与任务语义协同的材料预测</a></li>
@@ -71,11 +71,11 @@ pre code{background:none;padding:0;font-size:inherit}blockquote{margin:15px 0;pa
 </div>
 <div class="actions"><button onclick="window.print()">打印 / 保存 PDF</button><a class="file-link" href="2026-09-29-crystal-decision-models.zh-CN.pdf">PDF 文件</a><a class="file-link" href="2026-09-29-crystal-decision-models.zh-CN.md">Markdown</a></div></aside>
 <main><header class="hero"><p class="eyebrow">材料性质 · 概率决策 · 单卡适配</p><h1>面向自有材料数据的 GNN＋决策模型：高效性质分类与可靠不确定性研究计划</h1>
-<p class="meta">研究设计与实施计划 · 2026 年 9 月 29 日</p><div class="tags"><span class="tag">RTX 4090 · 24GB</span><span class="tag">先纯模型，再 GNN 融合</span><span class="tag">准确 · 快速 · 概率可信</span></div></header>
+<p class="meta">研究设计与实施计划 · 2026 年 9 月 30 日修订</p><div class="tags"><span class="tag">RTX 4090 · 24GB</span><span class="tag">先纯模型，再 GNN 融合</span><span class="tag">准确 · 快速 · 概率可信</span></div></header>
 <p><strong>研究目标：</strong> 面向用户自己的材料数据，研究能在 RTX 4090 24GB 上低成本适配的 GNN＋决策模型，争取同时实现准确分类、快速推理和可靠的不确定性输出。先测纯决策模型以建立独立基线，再验证几何融合的增量价值，并扩展至 Matbench 和 JARVIS 多性质任务。</p>
 <p><strong>技术路线：</strong> 第一阶段仅将组成／结构描述、性质问题和候选类别输入决策模型，完成零样本、监督微调及概率评测，不接入 GNN。形成独立结果后，再建立 GNN 基准，依次研究隐藏向量拼接和图 token 融合；中间层交叉注意力由前阶段证据决定。各阶段共享数据契约、划分与校准流程。</p>
-<p><strong>实施工具：</strong> Python、PyTorch、与固定模型 revision 兼容的 Transformers／PEFT、pymatgen、Matbench、JARVIS 数据解析、scikit-learn／LightGBM，以及通过适配器复用的 CGTNet 或 ALIGNN。</p>
-<p>日期：2026-09-29。状态：<strong>仓库、文档与数据已准备，尚未实施训练</strong>。数据清单、校验／恢复脚本、文档导出工具和 GNN 参考源码已纳入仓库；下文模型训练、融合和正式评测入口仍是待实现接口。本文所有文件路径均相对于仓库根目录，不依赖项目外的数据目录。</p>
+<p><strong>实施工具：</strong> Python、PyTorch、与固定模型 revision 兼容的 Transformers／PEFT、pymatgen、Matbench、JARVIS 数据解析、scikit-learn／LightGBM；GNN 对照固定为 CGCNN、ALIGNN、CGTNet-R 和 AtomNet，后续性质对照另见 4.2 节。</p>
+<p>初稿：2026-09-29；更新：2026-09-30。状态：<strong>仓库、文档与数据已准备，尚未实施训练</strong>。本次补充明确的 GNN 对照、Matbench 官方逐任务 SOTA 表与 JARVIS 公开成绩表。数据清单、校验／恢复脚本、文档导出工具和 GNN 参考源码已纳入仓库；下文模型训练、融合和正式评测入口仍是待实现接口。本文所有文件路径均相对于仓库根目录，不依赖项目外的数据目录。</p>
 <p>配套材料：<a href="../research/2026-09-29-decision-models-crystal-feasibility.zh-CN.md">模型与硬件调研</a>、<a href="../research/2026-09-29-matterchat-reading-notes.zh-CN.md">MatterChat 全文阅读与本项目论述</a>、<a href="../research/evidence/2026-09-29/local_data_audit.json">本地数据审计</a>、<a href="../research/evidence/2026-09-29/model_revisions.json">模型身份快照</a>。</p>
 <div class="print-toc"><strong>阅读顺序</strong><p><a href="#一背景从结构性质学习走向结构与任务语义协同的材料预测">一、背景：从结构—性质学习走向结构与任务语义协同的材料预测</a></p><p><a href="#二当前问题如何将多模态预测优势转化为可负担可信的材料决策">二、当前问题：如何将多模态预测优势转化为可负担、可信的材料决策</a></p><p><a href="#三我们打算试的方案先纯决策再几何融合最后检验筛选价值">三、我们打算试的方案：先纯决策，再几何融合，最后检验筛选价值</a></p><p><a href="#四实验与实施细节">四、实验与实施细节</a></p><p><a href="#五参考文献与官方资源">五、参考文献与官方资源</a></p></div><h2 id="一背景从结构性质学习走向结构与任务语义协同的材料预测">一、背景：从结构—性质学习走向结构与任务语义协同的材料预测</h2>
 <p>材料性质预测连接原子结构与材料功能，是计算筛选和材料发现的重要环节。CGCNN、ALIGNN 等图神经网络通过原子连接及局部几何学习结构—性质关系；Matbench 和 JARVIS 则提供了电子、力学、光学等多类性质的数据基础。这些进展使材料预测从单一任务的模型开发，逐步走向覆盖多种性质、支持不同研究需求的建模体系。有关方法和数据来源见文末 [1–4]。</p>
@@ -139,7 +139,7 @@ pre code{background:none;padding:0;font-size:inherit}blockquote{margin:15px 0;pa
 <figcaption>先建立纯模型的能力与成本边界，再判断几何融合是否值得。</figcaption></figure>
 <p>阶段 A 必须独立交付精度、原始／校准概率、训练 GPU 小时、推理延迟和峰值显存表。无论结果好坏都保留该结论，避免只有融合后才知道基础决策模型是否有效。</p>
 <p><strong>阶段 B：在纯模型基线完成后研究 GNN 融合。</strong> 先建立独立 GNN，再做 <strong>图／文本隐藏向量拼接 F1</strong>，随后做 <strong>图 token 融合 F2</strong>，使决策模型直接读取结构表示。中间层交叉注意力 F3 作为有证据后再开展的扩展。</p>
-<p>决策主线选 THIS/THAT 约 1.88B，Laya／Kev 小模型作效率对照。阶段 A 使用纯模型监督微调；阶段 B 才引入 CGTNet／ALIGNN，并采用“本折 GNN→连接器对齐→BF16 LoRA”的训练顺序。两阶段均按 24GB 显存预算开展。</p>
+<p>决策主线选 THIS/THAT 约 1.88B，Laya／Kev 小模型作效率对照。阶段 A 使用纯模型监督微调；阶段 B 建立 CGCNN、ALIGNN、CGTNet-R 基准，正式结果补充 AtomNet 强对照。融合先使用 CGTNet-R，再以 ALIGNN 检验能否迁移到另一种图编码器，采用“本折 GNN→连接器对齐→BF16 LoRA”的训练顺序。两阶段均按 24GB 显存预算开展。</p>
 <h3 id="32-将概率作为核心研究对象">3.2 将概率作为核心研究对象</h3>
 <p>分类输出为 <code>p_k=P(y=k|structure, task)</code>，并可计算 <code>1−max(p)</code> 与预测熵 <code>−Σ p_k log p_k</code>，作为需要验证的不确定性分数。我们将分别报告：</p>
 <ul>
@@ -151,7 +151,7 @@ pre code{background:none;padding:0;font-size:inherit}blockquote{margin:15px 0;pa
 </ul>
 <p>这可以发展成“面向材料筛选的概率决策模型”，但在取得证据前不称为已经解决不确定性。若目标是连续带隙或形成能，应另外建立条件分布／回归区间；分档 softmax 的熵不能直接解释成以 eV 为单位的误差条。</p>
 <h3 id="33-预设假说与对照">3.3 预设假说与对照</h3>
-<table>
+<table class="compact-table">
 <thead>
 <tr>
 <th>假说</th>
@@ -212,13 +212,13 @@ pre code{background:none;padding:0;font-size:inherit}blockquote{margin:15px 0;pa
 <p>最后，在同一模型配置上联合报告精度、校准、错误识别、拒判覆盖、训练成本和推理成本，并回答一个材料研究者关心的问题：给定筛选预算和漏筛容忍度，是否能保留更多有价值的候选，或减少后续验证需求？若只有部分指标改善，应据实给出适用条件。若上述证据共同成立，研究贡献将是一个经验证的材料概率决策方法，而不仅是一组独立的性能数字。</p>
 <h2 id="四实验与实施细节">四、实验与实施细节</h2>
 <h3 id="41-数据与任务分期">4.1 数据与任务分期</h3>
-<h4 id="第一批三个有本地证据的结构分类任务">第一批：三个有本地证据的结构分类任务</h4>
-<table>
+<h4 id="第一批三个可直接对标公开记录的结构分类任务">第一批：三个可直接对标公开记录的结构分类任务</h4>
+<table class="compact-table">
 <thead>
 <tr>
 <th>任务 ID</th>
 <th>目标</th>
-<th>本地规模／分布</th>
+<th>规模／划分</th>
 <th>协议</th>
 </tr>
 </thead>
@@ -229,6 +229,32 @@ pre code{background:none;padding:0;font-size:inherit}blockquote{margin:15px 0;pa
 <td>106,113；正类 46,151，负类 59,962</td>
 <td>官方固定五折，主指标 ROC-AUC</td>
 </tr>
+<tr>
+<td><code>jv_opt_gap_official</code></td>
+<td>JARVIS OPT 官方金属／非金属二分类</td>
+<td>55,713；train/val/test=44,569/5,572/5,572</td>
+<td>官方 ID、标签与划分，主指标 ACC</td>
+</tr>
+<tr>
+<td><code>jv_mbj_gap_official</code></td>
+<td>JARVIS MBJ 官方金属／非金属二分类</td>
+<td>18,167；train/val/test=14,535/1,817/1,815</td>
+<td>官方 ID、标签与划分，主指标 ACC</td>
+</tr>
+</tbody>
+</table>
+<p>JARVIS 数量与划分已逐项读取官方 benchmark JSON，版本和哈希见 <a href="../research/evidence/2026-09-30/gnn_benchmark_records.json">公开成绩快照</a>。实施时导入官方标签与结构版本，保留官方测试 ID；不能用 2025 大快照重新计算的标签替换历史基准。这样第一批结果可以直接与 4.2 节中的官方分类记录比较。</p>
+<h4 id="紧随其后的自有数据扩展">紧随其后的自有数据扩展</h4>
+<table class="compact-table">
+<thead>
+<tr>
+<th>任务 ID</th>
+<th>目标</th>
+<th>本地规模／分布</th>
+<th>协议</th>
+</tr>
+</thead>
+<tbody>
 <tr>
 <td><code>jv_opt_gap_zero</code></td>
 <td>optB88-vdW 零带隙／非零带隙</td>
@@ -351,8 +377,307 @@ data/manifest.json
 <p>依次考虑低凸包距离筛选、弹性分档、SLME 筛选、净磁矩阈值，再考虑有足够标签的其他性质。每个任务先审查单位、计算方法、异常值、样本数及类别比例。不能从总磁矩推断完整磁序，不能把空值当作负类。</p>
 <p>Matbench Discovery/WBM 单列第三阶段，可用于稳定性发现；采用其独立基准约定，不与 Matbench v0.1 混用。所需的五个 WBM／MP 快照已保存在 <code>data/raw/matbench_discovery/</code>，具体版本与哈希见数据清单。</p>
 <h3 id="42-模型与融合矩阵">4.2 模型与融合矩阵</h3>
-<h4 id="必须建立的对照">必须建立的对照</h4>
+<h4 id="明确要比较的-gnn">明确要比较的 GNN</h4>
+<p><strong>公开精度直接采用 Matbench 官方榜单与 JARVIS 文献记录，作为已有可靠基准。</strong> 本地实验集中回答新增分类任务、单卡成本、概率校准和融合增益，不以重跑全部历史模型作为研究启动条件。对照模型及其用途固定如下。</p>
+<table class="compact-table">
+<thead>
+<tr>
+<th>模型</th>
+<th>为什么选择它</th>
+<th>本项目的对照安排</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>CGCNN v2019</strong></td>
+<td>Matbench <code>mp_is_metal</code> 官方榜首；经典晶体图模型</td>
+<td>B2a：第一批三个分类任务，实测精度、概率和 4090 成本</td>
+</tr>
+<tr>
+<td><strong>ALIGNN</strong></td>
+<td>显式键角／线图；JARVIS 官方分类记录；已有图文融合先例</td>
+<td>B2b：同一批任务；第二个融合骨干；温度缩放与集成的主对照</td>
+</tr>
+<tr>
+<td><strong>CGTNet-R</strong></td>
+<td>仓库已有参考实现，便于提取节点／图表示</td>
+<td>B2c：独立分类器与 F1/F2 共用同一编码器，定位融合增益；公开 SOTA 表不为它预填成绩</td>
+</tr>
+<tr>
+<td><strong>AtomNet（Simply）</strong></td>
+<td>2026 年强 GNN 文献基准；作者报告使用 RTX 4090 24GB 训练</td>
+<td>B2d：阶段 B 正式结果的强对照，使用同一分类头接口与数据划分；其回归文献成绩见下表</td>
+</tr>
+<tr>
+<td><strong>coGN／coNGN、MEGNet</strong></td>
+<td>Matbench 多个结构回归任务的官方领先模型</td>
+<td>后续性质精度采用榜单记录；扩展到带隙／形成能时优先本地运行 coGN，弹性与声子分别对照 coNGN、MEGNet</td>
+</tr>
+<tr>
+<td><strong>Matformer、PotNet、i/eComFormer</strong></td>
+<td>周期图 Transformer、长程势信息与几何完整表示等代表路线</td>
+<td>JARVIS 文献精度横向对照；需要新增分类／效率指标时再运行相应实现</td>
+</tr>
+<tr>
+<td><strong>MGT</strong></td>
+<td>2026 年多视角几何 Transformer，带自监督预训练</td>
+<td>文献强参照；单列预训练设置，比较时同时记录预训练与适配成本</td>
+</tr>
+</tbody>
+</table>
+<p>首轮先运行 B2a–c；正式融合结论包含 B2d，避免只与较早的 GNN 比较。每个融合模型都与<strong>相同图骨干的独立分类器</strong>比较；CGTNet-R 的改进不能用另一个较弱图骨干来代替对照。AtomNet 的 4090 训练记录来自其原论文，具体显存、训练时间和分类性能仍由本项目测量。[28]</p>
+<h4 id="matbench-官方-sota逐任务榜单快照">Matbench 官方 SOTA：逐任务榜单快照</h4>
+<p>下表采用 <strong>2026-09-30 读取的官方 Individual Task Leaderboard</strong>，覆盖已收录的通用与专用算法，固定到官方仓库 commit <code>936176db18ca4cd7b38cbd957c017a5bac770c6b</code>。分类为 ROC-AUC（越高越好），回归为 MAE（越低越好）；数值为官方五折均值。任务名省略 <code>matbench_</code>。来源：<a href="https://github.com/materialsproject/matbench/tree/936176db18ca4cd7b38cbd957c017a5bac770c6b/docs_src/Leaderboards%20Per-Task">官方逐任务榜目录</a>、<a href="../research/evidence/2026-09-30/matbench_official_best.csv">逐条来源与标准差</a>。[25]</p>
 <table>
+<thead>
+<tr>
+<th>任务</th>
+<th>官方已收录最佳模型</th>
+<th>模型类型</th>
+<th>指标／单位</th>
+<th style="text-align: right;">最佳记录</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>mp_is_metal</code></td>
+<td>CGCNN v2019</td>
+<td>GNN</td>
+<td>ROC-AUC ↑</td>
+<td style="text-align: right;"><strong>0.9520</strong></td>
+</tr>
+<tr>
+<td><code>expt_is_metal</code></td>
+<td>Darwin</td>
+<td>语言模型</td>
+<td>ROC-AUC ↑</td>
+<td style="text-align: right;"><strong>0.9598</strong></td>
+</tr>
+<tr>
+<td><code>glass</code></td>
+<td>MODNet v0.1.12</td>
+<td>描述符神经网络</td>
+<td>ROC-AUC ↑</td>
+<td style="text-align: right;"><strong>0.9603</strong></td>
+</tr>
+<tr>
+<td><code>mp_gap</code></td>
+<td>coGN</td>
+<td>GNN</td>
+<td>MAE／eV ↓</td>
+<td style="text-align: right;"><strong>0.1559</strong></td>
+</tr>
+<tr>
+<td><code>expt_gap</code></td>
+<td>Darwin</td>
+<td>语言模型</td>
+<td>MAE／eV ↓</td>
+<td style="text-align: right;"><strong>0.2865</strong></td>
+</tr>
+<tr>
+<td><code>log_kvrh</code></td>
+<td>coNGN</td>
+<td>GNN</td>
+<td>MAE／log₁₀(GPa) ↓</td>
+<td style="text-align: right;"><strong>0.0491</strong></td>
+</tr>
+<tr>
+<td><code>log_gvrh</code></td>
+<td>coNGN</td>
+<td>GNN</td>
+<td>MAE／log₁₀(GPa) ↓</td>
+<td style="text-align: right;"><strong>0.0670</strong></td>
+</tr>
+<tr>
+<td><code>dielectric</code></td>
+<td>MODNet v0.1.12</td>
+<td>描述符神经网络</td>
+<td>折射率 MAE／无量纲 ↓</td>
+<td style="text-align: right;"><strong>0.2711</strong></td>
+</tr>
+<tr>
+<td><code>jdft2d</code></td>
+<td>MODNet v0.1.12</td>
+<td>描述符神经网络</td>
+<td>MAE／meV/atom ↓</td>
+<td style="text-align: right;"><strong>33.1918</strong></td>
+</tr>
+<tr>
+<td><code>phonons</code></td>
+<td>MEGNet（kgcnn v2.1.0）</td>
+<td>GNN</td>
+<td>MAE／cm⁻¹ ↓</td>
+<td style="text-align: right;"><strong>28.7606</strong></td>
+</tr>
+<tr>
+<td><code>perovskites</code></td>
+<td>coGN</td>
+<td>GNN</td>
+<td>MAE／eV/unit cell ↓</td>
+<td style="text-align: right;"><strong>0.0269</strong></td>
+</tr>
+<tr>
+<td><code>mp_e_form</code></td>
+<td>coGN</td>
+<td>GNN</td>
+<td>MAE／eV/atom ↓</td>
+<td style="text-align: right;"><strong>0.0170</strong></td>
+</tr>
+<tr>
+<td><code>steels</code></td>
+<td>TPOT-Mat</td>
+<td>自动机器学习</td>
+<td>MAE／MPa ↓</td>
+<td style="text-align: right;"><strong>79.9468</strong></td>
+</tr>
+</tbody>
+</table>
+<p>主页的通用算法汇总表与逐任务榜覆盖范围不同：后者在 <code>expt_is_metal</code>、<code>expt_gap</code>、<code>steels</code> 上分别收录 Darwin、Darwin、TPOT-Mat 的更优记录。这里按逐任务榜填写，保留非 GNN 领先模型作为总体性能目标。<code>mp_is_metal</code> 的主要 GNN 官方记录另为：CGCNN <strong>0.9520 ± 0.0074</strong>、ALIGNN <strong>0.9128 ± 0.0015</strong>、coGN <strong>0.9124 ± 0.0023</strong>；± 表示折间标准差。引用的是官方已收录记录，不将未提交该榜单的论文统称为落后于它。</p>
+<p>官方分类分数按原提交与记分接口引用；本项目另保存连续概率与离散类别，分别报告连续概率 ROC-AUC 和与历史提交一致的记分口径。回归任务在扩展阶段保留对应的数值读出与 MAE，分档分类结果另列。</p>
+<div class="table-block"><h4 id="jarvis-官方分类记录第一批的直接目标">JARVIS 官方分类记录：第一批的直接目标</h4>
+<p>两列均为 <strong>ACC（越高越好）</strong>，直接来自 NIST JARVIS-Leaderboard。OPT 与 MBJ 是两个不同计算方法下的任务；表中总样本数和固定划分已在 4.1 节列出。<a href="https://pages.nist.gov/jarvis_leaderboard/AI/SinglePropertyClass/dft_3d_optb88vdw_bandgap/">OPT 官方页面</a>、<a href="https://pages.nist.gov/jarvis_leaderboard/AI/SinglePropertyClass/dft_3d_mbj_bandgap/">MBJ 官方页面</a>。[26]</p>
+<table class="compact-table">
+<thead>
+<tr>
+<th>模型</th>
+<th>类型</th>
+<th style="text-align: right;">OPT 二分类 ACC</th>
+<th style="text-align: right;">MBJ 二分类 ACC</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ALIGNN（<code>alignn_model</code>）</td>
+<td>GNN</td>
+<td style="text-align: right;"><strong>0.9327</strong></td>
+<td style="text-align: right;"><strong>0.9229</strong></td>
+</tr>
+<tr>
+<td>matminer RF</td>
+<td>描述符＋随机森林</td>
+<td style="text-align: right;">0.9318</td>
+<td style="text-align: right;">0.9328</td>
+</tr>
+<tr>
+<td>matminer XGBoost</td>
+<td>描述符＋梯度提升树</td>
+<td style="text-align: right;"><strong>0.9361</strong></td>
+<td style="text-align: right;"><strong>0.9399</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>保留树模型成绩是为了明确实际竞争目标：融合模型既要与 GNN 比，也要与这些成本较低且已有可靠成绩的分类器比较。2025 大快照上的零带隙分类和 MBJ 四档任务使用独立结果表。</p>
+<h4 id="jarvis-文献记录后续数值性质与强-gnn-对照">JARVIS 文献记录：后续数值性质与强 GNN 对照</h4>
+<p>以下均为 <strong>MAE（越低越好）</strong>。形成能与总能单位为 eV/atom；OPT、MBJ 带隙单位为 eV；凸包距离列沿用原表的 eV 标注。A 指 AtomNet 原论文 Table 1，M 指 MGT Supplementary Table 2；按各行来源保留作者报告的数值，不把不同论文的统计方式合并成一次统一复现。<a href="https://www.nature.com/articles/s41524-026-02131-9/tables/1">A：原表</a>、<a href="https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41467-026-73627-7/MediaObjects/41467_2026_73627_MOESM1_ESM.pdf">M：补充材料，第 5 页</a>。[28,29]</p>
+<table class="compact-table">
+<thead>
+<tr>
+<th>模型</th>
+<th style="text-align: right;">形成能</th>
+<th style="text-align: right;">总能</th>
+<th style="text-align: right;">OPT 带隙</th>
+<th style="text-align: right;">MBJ 带隙</th>
+<th style="text-align: right;">凸包距离</th>
+<th>来源</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CGCNN</td>
+<td style="text-align: right;">0.0630</td>
+<td style="text-align: right;">0.078</td>
+<td style="text-align: right;">0.200</td>
+<td style="text-align: right;">0.41</td>
+<td style="text-align: right;">0.17</td>
+<td>M</td>
+</tr>
+<tr>
+<td>ALIGNN</td>
+<td style="text-align: right;">0.0331</td>
+<td style="text-align: right;">0.037</td>
+<td style="text-align: right;">0.142</td>
+<td style="text-align: right;">0.31</td>
+<td style="text-align: right;">0.076</td>
+<td>M</td>
+</tr>
+<tr>
+<td>Matformer</td>
+<td style="text-align: right;">0.0325</td>
+<td style="text-align: right;">0.035</td>
+<td style="text-align: right;">0.137</td>
+<td style="text-align: right;">0.30</td>
+<td style="text-align: right;">0.064</td>
+<td>A、M</td>
+</tr>
+<tr>
+<td>PotNet</td>
+<td style="text-align: right;">0.0294</td>
+<td style="text-align: right;">0.032</td>
+<td style="text-align: right;">0.127</td>
+<td style="text-align: right;">0.27</td>
+<td style="text-align: right;">0.055</td>
+<td>A、M</td>
+</tr>
+<tr>
+<td>eComFormer</td>
+<td style="text-align: right;">0.0284</td>
+<td style="text-align: right;">0.032</td>
+<td style="text-align: right;">0.124</td>
+<td style="text-align: right;">0.28</td>
+<td style="text-align: right;">0.044</td>
+<td>A</td>
+</tr>
+<tr>
+<td>iComFormer</td>
+<td style="text-align: right;">0.0272</td>
+<td style="text-align: right;">0.0288</td>
+<td style="text-align: right;">0.122</td>
+<td style="text-align: right;">0.26</td>
+<td style="text-align: right;">0.047</td>
+<td>A</td>
+</tr>
+<tr>
+<td>Crystalformer</td>
+<td style="text-align: right;">0.0263</td>
+<td style="text-align: right;">0.0279</td>
+<td style="text-align: right;">0.117</td>
+<td style="text-align: right;">0.242</td>
+<td style="text-align: right;">0.0444</td>
+<td>A</td>
+</tr>
+<tr>
+<td>CartNet</td>
+<td style="text-align: right;">0.0271</td>
+<td style="text-align: right;">0.0266</td>
+<td style="text-align: right;">0.115</td>
+<td style="text-align: right;">0.253</td>
+<td style="text-align: right;">0.0439</td>
+<td>A</td>
+</tr>
+<tr>
+<td>AtomNet（Simply）</td>
+<td style="text-align: right;"><strong>0.0250</strong></td>
+<td style="text-align: right;"><strong>0.0258</strong></td>
+<td style="text-align: right;"><strong>0.107</strong></td>
+<td style="text-align: right;">0.235</td>
+<td style="text-align: right;"><strong>0.0350</strong></td>
+<td>A</td>
+</tr>
+<tr>
+<td>MGT（含自监督预训练）</td>
+<td style="text-align: right;">0.0261</td>
+<td style="text-align: right;">0.0273</td>
+<td style="text-align: right;">0.114</td>
+<td style="text-align: right;"><strong>0.19</strong></td>
+<td style="text-align: right;">0.038</td>
+<td>M</td>
+</tr>
+</tbody>
+</table>
+<p>粗体仅表示这张文献记录表的列最小值。AtomNet 的自身结果为十个种子去掉最大／最小值后的均值；MGT 表 S2 为 seed 123 的记录，其表 S10 另报十种子 MBJ MAE <strong>0.20 ± 0.02 eV</strong>、OPT MAE <strong>0.115 ± 0.005 eV</strong>。这些统计信息随引用一并保留。A 的形成能／OPT／总能 train/val/test 为 44,579/5,572/5,572，MBJ 为 14,538/1,817/1,817；M 表 S6 的训练数分别为 44,578 与 14,537，验证／测试数相同。回归文献划分与上面的官方分类划分各自沿用，按目标任务选择对应记录。</p>
+<p>实施时在公开精度表后增加本项目的 D1、D2、B2a–d、F1、F2 行；单卡耗时、显存、NLL、Brier、ECE 和风险覆盖率另用同机实测表呈现。由此分别回答“准确率是否达到已有水平”和“用户新数据适配是否更快、更可靠”。</p>
+<div class="table-block"><h4 id="必须建立的对照">必须建立的对照</h4>
+<table class="compact-table">
 <thead>
 <tr>
 <th>ID</th>
@@ -372,9 +697,9 @@ data/manifest.json
 <td>廉价特征分类器是否已经足够</td>
 </tr>
 <tr>
-<td>B2</td>
-<td>CGTNet 或 ALIGNN＋普通分类头</td>
-<td>材料几何模型基准</td>
+<td>B2a–d</td>
+<td>CGCNN、ALIGNN、CGTNet-R、AtomNet＋普通分类头</td>
+<td>公开领先分类器、融合骨干与近期强 GNN 的独立预测能力</td>
 </tr>
 <tr>
 <td>B3</td>
@@ -407,7 +732,7 @@ data/manifest.json
 <td>F2 之后的条件扩展</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <p>执行顺序为先完成 <strong>B0/B1/B3＋D1/D2</strong>，形成不含 GNN 的独立结果；随后才开展 <strong>B2＋F1/F2</strong>。另设有限规模的生成式读出效率对照：输出限制为最短合法类别，并记录输出 token 数和解析失败率，避免用冗长解释人为放大速度差。MatterChat 原始训练配置用于说明研究背景，不以完整复现其多节点训练作为本项目起点；若可用权重、数据重叠审计和 24GB 推理适配通过，可追加其直接推理结果。使用不同骨干的比较只能说明整套系统成本，不能单独归因于决策头。</p>
 <p>候选模型范围较大，初筛只跑单种子与固定开发子集；正式实验以 1 个约 2B 决策模型、1 个小决策模型、B0–B3、F1、F2 为核心。NanoJev 与 Kev-4B 留作后续补充，不一次性展开全部组合。Matbench 正式比较的候选家族预先固定；版本、超参数与校准在各外折的内层独立选择，不能因 fold-0 的开发结果接触了其他外折测试标签，就把该选型当作全五折无泄漏的最终选择。</p>
 <h4 id="f1-详细约定">F1 详细约定</h4>
@@ -442,7 +767,7 @@ graph_tokens + question/option embeddings → THIS/THAT backbone
 <p>连续标签可保留辅助回归头，采用每任务训练集尺度归一化的 Huber／MAE；所有模型给予相同辅助标签预算，并专门报告“仅分类”与“分类＋回归”消融。</p>
 <h4 id="不确定性实验输出概率之后还要验证什么">不确定性实验：输出概率之后还要验证什么</h4>
 <p>本项目默认不确定性输出是完整类别分布和由其派生的分数。单模型的高熵可能来自类别重叠、标签噪声、能力不足或分布迁移，无法仅凭这一分布将原因区分。正确性概率也不是单条材料性质的物理测量误差。</p>
-<table>
+<table class="compact-table">
 <thead>
 <tr>
 <th>对照</th>
@@ -495,10 +820,11 @@ graph_tokens + question/option embeddings → THIS/THAT backbone
 <li>对连续性质另比较均值／方差或分位数回归头及保形区间，报告区间覆盖和宽度；不能以离散类别概率直接替代连续不确定性。</li>
 </ol>
 <p>优先验证“单模型概率是否在同等成本下具有竞争力”，并区分这个问题与“是否具有严格的不确定性保证”。</p>
-<h4 id="三种互不混淆的协议">三种互不混淆的协议</h4>
+<h4 id="四种评测协议">四种评测协议</h4>
 <ol>
 <li><strong>官方 Matbench 单任务协议</strong>：每个外折 test ID 完全保留；在官方 train 内划分训练／调参／校准，建议比例 85/10/5。官方 test 不参与特征选择、阈值设定、校准和早停，最后按官方接口产生预测与分数。</li>
-<li><strong>JARVIS 分组协议</strong>：按近重复结构与化学组成关系建立组，目标比例 train/val/cal/test=70/10/10/10，兼顾分层；保存实际组数与各类数。切分先于文本扩写、描述符拟合和表示学习。结构分组可能导致比例偏离，明确报告。</li>
+<li><strong>JARVIS 官方分类协议</strong>：使用官方 benchmark JSON 中的 train/val/test ID 与二分类标签；val 用于模型选择，cal 仅从官方 train 内划出，所有本地模型共享这次划分并报告实际训练数量。官方 test 保持不变，主指标为 ACC，同时记录完整概率指标。公开记录用于直接精度比较，本地新增划分与校准成本单列。</li>
+<li><strong>JARVIS 自有数据分组协议</strong>：用于大快照零带隙分类、MBJ 四档和分布迁移实验。按近重复结构与化学组成关系建立组，目标比例 train/val/cal/test=70/10/10/10，兼顾分层；保存实际组数与各类数。切分先于文本扩写、描述符拟合和表示学习。结构分组可能导致比例偏离，明确报告。</li>
 <li><strong>跨性质／跨库协议</strong>：同一结构跨任务的所有记录必须被联合审计。评估某个 Matbench 外折时，将该折测试结构从所有辅助训练数据中剔除；验证／校准结构也不能以另一性质的监督标签进入训练。联合多任务实验另设全局 group split，不能声称一套混合划分同时等于所有官方五折。</li>
 </ol>
 <p><code>mp_gap</code> 与 <code>mp_is_metal</code> 高度关联，特别防止同一结构的带隙标签泄漏。缺失源 ID 时使用结构匹配；先用组成／粗结构 hash 缩小候选，再用固定容差结构匹配，报告冲突与未匹配条目。</p>
@@ -563,16 +889,16 @@ train:
 <p><strong>已具备：</strong> <code>configs/data/sources.yaml</code>、<code>data/manifest.json</code>、数据副本及 <code>scripts/manage_data.py</code>。<strong>待实现：</strong> <code>configs/tasks/phase1.yaml</code>、<code>src/matdecision/data/audit.py</code>、<code>reports/data_inventory.json</code>。</p>
 <ol>
 <li>从已核实路径建立只读数据清单，记录内容 hash、许可证来源、版本和结构 ID。</li>
-<li>完整检查结构有效性、缺失、边界值、重复、类别计数；拒绝把 <code>na</code> 转成 0。</li>
+<li>完整检查结构有效性、缺失、边界值、重复、类别计数；拒绝把 <code>na</code> 转成 0。为新增 JARVIS 官方任务导入已核实的 benchmark JSON，恢复其对应版本结构并核对 ID；缺失项从对应上游版本补齐。</li>
 <li>固定模型代码 commit、权重 revision、tokenizer、许可及基础模型来源；NanoJev 另记录 checkpoint 子路径。</li>
 <li>将所有后续任务登记为 <code>input_modality</code>、<code>target_kind</code>、<code>units</code>、<code>method</code>、<code>label_transform</code>、<code>metric</code>；组成与结构任务分支明确。</li>
 </ol>
-<p><strong>验收：</strong> 第一批数据数量能重现本轮审计；未通过结构检查的条目有逐 ID 原因。有限数值数量不等于最终可训练数量。</p>
+<p><strong>验收：</strong> Matbench 与本地大快照数量能重现已有审计；JARVIS 官方分类数量与 4.1 节固定划分一致；未通过结构检查的条目有逐 ID 原因。有限数值数量不等于最终可训练数量。</p>
 <h4 id="task-2建立划分与标签契约">Task 2：建立划分与标签契约</h4>
 <p><strong>Create:</strong> <code>src/matdecision/data/splits.py</code>、<code>src/matdecision/data/labels.py</code>、<code>tests/test_split_leakage.py</code>、<code>tests/test_labels.py</code>、<code>artifacts/splits/</code>。</p>
 <ol>
 <li>导入官方 Matbench 五折 ID，生成折内调参与校准划分。</li>
-<li>对 JARVIS 建立分组划分；冻结标签边界和顺序。</li>
+<li>导入 JARVIS 官方分类划分与标签，并在 train 内划出校准集；自有数据扩展另建分组划分，冻结标签边界和顺序。</li>
 <li>写跨任务重叠审计；验证 MP 金属性测试结构不能通过 MP 带隙等辅助标签进入训练。</li>
 <li>对缺失值、分档边界、原子数单位转换和 label mask 写有意义的检查。</li>
 </ol>
@@ -610,10 +936,10 @@ python -m matdecision.train --config configs/experiments/d1_pure_decision.yaml -
 </code></pre>
 <p><strong>验收：</strong> 不依赖 GNN 即可复现纯模型结果，并能回答“是否值得微调、概率是否可靠、4090 是否装得下、实际需要多少时间”。</p>
 <h4 id="task-6建立独立-gnn-基准并完成特征拼接-f1">Task 6：建立独立 GNN 基准并完成特征拼接 F1</h4>
-<p><strong>Create:</strong> <code>src/matdecision/encoders/cgtnet_adapter.py</code>、<code>src/matdecision/models/gnn_classifier.py</code>、<code>src/matdecision/models/late_fusion.py</code>、<code>configs/experiments/f1_concat.yaml</code>、<code>reports/f1_validation.md</code>。</p>
+<p><strong>Create:</strong> <code>src/matdecision/encoders/cgtnet_adapter.py</code>、<code>src/matdecision/encoders/cgcnn_adapter.py</code>、<code>src/matdecision/encoders/alignn_adapter.py</code>、<code>src/matdecision/encoders/atomnet_adapter.py</code>、<code>src/matdecision/models/gnn_classifier.py</code>、<code>src/matdecision/models/late_fusion.py</code>、<code>configs/experiments/f1_concat.yaml</code>、<code>reports/f1_validation.md</code>。</p>
 <p><strong>Read-only reference:</strong> <code>vendor/cgtnet/cgtnet_next/models.py</code>；通过独立适配器接入。来源和文件哈希保存在 <code>vendor/cgtnet/source_manifest.json</code>，参考源码尚未与决策模型集成。</p>
 <ol>
-<li>实现标量节点／图向量适配器，核对 checkpoint、类名与任务条件行为；按相同划分训练 B2，审计预训练数据重叠。</li>
+<li>实现标量节点／图向量适配器，核对 checkpoint、类名与任务条件行为；按相同划分训练 B2a（CGCNN）、B2b（ALIGNN）、B2c（CGTNet-R），正式结果补充 B2d（AtomNet Simply）。公开精度沿用 4.2 节表格，本地训练输出额外的概率、成本和新任务成绩；审计预训练数据重叠。</li>
 <li>验证旋转、周期平移、原子重排与等价超胞下的标量预测／图表示；不使用未经处理的方向相关分量。</li>
 <li>每折分别提取冻结图与纯决策模型 embedding，按材料 ID 对齐；训练归一化／投影／融合头，对照相同容量的 GNN 头。</li>
 <li>加入全局数值描述符融合、MatBERT 融合、移除／错配文本的消融。</li>
@@ -646,9 +972,9 @@ python -m matdecision.train --config configs/experiments/f2_graph_tokens.yaml --
 <h4 id="task-9统一正式评测概率校准与筛选收益">Task 9：统一正式评测、概率校准与筛选收益</h4>
 <p><strong>Create:</strong> <code>src/matdecision/evaluate.py</code>、<code>src/matdecision/calibrate.py</code>、<code>src/matdecision/uncertainty.py</code>、<code>src/matdecision/conformal.py</code>、<code>src/matdecision/benchmark.py</code>、<code>reports/phase1_results.md</code>、<code>artifacts/predictions/</code>。</p>
 <ol>
-<li>补齐 B2/F1/F2 的 Matbench 五折，与 Task 5 已保存的纯模型结果比较；JARVIS 使用相同冻结分组划分。主配置用种子 <code>{17,42,2026}</code>，五折与种子分别统计，不把同一材料的重复预测当独立样本。纯模型已通过的实验直接复用，不为汇总而重复训练。</li>
+<li>补齐 B2/F1/F2 的 Matbench 五折，与 Task 5 已保存的纯模型结果比较；JARVIS 官方分类沿用官方 ID，自有数据扩展使用共同冻结的分组划分。主配置用种子 <code>{17,42,2026}</code>，五折与种子分别统计，不把同一材料的重复预测当独立样本。纯模型已通过的实验直接复用，不为汇总而重复训练。</li>
 <li>每任务在独立 cal 集拟合温度，保存原始／校准概率；阈值也只在 cal 集上选择。</li>
-<li>输出 ROC-AUC、macro-F1、balanced accuracy、PR-AUC、混淆矩阵、NLL、Brier、ECE；多分类与二分类 Brier 的定义写入报告，避免不同归一化混比。</li>
+<li>输出 ACC、ROC-AUC、macro-F1、balanced accuracy、PR-AUC、混淆矩阵、NLL、Brier、ECE；Matbench 分类以官方 ROC-AUC 为主，JARVIS 官方分类以 ACC 为主。多分类与二分类 Brier 的定义写入报告，避免不同归一化混比。</li>
 <li>输出 risk–coverage 曲线、不同可接受错误率下的覆盖率；二分类阈值同时报告 0.5 和预先校准阈值。</li>
 <li>同一卡、同材料批次测冷流程和缓存流程 p50/p95、吞吐、峰值显存；CUDA 同步、预热，至少 1,000 条固定样本，图预处理和分词计入端到端成本。</li>
 <li>做低数据量 <code>{1%,10%,100%}</code> 与组成／家族分组泛化。通过逐材料／结构组配对 bootstrap 估计置信区间，并报告所有折，不用单折宣传总体结论。</li>
@@ -679,7 +1005,7 @@ python -m matdecision.train --config configs/experiments/f2_graph_tokens.yaml --
 <li><strong>项目成功标准：</strong> 在同一配置上共同检验准确率、概率可靠性、训练适配成本和推理成本；相对生成式方案争取降低适配／解码负担，相对专用 GNN 则要求精度或可信筛选收益足以解释新增成本。不能把不同模型各自最好的指标拼成“既准又快且可信”的结论。</li>
 <li><strong>无增益时：</strong> 保留负结果和诊断；先判断是否缺少几何表示、对齐失败、语言分支被忽略或标签噪声，避免无依据换更大模型。可以转向融合教师蒸馏，不把更复杂本身当作进展。</li>
 </ul>
-<div class="stage-delivery"><h3 id="47-阶段交付顺序">4.7 阶段交付顺序</h3><table>
+<div class="stage-delivery"><h3 id="47-阶段交付顺序">4.7 阶段交付顺序</h3><table class="compact-table">
 <thead>
 <tr>
 <th>阶段</th>
@@ -728,7 +1054,7 @@ python -m matdecision.train --config configs/experiments/f2_graph_tokens.yaml --
 
 <p>本轮交付至具体计划。下一步实施先完成数据划分和纯决策模型训练接口检查，再开展不含 GNN 的单卡实验；计划中的预算、显存范围与性能门槛均须通过实测更新。</p>
 <h2 class="refs-heading" id="五参考文献与官方资源">五、参考文献与官方资源</h2>
-<p>论文、预印本和软件资源分别标注；动态仓库与文档访问日期均为 2026-09-29。本文不把软件作者自报成绩视为材料任务的独立复现结果。</p>
+<p>论文、预印本和软件资源分别标注。原调研资源访问日期为 2026-09-29，本次新增 GNN 榜单与文献核对日期为 2026-09-30。公开材料基准按其原始记录直接引用；通用决策软件的作者自报成绩与本项目材料任务结果分别标注。</p>
 <ol class="refs">
 <li>Xie, T.; Grossman, J. C. <strong>Crystal Graph Convolutional Neural Networks for an Accurate and Interpretable Prediction of Material Properties.</strong> <em>Physical Review Letters</em>, 2018. <a href="https://arxiv.org/abs/1710.10324">论文</a>。用途：晶体图预测基线。</li>
 <li>Choudhary, K.; DeCost, B. <strong>Atomistic Line Graph Neural Network for Improved Materials Property Predictions.</strong> <em>npj Computational Materials</em>, 2021. DOI: 10.1038/s41524-021-00650-1. <a href="https://www.nist.gov/publications/atomistic-line-graph-neural-network-improved-materials-property-predictions">NIST 论文页面</a>。用途：ALIGNN 结构编码与对照。</li>
@@ -754,4 +1080,9 @@ python -m matdecision.train --config configs/experiments/f2_graph_tokens.yaml --
 <li>Dettmers, T. et al. <strong>QLoRA: Efficient Finetuning of Quantized LLMs.</strong> <em>NeurIPS</em>, 2023. <a href="https://arxiv.org/abs/2305.14314">论文</a>。用途：量化微调备选，不替代本项目概率验证。</li>
 <li>Materials Project. <strong>Matbench v0.1 Dataset Metadata and Benchmark Implementation.</strong> 官方软件与数据元信息。 <a href="https://github.com/materialsproject/matbench/blob/main/matbench/matbench_v0.1_dataset_metadata.json">元数据</a>、<a href="https://github.com/materialsproject/matbench">代码</a>。用途：13 个任务的规模、输入类型、目标与官方协议。</li>
 <li>Hugging Face. <strong>Model Training Anatomy / PEFT Quantization.</strong> 官方技术文档。 <a href="https://huggingface.co/docs/transformers/v4.57.1/model_memory_anatomy">显存构成</a>、<a href="https://huggingface.co/docs/peft/developer_guides/quantization">量化训练</a>。用途：显存预算组成与 QLoRA 工程边界。</li>
+<li>Materials Project. <strong>Matbench v0.1 Individual Task Leaderboards.</strong> 官方逐任务榜单，2026-09-30 快照，commit <code>936176db18ca4cd7b38cbd957c017a5bac770c6b</code>。<a href="https://github.com/materialsproject/matbench/tree/936176db18ca4cd7b38cbd957c017a5bac770c6b/docs_src/Leaderboards%20Per-Task">榜单源文件</a>。用途：13 个任务的官方已收录最佳成绩、模型名与折间标准差。</li>
+<li>NIST / Choudhary, K. et al. <strong>JARVIS-Leaderboard.</strong> 官方分类榜与 benchmark JSON，2026-09-30 核对。<a href="https://pages.nist.gov/jarvis_leaderboard/AI/SinglePropertyClass/dft_3d_optb88vdw_bandgap/">OPT 分类榜</a>、<a href="https://pages.nist.gov/jarvis_leaderboard/AI/SinglePropertyClass/dft_3d_mbj_bandgap/">MBJ 分类榜</a>、<a href="https://github.com/usnistgov/jarvis_leaderboard/tree/57afc55f94c8a6f4562f73a3173968cd4b2f83b1/jarvis_leaderboard/benchmarks/AI/SinglePropertyClass">固定版本基准数据</a>。用途：分类 ACC、官方标签、样本数与划分。</li>
+<li>Ruff, R.; Reiser, P.; Stühmer, J.; Friederich, P. <strong>Connectivity Optimized Nested Graph Networks for Crystal Structures.</strong> arXiv:2302.14102v2, 2023，预印本。<a href="https://arxiv.org/abs/2302.14102v2">论文</a>。用途：coGN／coNGN 的图连接优化与嵌套图架构。</li>
+<li>Cao, J. et al. <strong>Physics-informed Graph Neural Network Representation Learning for Crystal Property Prediction.</strong> <em>npj Computational Materials</em> <strong>12</strong>, 314, 2026. DOI: 10.1038/s41524-026-02131-9。<a href="https://www.nature.com/articles/s41524-026-02131-9">论文</a>、<a href="https://www.nature.com/articles/s41524-026-02131-9/tables/1">Table 1</a>。用途：AtomNet 及近期 GNN／图 Transformer 的 JARVIS MAE、统计方式与 RTX 4090 训练记录。</li>
+<li>Zhang, L. et al. <strong>Improving Crystal Material Property Prediction with Multi-view Geometric Graph Transformer.</strong> <em>Nature Communications</em> <strong>17</strong>, 7148, 2026. DOI: 10.1038/s41467-026-73627-7。<a href="https://www.nature.com/articles/s41467-026-73627-7">论文</a>、<a href="https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41467-026-73627-7/MediaObjects/41467_2026_73627_MOESM1_ESM.pdf">补充材料</a>。用途：Table S2 的 JARVIS 对照成绩、Table S6 的划分及 Table S10 的多种子统计。</li>
 </ol></main></div></body></html>

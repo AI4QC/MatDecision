@@ -1,0 +1,14 @@
+task,n_samples,metric,model,mean,std,source_url
+matbench_dielectric,4764,MAE,MODNet (v0.1.12),0.2711,0.0714,https://github.com/materialsproject/matbench/blob/936176db18ca4cd7b38cbd957c017a5bac770c6b/docs_src/Leaderboards%20Per-Task/matbench_v0.1_matbench_dielectric.md
+matbench_expt_gap,4604,MAE,Darwin,0.2865,0.0083,https://github.com/materialsproject/matbench/blob/936176db18ca4cd7b38cbd957c017a5bac770c6b/docs_src/Leaderboards%20Per-Task/matbench_v0.1_matbench_expt_gap.md
+matbench_expt_is_metal,4921,ROC-AUC,Darwin,0.9598,0.0041,https://github.com/materialsproject/matbench/blob/936176db18ca4cd7b38cbd957c017a5bac770c6b/docs_src/Leaderboards%20Per-Task/matbench_v0.1_matbench_expt_is_metal.md
+matbench_glass,5680,ROC-AUC,MODNet (v0.1.12),0.9603,0.0075,https://github.com/materialsproject/matbench/blob/936176db18ca4cd7b38cbd957c017a5bac770c6b/docs_src/Leaderboards%20Per-Task/matbench_v0.1_matbench_glass.md
+matbench_jdft2d,636,MAE,MODNet (v0.1.12),33.1918,7.3428,https://github.com/materialsproject/matbench/blob/936176db18ca4cd7b38cbd957c017a5bac770c6b/docs_src/Leaderboards%20Per-Task/matbench_v0.1_matbench_jdft2d.md
+matbench_log_gvrh,10987,MAE,coNGN,0.0670,0.0006,https://github.com/materialsproject/matbench/blob/936176db18ca4cd7b38cbd957c017a5bac770c6b/docs_src/Leaderboards%20Per-Task/matbench_v0.1_matbench_log_gvrh.md
+matbench_log_kvrh,10987,MAE,coNGN,0.0491,0.0026,https://github.com/materialsproject/matbench/blob/936176db18ca4cd7b38cbd957c017a5bac770c6b/docs_src/Leaderboards%20Per-Task/matbench_v0.1_matbench_log_kvrh.md
+matbench_mp_e_form,132752,MAE,coGN,0.0170,0.0003,https://github.com/materialsproject/matbench/blob/936176db18ca4cd7b38cbd957c017a5bac770c6b/docs_src/Leaderboards%20Per-Task/matbench_v0.1_matbench_mp_e_form.md
+matbench_mp_gap,106113,MAE,coGN,0.1559,0.0017,https://github.com/materialsproject/matbench/blob/936176db18ca4cd7b38cbd957c017a5bac770c6b/docs_src/Leaderboards%20Per-Task/matbench_v0.1_matbench_mp_gap.md
+matbench_mp_is_metal,106113,ROC-AUC,CGCNN v2019,0.9520,0.0074,https://github.com/materialsproject/matbench/blob/936176db18ca4cd7b38cbd957c017a5bac770c6b/docs_src/Leaderboards%20Per-Task/matbench_v0.1_matbench_mp_is_metal.md
+matbench_perovskites,18928,MAE,coGN,0.0269,0.0008,https://github.com/materialsproject/matbench/blob/936176db18ca4cd7b38cbd957c017a5bac770c6b/docs_src/Leaderboards%20Per-Task/matbench_v0.1_matbench_perovskites.md
+matbench_phonons,1265,MAE,MegNet (kgcnn v2.1.0),28.7606,2.5767,https://github.com/materialsproject/matbench/blob/936176db18ca4cd7b38cbd957c017a5bac770c6b/docs_src/Leaderboards%20Per-Task/matbench_v0.1_matbench_phonons.md
+matbench_steels,312,MAE,TPOT-Mat,79.9468,13.5883,https://github.com/materialsproject/matbench/blob/936176db18ca4cd7b38cbd957c017a5bac770c6b/docs_src/Leaderboards%20Per-Task/matbench_v0.1_matbench_steels.md

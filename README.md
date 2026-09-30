@@ -10,7 +10,7 @@
 
 | 阶段 | 方案 | 主要验证内容 |
 |---|---|---|
-| A | 纯决策模型，先零样本、再微调 | 与传统分类器及独立 GNN 比较精度、时延和适配成本 |
+| A | 纯决策模型，先零样本、再微调 | 对比公开基准精度及传统分类器，记录自身时延和适配成本 |
 | B | GNN 向量拼接，再尝试图 token 融合 | 在相同数据划分和资源预算下检验几何信息的增益 |
 | C | 概率校准、分布外测试与性质扩展 | 检验概率可靠性、风险筛选及跨任务可迁移性 |
 
@@ -23,6 +23,19 @@
 - [计划 HTML](docs/plans/2026-09-29-crystal-decision-models.zh-CN.html)
 - [模型与 24GB 显存可行性调研](docs/research/2026-09-29-decision-models-crystal-feasibility.zh-CN.md)
 - [MatterChat 全文阅读与研究定位](docs/research/2026-09-29-matterchat-reading-notes.zh-CN.md)
+
+## GNN 对照与公开成绩
+
+计划 4.2 节已列出具体对照模型，以及 **Matbench 全部 13 个任务的官方逐任务最佳成绩、JARVIS 官方分类记录和 10 个模型的文献 MAE 表**（2026-09-30 核对）。公开精度直接引用已有可靠记录，本地实验补充同机效率、概率校准与新增任务结果。
+
+| 本地对照 | 用途 |
+|---|---|
+| CGCNN | Matbench 金属性官方领先分类器 |
+| ALIGNN | JARVIS 分类基准及第二个融合骨干 |
+| CGTNet-R | 与 F1/F2 共用骨干，检验融合本身的增益 |
+| AtomNet（Simply） | 正式结果中的近期强 GNN 对照 |
+
+先完成 Matbench 金属性、JARVIS OPT 和 MBJ 官方二分类，再扩展到自有大快照和 MBJ 四档任务。[完整计划与表格](docs/plans/2026-09-29-crystal-decision-models.zh-CN.md)、[成绩与来源快照](docs/research/evidence/2026-09-30/gnn_benchmark_records.json)、[Matbench 最佳记录 CSV](docs/research/evidence/2026-09-30/matbench_official_best.csv)。
 
 ## 获取项目与数据
 

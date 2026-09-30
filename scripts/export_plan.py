@@ -79,7 +79,7 @@ pre code{background:none;padding:0;font-size:inherit}blockquote{margin:15px 0;pa
 .workflow{margin:23px 0}.workflow svg{display:block;width:100%;height:auto}.workflow figcaption{font-size:12px;text-align:center;color:var(--muted);margin-top:8px}
 .refs{font-size:12px;line-height:1.75}.refs li{margin-bottom:12px}.print-toc{display:none}
 @media(max-width:1000px){.layout{display:block;padding:16px}aside{position:static;max-height:none;padding:8px 6px 18px}aside .toc{display:none}.brand{margin-bottom:3px}.actions{margin-top:9px}main{padding:30px 22px}h1{font-size:25px}h2{font-size:21px}table{font-size:11px}}
-@page{size:A4;margin:17mm 17mm 18mm;@top-left{content:"MATDECISION  /  研究计划";font-family:"Noto Sans CJK SC",sans-serif;font-size:8pt;color:#71818a}@bottom-left{content:"2026-09-29 · 计划阶段，尚未开展训练";font-family:"Noto Sans CJK SC",sans-serif;font-size:8pt;color:#71818a}@bottom-right{content:counter(page) " / " counter(pages);font-size:8pt;color:#71818a}}
+@page{size:A4;margin:17mm 17mm 18mm;@top-left{content:"MATDECISION  /  研究计划";font-family:"Noto Sans CJK SC",sans-serif;font-size:8pt;color:#71818a}@bottom-left{content:"2026-09-30 · 计划阶段，尚未开展训练";font-family:"Noto Sans CJK SC",sans-serif;font-size:8pt;color:#71818a}@bottom-right{content:counter(page) " / " counter(pages);font-size:8pt;color:#71818a}}
 @page:first{@top-left{content:none}}
 @media print{
  body{background:white;font-size:9.6pt;line-height:1.65;color:#183340}.layout{display:block;margin:0;padding:0}aside{display:none}main{border:0;border-radius:0;box-shadow:none;padding:0}
@@ -89,7 +89,7 @@ pre code{background:none;padding:0;font-size:inherit}blockquote{margin:15px 0;pa
  table{font-size:8pt;line-height:1.5;margin:4mm 0;break-inside:auto}th,td{padding:2.3mm 2mm}thead{display:table-header-group}tr{break-inside:avoid}
  code{font-size:.84em}pre{font-size:7.8pt;line-height:1.5;padding:3mm;break-inside:avoid}pre code{font-size:inherit}
  .workflow{break-inside:avoid;margin:5mm 0}.workflow figcaption{font-size:8pt}.refs{font-size:8.3pt}.refs li{margin-bottom:3mm;break-inside:avoid}
- .stage-delivery{break-inside:avoid}.refs-heading{break-before:auto;margin-top:8mm}
+ .stage-delivery,.table-block,.compact-table{break-inside:avoid}.refs-heading{break-before:auto;margin-top:8mm}
  a{border:0;color:#126b65}.print-toc{display:block;margin-top:7mm;font-size:9pt}.print-toc p{margin:1.5mm 0}.print-toc a{display:block;padding:1mm 0}.print-toc a::after{content:leader('.') target-counter(attr(href),page)}
 }
 '''
@@ -119,6 +119,25 @@ def main():
     stage_heading.insert_before(stage_box)
     stage_box.append(stage_heading.extract())
     stage_box.append(stage_table.extract())
+    for table in soup.find_all("table"):
+        if len(table.find_all("tr")) <= 11:
+            table["class"] = table.get("class", []) + ["compact-table"]
+    # Keep the short classification comparison and its introduction on one page.
+    for heading in list(soup.find_all("h4")):
+        if heading.get_text() not in {
+            "JARVIS 官方分类记录：第一批的直接目标", "必须建立的对照"
+        }:
+            continue
+        table = heading.find_next_sibling("table")
+        block = soup.new_tag("div", attrs={"class": "table-block"})
+        heading.insert_before(block)
+        current = heading
+        while current is not None:
+            following = current.next_sibling
+            block.append(current.extract())
+            if current is table:
+                break
+            current = following
     toc_entries = ''.join(f'<p><a href="#{h["id"]}">{html.escape(h.get_text())}</a></p>' for h in soup.find_all("h2"))
     intro = soup.find("h2")
     nav = BeautifulSoup(f'<div class="print-toc"><strong>阅读顺序</strong>{toc_entries}</div>', "html.parser")
@@ -129,10 +148,10 @@ def main():
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="面向自有材料数据的单卡 GNN 与决策模型研究计划：先测纯模型，再验证融合的精度、速度与概率可靠性。">
 <meta name="author" content="MatDecision"><title>{html.escape(title)}</title><style>{CSS}</style></head>
-<body><div class="layout"><aside><div class="brand">MATDECISION</div><div class="meta">研究计划 · 2026.09.29</div>
+<body><div class="layout"><aside><div class="brand">MATDECISION</div><div class="meta">研究计划 · 2026.09.30</div>
 {md.toc}<div class="actions"><button onclick="window.print()">打印 / 保存 PDF</button><a class="file-link" href="{out_pdf.name}">PDF 文件</a><a class="file-link" href="{source.name}">Markdown</a></div></aside>
 <main><header class="hero"><p class="eyebrow">材料性质 · 概率决策 · 单卡适配</p><h1>{html.escape(title)}</h1>
-<p class="meta">研究设计与实施计划 · 2026 年 9 月 29 日</p><div class="tags"><span class="tag">RTX 4090 · 24GB</span><span class="tag">先纯模型，再 GNN 融合</span><span class="tag">准确 · 快速 · 概率可信</span></div></header>
+<p class="meta">研究设计与实施计划 · 2026 年 9 月 30 日修订</p><div class="tags"><span class="tag">RTX 4090 · 24GB</span><span class="tag">先纯模型，再 GNN 融合</span><span class="tag">准确 · 快速 · 概率可信</span></div></header>
 {soup}</main></div></body></html>'''
     out_html.write_text(document)
     subprocess.run(["weasyprint", str(out_html), str(out_pdf)], check=True)

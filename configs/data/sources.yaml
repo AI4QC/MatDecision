@@ -21,6 +21,11 @@ matbench:
 jarvis:
   snapshot: data/raw/jarvis/jdft_3d-9-24-2025.json.zip
   phase1_labels: [optb88vdw_bandgap, mbj_bandgap]
+  phase1_protocol: official_single_property_class
+  official_benchmark_commit: 57afc55f94c8a6f4562f73a3173968cd4b2f83b1
+  official_benchmark_evidence: docs/research/evidence/2026-09-30/gnn_benchmark_records.json
+  official_structure_import_status: pending_version_and_id_alignment
+  custom_snapshot_tasks: [jv_opt_gap_zero, jv_mbj_gap_bins]
   later_labels: [ehull, formation_energy_peratom, bulk_modulus_kv, shear_modulus_gv, magmom_outcar]
 matbench_discovery:
   raw_dir: data/raw/matbench_discovery
