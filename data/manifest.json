@@ -1,0 +1,874 @@
+{
+  "schema_version": 1,
+  "created": "2026-09-29",
+  "files": [
+    {
+      "path": "data/prepared/matbench_dielectric/MATBENCH_PREPARE_REPORT.json",
+      "group": "prepared",
+      "bytes": 1919,
+      "sha256": "aae4441a736b71fbd6c526a35cd1bc7d2648150b127f1f794603fb658e4da0d0",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "4262c1007da4e39a8aace210e9cddd8074b24c5e162c9d3c0ab70401f259485d",
+      "metadata_normalization": "Converted cache report paths to repository-relative paths; binary graph and parquet files unchanged."
+    },
+    {
+      "path": "data/prepared/matbench_dielectric/fold-0/samples.parquet",
+      "group": "prepared",
+      "bytes": 101646,
+      "sha256": "3d824410781ce10db1c674a5b92212189cb373106c16b4e83c4f363023abaab3",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "3d824410781ce10db1c674a5b92212189cb373106c16b4e83c4f363023abaab3"
+    },
+    {
+      "path": "data/prepared/matbench_dielectric/fold-1/samples.parquet",
+      "group": "prepared",
+      "bytes": 103469,
+      "sha256": "ec94e66634dece2aa99b6987965a27d234558953bcdd00a30d5e800da7ac6042",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "ec94e66634dece2aa99b6987965a27d234558953bcdd00a30d5e800da7ac6042"
+    },
+    {
+      "path": "data/prepared/matbench_dielectric/fold-2/samples.parquet",
+      "group": "prepared",
+      "bytes": 103471,
+      "sha256": "09c2f06eba194917a2e5817b47d23d76f6899aa761f5f2dd0d9966dffae4eb26",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "09c2f06eba194917a2e5817b47d23d76f6899aa761f5f2dd0d9966dffae4eb26"
+    },
+    {
+      "path": "data/prepared/matbench_dielectric/fold-3/samples.parquet",
+      "group": "prepared",
+      "bytes": 103508,
+      "sha256": "87c811b82fca1fb38f5fa8a063fde604c328b2fc09454ac32e62e399b27a139e",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "87c811b82fca1fb38f5fa8a063fde604c328b2fc09454ac32e62e399b27a139e"
+    },
+    {
+      "path": "data/prepared/matbench_dielectric/fold-4/samples.parquet",
+      "group": "prepared",
+      "bytes": 103450,
+      "sha256": "c82554314c62d1c41baded00624624873a38a6378ad027d2f588077ae67961c2",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "c82554314c62d1c41baded00624624873a38a6378ad027d2f588077ae67961c2"
+    },
+    {
+      "path": "data/prepared/matbench_dielectric/graphs.npz",
+      "group": "prepared",
+      "bytes": 7026363,
+      "sha256": "c4adf322bae92cff768ac57993b3d8f417183fc9eb5977d5a4d4ecef8ee78004",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "c4adf322bae92cff768ac57993b3d8f417183fc9eb5977d5a4d4ecef8ee78004"
+    },
+    {
+      "path": "data/prepared/matbench_jdft2d/MATBENCH_PREPARE_REPORT.json",
+      "group": "prepared",
+      "bytes": 1895,
+      "sha256": "c93445b14ab30433400db797e4f31a3e7d7eccc5b1ea8e6fb938a7566df6e044",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "7b73dbbf3d9ae3994273717ac158b68a33425ad16a9bdc00710498c1a8772bd5",
+      "metadata_normalization": "Converted cache report paths to repository-relative paths; binary graph and parquet files unchanged."
+    },
+    {
+      "path": "data/prepared/matbench_jdft2d/fold-0/samples.parquet",
+      "group": "prepared",
+      "bytes": 16867,
+      "sha256": "27cab5788449c3d9d7938a162c8bbb8e8d33f024506f5aeefd771cf6761bf24f",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "27cab5788449c3d9d7938a162c8bbb8e8d33f024506f5aeefd771cf6761bf24f"
+    },
+    {
+      "path": "data/prepared/matbench_jdft2d/fold-1/samples.parquet",
+      "group": "prepared",
+      "bytes": 17129,
+      "sha256": "e6596c96b311c1866592acaacded729c93635839563dd7582d6ee788bf113d60",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "e6596c96b311c1866592acaacded729c93635839563dd7582d6ee788bf113d60"
+    },
+    {
+      "path": "data/prepared/matbench_jdft2d/fold-2/samples.parquet",
+      "group": "prepared",
+      "bytes": 17136,
+      "sha256": "e0a2115cfebb5b5cf1362bb2df9faeee17d8247a666f98dd8aa5cbbfb47b5261",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "e0a2115cfebb5b5cf1362bb2df9faeee17d8247a666f98dd8aa5cbbfb47b5261"
+    },
+    {
+      "path": "data/prepared/matbench_jdft2d/fold-3/samples.parquet",
+      "group": "prepared",
+      "bytes": 17131,
+      "sha256": "0458aa8c6667be873beddf81b0ac298a749f998f2f34e44a4aa1b205e4165c7a",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "0458aa8c6667be873beddf81b0ac298a749f998f2f34e44a4aa1b205e4165c7a"
+    },
+    {
+      "path": "data/prepared/matbench_jdft2d/fold-4/samples.parquet",
+      "group": "prepared",
+      "bytes": 17138,
+      "sha256": "64cd79240a341d45ecad38a6111f7785a63399f689a80b6bfe3937f31672b3d3",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "64cd79240a341d45ecad38a6111f7785a63399f689a80b6bfe3937f31672b3d3"
+    },
+    {
+      "path": "data/prepared/matbench_jdft2d/graphs.npz",
+      "group": "prepared",
+      "bytes": 220575,
+      "sha256": "6aa140d8cce25c15641241f5fe7ec8731540eebeb9e7e22e791d95be2a36987b",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "6aa140d8cce25c15641241f5fe7ec8731540eebeb9e7e22e791d95be2a36987b"
+    },
+    {
+      "path": "data/prepared/matbench_log_gvrh/MATBENCH_PREPARE_REPORT.json",
+      "group": "prepared",
+      "bytes": 1927,
+      "sha256": "283bef865aba14510b121463ffef0427b7576905db2b02ffe925a8c099053072",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "2d29e644eb529083a248537be2462af46c3fc652a01d9cc014c87d595dda52fc",
+      "metadata_normalization": "Converted cache report paths to repository-relative paths; binary graph and parquet files unchanged."
+    },
+    {
+      "path": "data/prepared/matbench_log_gvrh/fold-0/samples.parquet",
+      "group": "prepared",
+      "bytes": 158987,
+      "sha256": "09eb08632a7d5325602d6578d219d1aa4eed4e0c0388b68a520c9c70db172a22",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "09eb08632a7d5325602d6578d219d1aa4eed4e0c0388b68a520c9c70db172a22"
+    },
+    {
+      "path": "data/prepared/matbench_log_gvrh/fold-1/samples.parquet",
+      "group": "prepared",
+      "bytes": 163129,
+      "sha256": "cc0d5e593ad1d2af8ddc662653036af6588d94277696ba5fcab027717ad14017",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "cc0d5e593ad1d2af8ddc662653036af6588d94277696ba5fcab027717ad14017"
+    },
+    {
+      "path": "data/prepared/matbench_log_gvrh/fold-2/samples.parquet",
+      "group": "prepared",
+      "bytes": 163130,
+      "sha256": "fa52d7cd098317721966fa065db5684257ee92499e479d34f2079b11955409a3",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "fa52d7cd098317721966fa065db5684257ee92499e479d34f2079b11955409a3"
+    },
+    {
+      "path": "data/prepared/matbench_log_gvrh/fold-3/samples.parquet",
+      "group": "prepared",
+      "bytes": 163146,
+      "sha256": "063c92a082c71c551c8d321a928e7f2d5ab47ef64cd890c8cb96aa480433af4b",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "063c92a082c71c551c8d321a928e7f2d5ab47ef64cd890c8cb96aa480433af4b"
+    },
+    {
+      "path": "data/prepared/matbench_log_gvrh/fold-4/samples.parquet",
+      "group": "prepared",
+      "bytes": 163272,
+      "sha256": "8c050c95b4a56e0f56fd9f6bc313565bf115261976a0f6a63c2339b09a6b2a87",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "8c050c95b4a56e0f56fd9f6bc313565bf115261976a0f6a63c2339b09a6b2a87"
+    },
+    {
+      "path": "data/prepared/matbench_log_gvrh/graphs.npz",
+      "group": "prepared",
+      "bytes": 7223568,
+      "sha256": "07c5abd6d63a616f64bc9b9345e3b6c9a9d2fe2913a41598f078499c3262c753",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "07c5abd6d63a616f64bc9b9345e3b6c9a9d2fe2913a41598f078499c3262c753"
+    },
+    {
+      "path": "data/prepared/matbench_log_kvrh/MATBENCH_PREPARE_REPORT.json",
+      "group": "prepared",
+      "bytes": 1927,
+      "sha256": "128cffbb16eab402caf5ca4a33eeba41593035db0a147a4d75a505a1aef33f62",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "80631f762225ed870dd2dd616450f6185487af537dd9573efdffe391f0e77bc5",
+      "metadata_normalization": "Converted cache report paths to repository-relative paths; binary graph and parquet files unchanged."
+    },
+    {
+      "path": "data/prepared/matbench_log_kvrh/fold-0/samples.parquet",
+      "group": "prepared",
+      "bytes": 160596,
+      "sha256": "6d28224c93cd389888bc8f2010c1301fde94cc08097b17939937ba81fae89c70",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "6d28224c93cd389888bc8f2010c1301fde94cc08097b17939937ba81fae89c70"
+    },
+    {
+      "path": "data/prepared/matbench_log_kvrh/fold-1/samples.parquet",
+      "group": "prepared",
+      "bytes": 164738,
+      "sha256": "c3e1213d4bcba673ffaf75238df01009d14559d5f8bdf9e30eaa8e72714b981a",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "c3e1213d4bcba673ffaf75238df01009d14559d5f8bdf9e30eaa8e72714b981a"
+    },
+    {
+      "path": "data/prepared/matbench_log_kvrh/fold-2/samples.parquet",
+      "group": "prepared",
+      "bytes": 164739,
+      "sha256": "5f70e820c0019ed9211fbfd7fff87f4bcf73ef1f294b4482495d2bd25fa3faba",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "5f70e820c0019ed9211fbfd7fff87f4bcf73ef1f294b4482495d2bd25fa3faba"
+    },
+    {
+      "path": "data/prepared/matbench_log_kvrh/fold-3/samples.parquet",
+      "group": "prepared",
+      "bytes": 164755,
+      "sha256": "7359958a84ef235b89db14be7ef1cf9f8f332c5edfedbfdb911643bf242ffb9e",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "7359958a84ef235b89db14be7ef1cf9f8f332c5edfedbfdb911643bf242ffb9e"
+    },
+    {
+      "path": "data/prepared/matbench_log_kvrh/fold-4/samples.parquet",
+      "group": "prepared",
+      "bytes": 164881,
+      "sha256": "da00c896376aae3d8c76e1470964badb80fdd33f3a36254d9e86eae662016da1",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "da00c896376aae3d8c76e1470964badb80fdd33f3a36254d9e86eae662016da1"
+    },
+    {
+      "path": "data/prepared/matbench_log_kvrh/graphs.npz",
+      "group": "prepared",
+      "bytes": 7223568,
+      "sha256": "07c5abd6d63a616f64bc9b9345e3b6c9a9d2fe2913a41598f078499c3262c753",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "07c5abd6d63a616f64bc9b9345e3b6c9a9d2fe2913a41598f078499c3262c753"
+    },
+    {
+      "path": "data/prepared/matbench_mp_e_form/MATBENCH_PREPARE_REPORT.json",
+      "group": "prepared",
+      "bytes": 1951,
+      "sha256": "b788d92fb113eb4dfe23c85c422f405db2da055799662e12755f6e1d2729691e",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "af6298f616b770cecd016f5ce7cd44ee7bffd07c0b2e03ac427d35b05016ccf1",
+      "metadata_normalization": "Converted cache report paths to repository-relative paths; binary graph and parquet files unchanged."
+    },
+    {
+      "path": "data/prepared/matbench_mp_e_form/fold-0/samples.parquet",
+      "group": "prepared",
+      "bytes": 2508602,
+      "sha256": "0f969a2d2ad2556583bcf0a8c60abe1132eef1e0836f998b622bcc1714598c27",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "0f969a2d2ad2556583bcf0a8c60abe1132eef1e0836f998b622bcc1714598c27"
+    },
+    {
+      "path": "data/prepared/matbench_mp_e_form/fold-1/samples.parquet",
+      "group": "prepared",
+      "bytes": 2555884,
+      "sha256": "f86cd1438d8b9a99ad2815907785042807746c574df0b2c87d91047544e838ec",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "f86cd1438d8b9a99ad2815907785042807746c574df0b2c87d91047544e838ec"
+    },
+    {
+      "path": "data/prepared/matbench_mp_e_form/fold-2/samples.parquet",
+      "group": "prepared",
+      "bytes": 2556080,
+      "sha256": "cb3fd8dbc650140636224b213c599d2b744667077ef4e6bc0911a0131f81d549",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "cb3fd8dbc650140636224b213c599d2b744667077ef4e6bc0911a0131f81d549"
+    },
+    {
+      "path": "data/prepared/matbench_mp_e_form/fold-3/samples.parquet",
+      "group": "prepared",
+      "bytes": 2556123,
+      "sha256": "e2b87b5e287af31ef25a3c6f9de61ef06428bd3688b02705c2ac8f218d263bff",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "e2b87b5e287af31ef25a3c6f9de61ef06428bd3688b02705c2ac8f218d263bff"
+    },
+    {
+      "path": "data/prepared/matbench_mp_e_form/fold-4/samples.parquet",
+      "group": "prepared",
+      "bytes": 2557681,
+      "sha256": "f61c99f9fc2d040d39db1bf52baf61fa427b95165cdc71e7422dc1050b924a9f",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "f61c99f9fc2d040d39db1bf52baf61fa427b95165cdc71e7422dc1050b924a9f"
+    },
+    {
+      "path": "data/prepared/matbench_mp_e_form/graphs.npz",
+      "group": "prepared",
+      "bytes": 355956469,
+      "sha256": "9930d3fdd9c245347d76cac73ef8d883fc9c17c03b411e23584ec553a1513b3f",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "9930d3fdd9c245347d76cac73ef8d883fc9c17c03b411e23584ec553a1513b3f"
+    },
+    {
+      "path": "data/prepared/matbench_mp_gap/MATBENCH_PREPARE_REPORT.json",
+      "group": "prepared",
+      "bytes": 1924,
+      "sha256": "c5f361cda4d2ff9674da12fa525201d609e48c15a268daab22615a6bdcc74a34",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "7d7304e5f9bca6759b16ca1c6dddf04dd906181306859ca595842278971cc090",
+      "metadata_normalization": "Converted cache report paths to repository-relative paths; binary graph and parquet files unchanged."
+    },
+    {
+      "path": "data/prepared/matbench_mp_gap/fold-0/samples.parquet",
+      "group": "prepared",
+      "bytes": 1713715,
+      "sha256": "c5c9a18ea559e4c2ed503d9d1cd1c10ef1ddf12b67d29e64769a4977d20d4666",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "c5c9a18ea559e4c2ed503d9d1cd1c10ef1ddf12b67d29e64769a4977d20d4666"
+    },
+    {
+      "path": "data/prepared/matbench_mp_gap/fold-1/samples.parquet",
+      "group": "prepared",
+      "bytes": 1751386,
+      "sha256": "68cc7be03580e864c9fe11ed0fdbe80a687df916729babac1158c078492916a4",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "68cc7be03580e864c9fe11ed0fdbe80a687df916729babac1158c078492916a4"
+    },
+    {
+      "path": "data/prepared/matbench_mp_gap/fold-2/samples.parquet",
+      "group": "prepared",
+      "bytes": 1751337,
+      "sha256": "3a257fd4302246d59458295abc17506a5ae413f3788606ed2aa1b9cf866fc4ad",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "3a257fd4302246d59458295abc17506a5ae413f3788606ed2aa1b9cf866fc4ad"
+    },
+    {
+      "path": "data/prepared/matbench_mp_gap/fold-3/samples.parquet",
+      "group": "prepared",
+      "bytes": 1751685,
+      "sha256": "d35220ce4c2d5e00c605bf8095e850482f42a551dd58317895d82bc4d9c89799",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "d35220ce4c2d5e00c605bf8095e850482f42a551dd58317895d82bc4d9c89799"
+    },
+    {
+      "path": "data/prepared/matbench_mp_gap/fold-4/samples.parquet",
+      "group": "prepared",
+      "bytes": 1752753,
+      "sha256": "c7b8e4ffb854d795c290db5a624c71b939c54fa748cd8f2eccb20ffc569edcf7",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "c7b8e4ffb854d795c290db5a624c71b939c54fa748cd8f2eccb20ffc569edcf7"
+    },
+    {
+      "path": "data/prepared/matbench_mp_gap/graphs.npz",
+      "group": "prepared",
+      "bytes": 294669075,
+      "sha256": "023cbb0c18558b51ef36aad59eac680c01bb64827d48469807b9e34b2cf22def",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "023cbb0c18558b51ef36aad59eac680c01bb64827d48469807b9e34b2cf22def"
+    },
+    {
+      "path": "data/prepared/matbench_mp_is_metal/MATBENCH_PREPARE_REPORT.json",
+      "group": "prepared",
+      "bytes": 1959,
+      "sha256": "46fd3c7c5fabd371062ac715649cb210fa55f8e3a532b8984f50fdbf9bcfb628",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "a6b65b23b64fd2a6ca664cdd03d46575e0ab70afde49bd7a236e1f0b6d87e441",
+      "metadata_normalization": "Converted cache report paths to repository-relative paths; binary graph and parquet files unchanged."
+    },
+    {
+      "path": "data/prepared/matbench_mp_is_metal/fold-0/samples.parquet",
+      "group": "prepared",
+      "bytes": 1354664,
+      "sha256": "0997869a1840c373ee9b085c448c4ebdedb13b2f18ebe74df92f81a0d8deef35",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "0997869a1840c373ee9b085c448c4ebdedb13b2f18ebe74df92f81a0d8deef35"
+    },
+    {
+      "path": "data/prepared/matbench_mp_is_metal/fold-1/samples.parquet",
+      "group": "prepared",
+      "bytes": 1392437,
+      "sha256": "ca237f9c3c2e6a33f64d74e8ffed1f3bde4b001924b9f8be883d4a130593c111",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "ca237f9c3c2e6a33f64d74e8ffed1f3bde4b001924b9f8be883d4a130593c111"
+    },
+    {
+      "path": "data/prepared/matbench_mp_is_metal/fold-2/samples.parquet",
+      "group": "prepared",
+      "bytes": 1393814,
+      "sha256": "43f0fb6ba93c7a2c92980715091d9dc2d01aa5560b11ceade02bb2e28bd0f43b",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "43f0fb6ba93c7a2c92980715091d9dc2d01aa5560b11ceade02bb2e28bd0f43b"
+    },
+    {
+      "path": "data/prepared/matbench_mp_is_metal/fold-3/samples.parquet",
+      "group": "prepared",
+      "bytes": 1392411,
+      "sha256": "20fbab35a60d12bda5c1af239fa55277a4f7c91857065ab91b4488035bb67d0d",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "20fbab35a60d12bda5c1af239fa55277a4f7c91857065ab91b4488035bb67d0d"
+    },
+    {
+      "path": "data/prepared/matbench_mp_is_metal/fold-4/samples.parquet",
+      "group": "prepared",
+      "bytes": 1392386,
+      "sha256": "49fdbe2ed61f8c34ed7367d44a5f4221af958480ad3c11765b03524476c1d4ff",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "49fdbe2ed61f8c34ed7367d44a5f4221af958480ad3c11765b03524476c1d4ff"
+    },
+    {
+      "path": "data/prepared/matbench_mp_is_metal/graphs.npz",
+      "group": "prepared",
+      "bytes": 294669075,
+      "sha256": "023cbb0c18558b51ef36aad59eac680c01bb64827d48469807b9e34b2cf22def",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "023cbb0c18558b51ef36aad59eac680c01bb64827d48469807b9e34b2cf22def"
+    },
+    {
+      "path": "data/prepared/matbench_perovskites/MATBENCH_PREPARE_REPORT.json",
+      "group": "prepared",
+      "bytes": 1951,
+      "sha256": "ee997af4685f6f2cdd39f2178c5615be4aa7d67fbbe2eaabd0225d8f442e3562",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "7513bd4f6690985fe1d47982d3196f217f9efc92a0d264c87959aab13b89701a",
+      "metadata_normalization": "Converted cache report paths to repository-relative paths; binary graph and parquet files unchanged."
+    },
+    {
+      "path": "data/prepared/matbench_perovskites/fold-0/samples.parquet",
+      "group": "prepared",
+      "bytes": 226813,
+      "sha256": "02a8e92a2939a1d615396016454de88d9080c93756c4d1acd990949e4147d56f",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "02a8e92a2939a1d615396016454de88d9080c93756c4d1acd990949e4147d56f"
+    },
+    {
+      "path": "data/prepared/matbench_perovskites/fold-1/samples.parquet",
+      "group": "prepared",
+      "bytes": 233670,
+      "sha256": "ec80ed8e1e788d0b15220899f77430915e95e72e9ac88cf34447610ed5346553",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "ec80ed8e1e788d0b15220899f77430915e95e72e9ac88cf34447610ed5346553"
+    },
+    {
+      "path": "data/prepared/matbench_perovskites/fold-2/samples.parquet",
+      "group": "prepared",
+      "bytes": 233631,
+      "sha256": "79edf5c5dd87890865939ab2edbd7c9db60805224fdcd1725520258a86f8276f",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "79edf5c5dd87890865939ab2edbd7c9db60805224fdcd1725520258a86f8276f"
+    },
+    {
+      "path": "data/prepared/matbench_perovskites/fold-3/samples.parquet",
+      "group": "prepared",
+      "bytes": 233638,
+      "sha256": "cffb35e039b4d9454a0dcad95eba6c8a2d19cd63c15a0709bf5e3d743b06b3a1",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "cffb35e039b4d9454a0dcad95eba6c8a2d19cd63c15a0709bf5e3d743b06b3a1"
+    },
+    {
+      "path": "data/prepared/matbench_perovskites/fold-4/samples.parquet",
+      "group": "prepared",
+      "bytes": 233838,
+      "sha256": "d4c5ae06fdc76a0c83cbbf70a01eea44b3f65a2a373c1493083d86de8959a99b",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "d4c5ae06fdc76a0c83cbbf70a01eea44b3f65a2a373c1493083d86de8959a99b"
+    },
+    {
+      "path": "data/prepared/matbench_perovskites/graphs.npz",
+      "group": "prepared",
+      "bytes": 4441752,
+      "sha256": "49f689b77fd3c6c6e61ca1216674caf6ecf49722c553494297c35d9230485fef",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "49f689b77fd3c6c6e61ca1216674caf6ecf49722c553494297c35d9230485fef"
+    },
+    {
+      "path": "data/prepared/matbench_phonons/MATBENCH_PREPARE_REPORT.json",
+      "group": "prepared",
+      "bytes": 1906,
+      "sha256": "92ee7cef0f6683ce19ab560fb53236b0eb4e42695c8d8c9dbf90f6001419ce5d",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "a2c48bc568c32b223bb8602499c31884a5a1b32a04e8a615d189e179ac7f8905",
+      "metadata_normalization": "Converted cache report paths to repository-relative paths; binary graph and parquet files unchanged."
+    },
+    {
+      "path": "data/prepared/matbench_phonons/fold-0/samples.parquet",
+      "group": "prepared",
+      "bytes": 27461,
+      "sha256": "7ffc9b258fd20cd4ab611ba08b7fbb820e6be0806f8b6458ec9b5d7b0ab2c12b",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "7ffc9b258fd20cd4ab611ba08b7fbb820e6be0806f8b6458ec9b5d7b0ab2c12b"
+    },
+    {
+      "path": "data/prepared/matbench_phonons/fold-1/samples.parquet",
+      "group": "prepared",
+      "bytes": 27972,
+      "sha256": "c92ca1d097b2fa0e99d79b1e9c40baa99e22832c6d3371664203ee613530f5f7",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "c92ca1d097b2fa0e99d79b1e9c40baa99e22832c6d3371664203ee613530f5f7"
+    },
+    {
+      "path": "data/prepared/matbench_phonons/fold-2/samples.parquet",
+      "group": "prepared",
+      "bytes": 27975,
+      "sha256": "aef45e27c48953f77cc34f15e896cc182e1ccdc35a10dec02bc69aa5c8011292",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "aef45e27c48953f77cc34f15e896cc182e1ccdc35a10dec02bc69aa5c8011292"
+    },
+    {
+      "path": "data/prepared/matbench_phonons/fold-3/samples.parquet",
+      "group": "prepared",
+      "bytes": 27964,
+      "sha256": "2d73f47f02068f4257e8ac4527ed62dc97801bd9ab3eddfe9f6a55343d11bed6",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "2d73f47f02068f4257e8ac4527ed62dc97801bd9ab3eddfe9f6a55343d11bed6"
+    },
+    {
+      "path": "data/prepared/matbench_phonons/fold-4/samples.parquet",
+      "group": "prepared",
+      "bytes": 27980,
+      "sha256": "aca9e1e755db4a1f215fb893488bb028ae476fcae1d3b7806cbfaad79ca0a041",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "aca9e1e755db4a1f215fb893488bb028ae476fcae1d3b7806cbfaad79ca0a041"
+    },
+    {
+      "path": "data/prepared/matbench_phonons/graphs.npz",
+      "group": "prepared",
+      "bytes": 646611,
+      "sha256": "14612aa9f00a1e0cb55a7bb713856a82b18740f6f07b474c5039a7fac51b2577",
+      "required": false,
+      "url": null,
+      "origin": "existing_source_copy",
+      "source_sha256": "14612aa9f00a1e0cb55a7bb713856a82b18740f6f07b474c5039a7fac51b2577"
+    },
+    {
+      "path": "data/raw/jarvis/jdft_3d-9-24-2025.json.zip",
+      "group": "jarvis",
+      "bytes": 48447610,
+      "sha256": "f9e0a3309f0000d5de1ec9e49c93963109ea45e63f451103f8f6595d2eabf7f5",
+      "required": true,
+      "url": "https://ndownloader.figshare.com/files/64391379",
+      "origin": "existing_source_copy",
+      "source_sha256": "f9e0a3309f0000d5de1ec9e49c93963109ea45e63f451103f8f6595d2eabf7f5"
+    },
+    {
+      "path": "data/raw/matbench/matbench_dielectric.json.gz",
+      "group": "matbench",
+      "bytes": 3608015,
+      "sha256": "83befa09bc2ec2f4b6143afc413157827a90e5e2e42c1eb507ccfa01bf26a1d6",
+      "required": true,
+      "url": "https://ndownloader.figshare.com/files/17476067",
+      "origin": "existing_source_copy",
+      "source_sha256": "83befa09bc2ec2f4b6143afc413157827a90e5e2e42c1eb507ccfa01bf26a1d6",
+      "dataset": "matbench_dielectric"
+    },
+    {
+      "path": "data/raw/matbench/matbench_expt_gap.json.gz",
+      "group": "matbench",
+      "bytes": 37193,
+      "sha256": "1e6816fb8e7132535b76cdac458c4d53944eca97e1ecb68e6a8fd853c9cedc3a",
+      "required": true,
+      "url": "https://ndownloader.figshare.com/files/17494814",
+      "origin": "official_download",
+      "dataset": "matbench_expt_gap",
+      "rows": 4604,
+      "columns": [
+        "composition",
+        "gap expt"
+      ]
+    },
+    {
+      "path": "data/raw/matbench/matbench_expt_is_metal.json.gz",
+      "group": "matbench",
+      "bytes": 34617,
+      "sha256": "80fb0854cff5d4657d812793f4748d5c23a9407f6c59bcf5b86c818ebaa6910f",
+      "required": true,
+      "url": "https://ndownloader.figshare.com/files/17494820",
+      "origin": "official_download",
+      "dataset": "matbench_expt_is_metal",
+      "rows": 4921,
+      "columns": [
+        "composition",
+        "is_metal"
+      ]
+    },
+    {
+      "path": "data/raw/matbench/matbench_glass.json.gz",
+      "group": "matbench",
+      "bytes": 39729,
+      "sha256": "36beb654e2a463ee2a6572105bea0ca2961eee7c7b26a25377bff2c3b338e53a",
+      "required": true,
+      "url": "https://ndownloader.figshare.com/files/17494637",
+      "origin": "official_download",
+      "dataset": "matbench_glass",
+      "rows": 5680,
+      "columns": [
+        "composition",
+        "gfa"
+      ]
+    },
+    {
+      "path": "data/raw/matbench/matbench_jdft2d.json.gz",
+      "group": "matbench",
+      "bytes": 267131,
+      "sha256": "26057dc4524e193e32abffb296ce819b58b6e11d1278cae329a2f97817a4eddf",
+      "required": true,
+      "url": "https://ndownloader.figshare.com/files/17476046",
+      "origin": "existing_source_copy",
+      "source_sha256": "26057dc4524e193e32abffb296ce819b58b6e11d1278cae329a2f97817a4eddf",
+      "dataset": "matbench_jdft2d"
+    },
+    {
+      "path": "data/raw/matbench/matbench_log_gvrh.json.gz",
+      "group": "matbench",
+      "bytes": 4166214,
+      "sha256": "098af941f4c663270f1fe21abf20ffad6fb85ecbfcba5786ceac03983ac29da7",
+      "required": true,
+      "url": "https://ndownloader.figshare.com/files/17476064",
+      "origin": "existing_source_copy",
+      "source_sha256": "098af941f4c663270f1fe21abf20ffad6fb85ecbfcba5786ceac03983ac29da7",
+      "dataset": "matbench_log_gvrh"
+    },
+    {
+      "path": "data/raw/matbench/matbench_log_kvrh.json.gz",
+      "group": "matbench",
+      "bytes": 4174387,
+      "sha256": "44b113ddb7e23aa18731a62c74afa7e5aa654199e0db5f951c8248a00955c9cd",
+      "required": true,
+      "url": "https://ndownloader.figshare.com/files/17476061",
+      "origin": "existing_source_copy",
+      "source_sha256": "44b113ddb7e23aa18731a62c74afa7e5aa654199e0db5f951c8248a00955c9cd",
+      "dataset": "matbench_log_kvrh"
+    },
+    {
+      "path": "data/raw/matbench/matbench_mp_e_form.json.gz",
+      "group": "matbench",
+      "bytes": 166734239,
+      "sha256": "dedcb1d4ba2e3e50dbdd45ba5bc647a00e9c2bcf8f8bf556dc8e92caa39eb21f",
+      "required": true,
+      "url": "https://ndownloader.figshare.com/files/17476028",
+      "origin": "existing_source_copy",
+      "source_sha256": "dedcb1d4ba2e3e50dbdd45ba5bc647a00e9c2bcf8f8bf556dc8e92caa39eb21f",
+      "dataset": "matbench_mp_e_form"
+    },
+    {
+      "path": "data/raw/matbench/matbench_mp_gap.json.gz",
+      "group": "matbench",
+      "bytes": 137068566,
+      "sha256": "58b65746bd88329986ed66031a2ac1369c7c522f7bc9f9081528e07097c2c057",
+      "required": true,
+      "url": "https://ndownloader.figshare.com/files/17084741",
+      "origin": "existing_source_copy",
+      "source_sha256": "58b65746bd88329986ed66031a2ac1369c7c522f7bc9f9081528e07097c2c057",
+      "dataset": "matbench_mp_gap"
+    },
+    {
+      "path": "data/raw/matbench/matbench_mp_is_metal.json.gz",
+      "group": "matbench",
+      "bytes": 136698078,
+      "sha256": "9a028ed5750a4c76ca36e9f3c8d48fe0bf3fb21b76ec2289e58ae7048d527919",
+      "required": true,
+      "url": "https://ndownloader.figshare.com/files/17476034",
+      "origin": "existing_source_copy",
+      "source_sha256": "9a028ed5750a4c76ca36e9f3c8d48fe0bf3fb21b76ec2289e58ae7048d527919",
+      "dataset": "matbench_mp_is_metal"
+    },
+    {
+      "path": "data/raw/matbench/matbench_perovskites.json.gz",
+      "group": "matbench",
+      "bytes": 4193112,
+      "sha256": "4641e2417f8ec8b50096d2230864468dfa08278dc9d257c327f65d0305278483",
+      "required": true,
+      "url": "https://ndownloader.figshare.com/files/17494805",
+      "origin": "existing_source_copy",
+      "source_sha256": "4641e2417f8ec8b50096d2230864468dfa08278dc9d257c327f65d0305278483",
+      "dataset": "matbench_perovskites"
+    },
+    {
+      "path": "data/raw/matbench/matbench_phonons.json.gz",
+      "group": "matbench",
+      "bytes": 459672,
+      "sha256": "4db551f21ec5f577e6202725f10e34dfc509aa7df3a6bdaac497da7f6dbbb9b3",
+      "required": true,
+      "url": "https://ndownloader.figshare.com/files/17476037",
+      "origin": "existing_source_copy",
+      "source_sha256": "4db551f21ec5f577e6202725f10e34dfc509aa7df3a6bdaac497da7f6dbbb9b3",
+      "dataset": "matbench_phonons"
+    },
+    {
+      "path": "data/raw/matbench/matbench_steels.json.gz",
+      "group": "matbench",
+      "bytes": 8836,
+      "sha256": "473bc4957b2ea5e6465aef84bc29bb48ac34db27d69ea4ec5f508745c6fae252",
+      "required": true,
+      "url": "https://ndownloader.figshare.com/files/17476040",
+      "origin": "official_download",
+      "dataset": "matbench_steels",
+      "rows": 312,
+      "columns": [
+        "composition",
+        "yield strength"
+      ]
+    },
+    {
+      "path": "data/raw/matbench_discovery/2022-10-19-wbm-computed-structure-entries+init-structs.json.bz2",
+      "group": "discovery",
+      "bytes": 104049739,
+      "sha256": "67934a2d44e47c96649c83a079088a90bfd4d42bc01786f99d5af81da83425be",
+      "required": true,
+      "url": "https://ndownloader.figshare.com/files/40344469",
+      "origin": "existing_source_copy",
+      "source_sha256": "67934a2d44e47c96649c83a079088a90bfd4d42bc01786f99d5af81da83425be"
+    },
+    {
+      "path": "data/raw/matbench_discovery/2023-02-07-mp-computed-structure-entries.json.gz",
+      "group": "discovery",
+      "bytes": 179351659,
+      "sha256": "553d6272f049a8f4ec26e503b89751e2616dd3af53d086545f6ea00f317a361f",
+      "required": true,
+      "url": "https://ndownloader.figshare.com/files/40344436",
+      "origin": "existing_source_copy",
+      "source_sha256": "553d6272f049a8f4ec26e503b89751e2616dd3af53d086545f6ea00f317a361f"
+    },
+    {
+      "path": "data/raw/matbench_discovery/2023-12-13-wbm-summary.csv.gz",
+      "group": "discovery",
+      "bytes": 12745632,
+      "sha256": "ff19e59d74115de9762fbc868c9f35900ae099c18f23e9c89d10589af1418225",
+      "required": true,
+      "url": "https://ndownloader.figshare.com/files/44225498",
+      "origin": "existing_source_copy",
+      "source_sha256": "ff19e59d74115de9762fbc868c9f35900ae099c18f23e9c89d10589af1418225"
+    },
+    {
+      "path": "data/raw/matbench_discovery/2024-08-04-wbm-initial-atoms.extxyz.zip",
+      "group": "discovery",
+      "bytes": 98164028,
+      "sha256": "8d783b938f510624577cdbef1d2e3c232cc04476c4b581c894a7ca1b172ba0d0",
+      "required": true,
+      "url": "https://ndownloader.figshare.com/files/48169597",
+      "origin": "existing_source_copy",
+      "source_sha256": "8d783b938f510624577cdbef1d2e3c232cc04476c4b581c894a7ca1b172ba0d0"
+    },
+    {
+      "path": "data/raw/matbench_discovery/2024-08-04-wbm-relaxed-atoms.extxyz.zip",
+      "group": "discovery",
+      "bytes": 99522982,
+      "sha256": "7660992d648927e9aeac4eedf3b3c74622feea1160c946d9f0090d47e38e3daa",
+      "required": true,
+      "url": "https://ndownloader.figshare.com/files/48169600",
+      "origin": "existing_source_copy",
+      "source_sha256": "7660992d648927e9aeac4eedf3b3c74622feea1160c946d9f0090d47e38e3daa"
+    }
+  ],
+  "notes": [
+    "All paths are relative to the repository root.",
+    "Raw data and derived caches are stored in this checkout but excluded from Git history.",
+    "Prepared cache report paths are normalized; graph NPZ and sample Parquet copies retain source checksums.",
+    "Prepared folds are reference caches, not final calibration or leakage-audited research splits."
+  ],
+  "totals": {
+    "files": 82,
+    "bytes": 2003780072
+  }
+}

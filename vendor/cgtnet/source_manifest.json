@@ -1,0 +1,84 @@
+{
+  "source_project": "matdata",
+  "source_subdirectory": "cgtnet_recovered/nextgen",
+  "snapshot_date": "2026-09-29",
+  "files": [
+    {
+      "path": "vendor/cgtnet/cgtnet_next/__init__.py",
+      "sha256": "ee3d7bdaaa3d0401a68e7d84660a35b26f677100a26ec522ad2968b587b24121"
+    },
+    {
+      "path": "vendor/cgtnet/cgtnet_next/baselines.py",
+      "sha256": "30e5553e3b8d460e6b5e49ec724a152fef6335306bf9da95a861a76c7cbd3d8b"
+    },
+    {
+      "path": "vendor/cgtnet/cgtnet_next/blocks/__init__.py",
+      "sha256": "f9f1152aa09f7306eb151fb5888d26a3eae3d425fd300bd7f50bd479231e4ab7"
+    },
+    {
+      "path": "vendor/cgtnet/cgtnet_next/blocks/conditioning.py",
+      "sha256": "28d6a9f0d90e4c4cbd642d9ec89d730d8ff5b7c8639b7d08dd5a6f196447a39c"
+    },
+    {
+      "path": "vendor/cgtnet/cgtnet_next/blocks/equivariant.py",
+      "sha256": "e8548e81c6e30f7bc47cad939b9cf5db17bafdc0ab70811e4029b7e47d98046a"
+    },
+    {
+      "path": "vendor/cgtnet/cgtnet_next/blocks/scalar.py",
+      "sha256": "37a6ff473130d6d2e9d5569af1a34ffc6b154dcb862b8d91c4a926d9c42c55fe"
+    },
+    {
+      "path": "vendor/cgtnet/cgtnet_next/cli.py",
+      "sha256": "01945189ee26e859f782edb64c9ed00f9352b18469c404d5dd8b1fb02f4872b6"
+    },
+    {
+      "path": "vendor/cgtnet/cgtnet_next/data.py",
+      "sha256": "fd3f67b3c00862ec749603a88e15ff86655c61be4a59aff44d21191118bc27aa"
+    },
+    {
+      "path": "vendor/cgtnet/cgtnet_next/dataset.py",
+      "sha256": "93e40ac54a631a843621f04e027c78cde3c5507795f8d06fab248ca9b01163ac"
+    },
+    {
+      "path": "vendor/cgtnet/cgtnet_next/experiment.py",
+      "sha256": "0eb6848144da8069425bcaaf720e79cb520124157af51bf41537dfb16e57c68b"
+    },
+    {
+      "path": "vendor/cgtnet/cgtnet_next/geometry.py",
+      "sha256": "dfa4bca44a1ab1a296bbebed9822a41998588f19d67ab8272f01d319ee567316"
+    },
+    {
+      "path": "vendor/cgtnet/cgtnet_next/heads.py",
+      "sha256": "09cba94e366711f5baf54c748fb855d8e35009cd8151bcc32edb40b92c3bdc8b"
+    },
+    {
+      "path": "vendor/cgtnet/cgtnet_next/manifest.py",
+      "sha256": "f00097e18eaab0589c08935e20997de775648796ba65327514e2153c3c851874"
+    },
+    {
+      "path": "vendor/cgtnet/cgtnet_next/metrics.py",
+      "sha256": "296edaa70af9110b8ce79c0a112eba5d3c91ea115896329618c1629b04dbb001"
+    },
+    {
+      "path": "vendor/cgtnet/cgtnet_next/models.py",
+      "sha256": "f734702a8d8f171b04af85e08f5f7bae35f1bbd7bce9b9932abf9ea9326d854b"
+    },
+    {
+      "path": "vendor/cgtnet/cgtnet_next/prepare.py",
+      "sha256": "df882cffe7d1b8911ec31589beba10eb8d76f534744b2b16388465f9b6c268b4"
+    },
+    {
+      "path": "vendor/cgtnet/cgtnet_next/radial.py",
+      "sha256": "2e8c82e89dfb600e9d4817b6936c46cdb2a8dc31730dd7913c10ad638299f914"
+    },
+    {
+      "path": "vendor/cgtnet/cgtnet_next/summary.py",
+      "sha256": "88d309dc4affee713b5523c9ba67ec7dd00a589ba180f4adf36c831121df4e44"
+    },
+    {
+      "path": "vendor/cgtnet/cgtnet_next/training.py",
+      "sha256": "c34561a022d91bc34345a41311abaefbdacd52bf3550005ac9dd7ba74d11cc42"
+    }
+  ],
+  "execution_validation": "not_run; reference source only"
+}

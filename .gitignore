@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.env
+.env.*
+!.env.example
+.codegraph/
+/artifacts/
+/outputs/
+/checkpoints/
+/data/raw/
+/data/prepared/
+*.part
+docs/research/sources/**/*.png
+docs/research/sources/**/*.txt
+docs/research/sources/**/matterchat-arxiv.pdf

@@ -1,0 +1,30 @@
+# Paths are relative to the repository root.
+manifest: data/manifest.json
+matbench:
+  version: v0.1
+  raw_dir: data/raw/matbench
+  prepared_dir: data/prepared
+  tasks:
+    - matbench_mp_is_metal
+    - matbench_expt_is_metal
+    - matbench_glass
+    - matbench_mp_gap
+    - matbench_expt_gap
+    - matbench_log_kvrh
+    - matbench_log_gvrh
+    - matbench_dielectric
+    - matbench_jdft2d
+    - matbench_phonons
+    - matbench_mp_e_form
+    - matbench_perovskites
+    - matbench_steels
+jarvis:
+  snapshot: data/raw/jarvis/jdft_3d-9-24-2025.json.zip
+  phase1_labels: [optb88vdw_bandgap, mbj_bandgap]
+  later_labels: [ehull, formation_energy_peratom, bulk_modulus_kv, shear_modulus_gv, magmom_outcar]
+matbench_discovery:
+  raw_dir: data/raw/matbench_discovery
+  stage: later_extension_separate_benchmark
+reference_encoder:
+  source_dir: vendor/cgtnet/cgtnet_next
+  integration_status: not_implemented

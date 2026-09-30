@@ -1,0 +1,163 @@
+{
+  "date": "2026-09-29",
+  "status": "read_only_source_audit_no_training",
+  "hardware_target": {
+    "source": "user_statement",
+    "gpu": "RTX 4090",
+    "vram_GB": 24,
+    "target_hardware_benchmark_completed": false
+  },
+  "jarvis": {
+    "path": "data/raw/jarvis/jdft_3d-9-24-2025.json.zip",
+    "bytes": 48447610,
+    "sha256": "f9e0a3309f0000d5de1ec9e49c93963109ea45e63f451103f8f6595d2eabf7f5",
+    "rows": 93902,
+    "unique_jid": 93902,
+    "atoms_dict_with_elements": 93902,
+    "fields": {
+      "optb88vdw_bandgap": {
+        "valid_finite": 93902,
+        "missing_or_nonfinite": 0,
+        "min": 0.0,
+        "max": 18.179,
+        "zero": 67062,
+        "classes_0_1_3_eV": {
+          "zero": 67062,
+          "gt0_lt1": 9900,
+          "ge1_lt3": 10008,
+          "ge3": 6932
+        }
+      },
+      "mbj_bandgap": {
+        "valid_finite": 21559,
+        "missing_or_nonfinite": 72343,
+        "min": 0.0,
+        "max": 32.563,
+        "zero": 12234,
+        "classes_0_1_3_eV": {
+          "zero": 12234,
+          "gt0_lt1": 1641,
+          "ge1_lt3": 3571,
+          "ge3": 4113
+        }
+      },
+      "ehull": {
+        "valid_finite": 93902,
+        "missing_or_nonfinite": 0,
+        "min": 0.0,
+        "max": 9.2516,
+        "zero": 6325,
+        "le_0.05_eV_atom": 9339
+      },
+      "formation_energy_peratom": {
+        "valid_finite": 93902,
+        "missing_or_nonfinite": 0,
+        "min": -4.42304,
+        "max": 5.35967,
+        "zero": 140
+      },
+      "magmom_outcar": {
+        "valid_finite": 92170,
+        "missing_or_nonfinite": 1732,
+        "min": -68.52900000000001,
+        "max": 75.388,
+        "zero": 69093
+      },
+      "bulk_modulus_kv": {
+        "valid_finite": 32433,
+        "missing_or_nonfinite": 61469,
+        "min": -24.59,
+        "max": 470.81,
+        "zero": 246,
+        "nonpositive": 536
+      },
+      "shear_modulus_gv": {
+        "valid_finite": 32433,
+        "missing_or_nonfinite": 61469,
+        "min": -25.0,
+        "max": 529.3,
+        "zero": 244,
+        "nonpositive": 2667
+      }
+    }
+  },
+  "matbench": {
+    "mp_is_metal": {
+      "path": "data/raw/matbench/matbench_mp_is_metal.json.gz",
+      "bytes": 136698078,
+      "sha256": "9a028ed5750a4c76ca36e9f3c8d48fe0bf3fb21b76ec2289e58ae7048d527919",
+      "rows": 106113,
+      "columns": [
+        "structure",
+        "is_metal"
+      ],
+      "true": 46151,
+      "false": 59962
+    },
+    "raw_files_in_confirmed_cache": [
+      "matbench_dielectric.json.gz",
+      "matbench_expt_gap.json.gz",
+      "matbench_expt_is_metal.json.gz",
+      "matbench_glass.json.gz",
+      "matbench_jdft2d.json.gz",
+      "matbench_log_gvrh.json.gz",
+      "matbench_log_kvrh.json.gz",
+      "matbench_mp_e_form.json.gz",
+      "matbench_mp_gap.json.gz",
+      "matbench_mp_is_metal.json.gz",
+      "matbench_perovskites.json.gz",
+      "matbench_phonons.json.gz",
+      "matbench_steels.json.gz"
+    ],
+    "composition_datasets": {
+      "matbench_expt_gap": {
+        "path": "data/raw/matbench/matbench_expt_gap.json.gz",
+        "bytes": 37193,
+        "sha256": "1e6816fb8e7132535b76cdac458c4d53944eca97e1ecb68e6a8fd853c9cedc3a",
+        "rows": 4604,
+        "columns": [
+          "composition",
+          "gap expt"
+        ]
+      },
+      "matbench_expt_is_metal": {
+        "path": "data/raw/matbench/matbench_expt_is_metal.json.gz",
+        "bytes": 34617,
+        "sha256": "80fb0854cff5d4657d812793f4748d5c23a9407f6c59bcf5b86c818ebaa6910f",
+        "rows": 4921,
+        "columns": [
+          "composition",
+          "is_metal"
+        ]
+      },
+      "matbench_glass": {
+        "path": "data/raw/matbench/matbench_glass.json.gz",
+        "bytes": 39729,
+        "sha256": "36beb654e2a463ee2a6572105bea0ca2961eee7c7b26a25377bff2c3b338e53a",
+        "rows": 5680,
+        "columns": [
+          "composition",
+          "gfa"
+        ]
+      },
+      "matbench_steels": {
+        "path": "data/raw/matbench/matbench_steels.json.gz",
+        "bytes": 8836,
+        "sha256": "473bc4957b2ea5e6465aef84bc29bb48ac34db27d69ea4ec5f508745c6fae252",
+        "rows": 312,
+        "columns": [
+          "composition",
+          "yield strength"
+        ]
+      }
+    }
+  },
+  "path_base": "repository_root",
+  "repository_import": {
+    "date": "2026-09-29",
+    "manifest": "data/manifest.json",
+    "raw_payloads_sha256_verified": true,
+    "source_files_modified": false,
+    "datasets": "13 Matbench tasks, JARVIS DFT, 5 Matbench Discovery snapshots; 9 optional prepared task caches"
+  }
+}
