@@ -1,0 +1,11 @@
+{
+  "id": "jv_mbj_gap_bins",
+  "source_target": "mbj_bandgap",
+  "target_kind": "classification",
+  "label_transform": "gap_bins",
+  "question": "Which MBJ band gap interval contains this crystal's band gap?",
+  "classes": ["0 eV", "greater than 0 and less than 1 eV", "at least 1 and less than 3 eV", "at least 3 eV"],
+  "metric": "macro_f1",
+  "input_modality": "structure",
+  "protocol": "custom_snapshot"
+}

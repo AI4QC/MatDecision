@@ -1,0 +1,50 @@
+schema_version: 2
+dataset:
+  provider: jsonl
+checkpoint:
+  store: torch
+mode: f1
+data_dir: artifacts/datasets/mb_mp_is_metal/fold0
+seed: 17
+device: cuda:0
+representation: compact
+max_tokens: 512
+decision:
+  family: this_that
+  name: flock-io/this-that-model-1.0
+  revision: 3d927195c4f9845efe66c5715883a7a0f42b1239
+  dtype: bfloat16
+  gradient_checkpointing: true
+  lora:
+    rank: 16
+    alpha: 32
+    dropout: 0.05
+    target_modules: [q_proj, k_proj, v_proj, o_proj, in_proj_qkv, in_proj_z, in_proj_b, in_proj_a, out_proj]
+graph:
+  encoder: cgtnet_r
+  builder: periodic
+  checkpoint: outputs/b2/best.pt
+  frozen: true
+  hidden_dim: 128
+  num_layers: 4
+  num_heads: 4
+  num_radial: 32
+  cutoff: 6.0
+  dropout: 0.0
+  max_edges: 200000
+  max_batch_nodes: 20000
+  max_batch_edges: 400000
+train:
+  optimizer: adamw
+  schedule: warmup_constant
+  batch_size: 2
+  accumulation: 16
+  epochs: 5
+  lr: 0.0005
+  weight_decay: 0.01
+  patience: 2
+  warmup_ratio: 0.05
+  clip_norm: 1.0
+decision_checkpoint: outputs/d1/best.pt
+freeze_decision: true
+fusion_dim: 128

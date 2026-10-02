@@ -32,4 +32,4 @@ matbench_discovery:
   stage: later_extension_separate_benchmark
 reference_encoder:
   source_dir: vendor/cgtnet/cgtnet_next
-  integration_status: not_implemented
+  integration_status: cgtnet_r_adapter_local_correctness_tested
