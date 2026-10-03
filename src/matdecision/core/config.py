@@ -44,6 +44,7 @@ def normalize_config(config, *, import_plugins=False):
     if import_plugins:
         load_plugins(c.get("plugins", []))
     c["schema_version"] = CONFIG_VERSION
+    c.setdefault("numerics", {}).setdefault("deterministic", True)
     r.MODELS.resolve(c["mode"])
     c.setdefault("dataset", {}).setdefault("provider", "jsonl")
     c.setdefault("checkpoint", {}).setdefault("store", "torch")

@@ -76,3 +76,23 @@ python -m matdecision.evaluate --checkpoint outputs/extension/best.pt --plugin e
 - 此处兼容性是已测试接口与格式的承诺，不保证任意未来第三方库升级后数值完全一致。破坏契约的实现应提升注册 API 版本并提供迁移；不要复用旧版本号隐藏变化。
 
 真实权重兼容性检查入口为 `scripts/validate_checkpoint_compatibility.py`，Slurm 包装为 `scripts/slurm/checkpoint_compatibility.sbatch`。每个模型单独占用 1 GPU，对比旧预测，再执行 v1 → v2 保存/加载对比；不覆盖旧输出。
+
+## 确定性数值策略（2026-10-03）
+
+统一入口现在默认启用 `numerics.deterministic: true`，旧配置和旧 checkpoint 缺少此字段时也采用该默认值。策略在训练初始化及 build_model（包括 checkpoint 恢复）时应用，使用 PyTorch 确定性算法，禁止 warn-only 回退，关闭 TF32/cuDNN benchmark，并要求 `CUBLAS_WORKSPACE_CONFIG=:4096:8` 或 `:16:8`。Slurm 包装在进程启动前设置该环境变量；不支持的确定性算子会明确报错。训练 run.json 记录实际数值设置。
+
+这属于**进程级**执行策略，不是模型参数；同一进程内调用者切换它会影响后续 PyTorch 运算。显式设置 false 可解除确定性算法要求，但不会自动还原已应用的其他后端设置，也不保证多次结果一致。新插件也必须遵守此约定；如需不同数值策略，应使用独立进程。跨硬件、PyTorch/CUDA 版本的逐位一致性不在承诺范围内。确定性内核可能影响速度，需重新测量性能。
+
+原因：原版 CGTNet 的 CUDA scatter-add 存在归约顺序波动；FP32 微小差异通过 F2 连接器投影并转换成 BF16 后，可使最终 logits 显著变化。相同旧代码、旧 checkpoint 连续推理也能复现，因此一次历史随机输出不能作为逐位稳定的参考。没有改动 vendor 源码、数据、权重、标签、表示、图边或容差。
+
+兼容性检查的两种模式：
+
+```bash
+# 严格对比已有历史预测；不匹配仍然失败。
+python scripts/validate_checkpoint_compatibility.py --source outputs/old-run --output outputs/check-history
+
+# 独立运行与 checkpoint 训练源码哈希一致的旧源码，再做公平的确定性对照。
+python scripts/validate_checkpoint_compatibility.py --source outputs/old-run --output outputs/check-source --legacy-root /path/to/archived-repository
+```
+
+第二种模式不会修改旧源码或历史预测；它在独立进程中读取原版模型代码，只应用相同数值策略。验证包括原版/新版实际输入批次（token、图边、标签等）的哈希相等、双方重复推理精确一致、原版/新版 logits 的严格误差检查、v1→v2 重载，以及运行前后输入文件 SHA-256 相等。容差仍为 rtol=1e-4、atol=1e-5。历史预测偏差单独保存在 `historical_predictions`，原先失败不被改写为通过；`passed` 仅针对报告中声明的 oracle 和检查范围。

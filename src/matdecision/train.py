@@ -10,6 +10,7 @@ import time
 import torch
 from matdecision.core.config import normalize_config, task_adapter
 from matdecision.optimization import make_optimizer, make_schedule
+from matdecision.numerics import configure_numerics, numerical_state
 from matdecision.io import write_json, digest, file_hash
 from matdecision.runtime import (
     seed_everything,
@@ -30,6 +31,7 @@ def run(config, output):
     output = Path(output)
     if output.exists():
         raise FileExistsError(f"Refusing to overwrite run: {output}")
+    configure_numerics(config)
     seed_everything(config.get("seed", 17))
     torch.set_num_threads(config.get("cpu_threads", 2))
     device = config.get("device", "cpu")
@@ -100,6 +102,7 @@ def run(config, output):
                 ]
             },
             test_only=model.test_only,
+            numerics=numerical_state(),
         ),
     )
     train_loader = loader(partitions["train"], model, config, task, shuffle=True)

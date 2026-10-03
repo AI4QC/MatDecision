@@ -9,6 +9,7 @@ import torch
 import yaml
 from torch.utils.data import DataLoader
 from matdecision.core.config import normalize_config, task_adapter
+from matdecision.numerics import configure_numerics
 from matdecision.core.registry import MODELS, DATASETS
 from matdecision.core.interfaces import Predictor, DatasetProvider, DatasetBundle
 from matdecision.checkpoints import (
@@ -63,6 +64,7 @@ def load_dataset(config):
 
 def build_model(config, task, metadata=None, initialize_sources=True):
     config = normalize_config(config)
+    configure_numerics(config)
     adapter = task_adapter(task)
     model = MODELS.create(config["mode"], config, adapter)
     if not isinstance(model, Predictor):
