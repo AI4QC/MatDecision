@@ -6,7 +6,7 @@ from conftest import tiny_config
 from matdecision.train import run
 from matdecision.runtime import load_checkpoint, load_dataset, loader, infer, build_model
 from matdecision.evaluate import evaluate
-from matdecision.io import read_json
+from matdecision.io import read_json, write_json
 from matdecision.metrics import probabilities, classification_metrics
 from matdecision.calibrate import fit_temperature
 
@@ -27,6 +27,16 @@ def test_train_save_reload_calibrate(dataset,tmp_path,mode):
     assert cal['fitted_partition']=='cal' and cal['n_calibration']==4
     assert read_json(output/'history.json')[-1]['optimizer_steps']==4
     with pytest.raises(FileExistsError): run(config,output)
+
+
+def test_task_without_target_kind_saves_checkpoint(dataset,tmp_path):
+    task=read_json(dataset/'task.json')
+    del task['target_kind']
+    write_json(dataset/'task.json',task)
+    config=tiny_config(dataset)
+    config['train']['max_steps']=1
+    run(config,tmp_path/'default-kind')
+    assert (tmp_path/'default-kind'/'best.pt').is_file()
 
 
 def test_gnn_fold_warmstart_and_mismatch(dataset,tmp_path):

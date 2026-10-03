@@ -9,6 +9,7 @@ from . import registry as r
 
 API_VERSION = 1
 CONFIG_VERSION = 2
+DEFAULT_TARGET_KIND = "classification"
 
 
 def load_plugins(modules=()):
@@ -55,7 +56,7 @@ def normalize_config(config, *, import_plugins=False):
 
 def task_adapter(spec):
     ensure_builtins()
-    adapter = r.TASKS.create(spec.get("target_kind", "classification"), spec)
+    adapter = r.TASKS.create(spec.get("target_kind", DEFAULT_TARGET_KIND), spec)
     from .interfaces import TaskAdapter
 
     if not isinstance(adapter, TaskAdapter):
@@ -83,7 +84,7 @@ def registry_manifest(config, task, model):
     """Capture only declared/used components, allowing independent plugin namespaces."""
     selected = {
         "model": (r.MODELS, config["mode"]),
-        "task": (r.TASKS, task["target_kind"]),
+        "task": (r.TASKS, task.get("target_kind", DEFAULT_TARGET_KIND)),
         "dataset": (r.DATASETS, config.get("dataset", {}).get("provider", "jsonl")),
         "checkpoint": (
             r.CHECKPOINT_STORES,
