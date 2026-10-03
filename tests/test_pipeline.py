@@ -39,6 +39,21 @@ def test_task_without_target_kind_saves_checkpoint(dataset,tmp_path):
     assert (tmp_path/'default-kind'/'best.pt').is_file()
 
 
+def test_prediction_fields_same_with_and_without_labels():
+    from matdecision.calibrate import TemperatureCalibrator
+    from matdecision.core.config import task_adapter
+    objective=task_adapter(dict(id='t',question='Metal?',classes=['no','yes']))
+    calibrator=TemperatureCalibrator()
+    calibrator.temperature=2.0
+    z=[[2.0,0.0]]
+    unlabelled=objective.prediction_records(['a'],z,calibrator)[0]
+    labelled=objective.prediction_records(['a'],z,calibrator,labels=[0])[0]
+    for key in ('probabilities','calibrated_probabilities','prediction'):
+        assert unlabelled[key]==labelled[key]
+    np.testing.assert_allclose(unlabelled['probabilities'],probabilities(z)[0])
+    np.testing.assert_allclose(unlabelled['calibrated_probabilities'],probabilities(z,2.0)[0])
+
+
 def test_gnn_fold_warmstart_and_mismatch(dataset,tmp_path):
     config=tiny_config(dataset,'gnn')
     run(config,tmp_path/'gnn')

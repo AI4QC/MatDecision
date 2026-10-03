@@ -67,7 +67,9 @@ class ClassificationTask(TaskAdapter):
                 id=key,
                 classes=self.spec["classes"],
                 logits=list(z),
-                probabilities=q.tolist(),
+                # Same field meanings with or without labels: raw vs calibrated.
+                probabilities=p.tolist(),
+                calibrated_probabilities=q.tolist(),
                 prediction=self.spec["classes"][int(q.argmax())],
             )
             from matdecision.calibrate import IdentityCalibrator
@@ -80,8 +82,6 @@ class ClassificationTask(TaskAdapter):
             if labels is not None:
                 record.update(
                     label=labels[i],
-                    probabilities=p.tolist(),
-                    calibrated_probabilities=q.tolist(),
                     predicted_class=int(q.argmax()),
                     entropy=float(-np.sum(q * np.log(np.clip(q, 1e-15, 1)))),
                     one_minus_max_probability=float(1 - q.max()),

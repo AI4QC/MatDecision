@@ -112,7 +112,7 @@ python -m matdecision.benchmark --checkpoint outputs/d1/best.pt \
   --device cuda:0 --samples 1000 --output outputs/d1-latency.json
 ```
 
-evaluate 的温度只拟合 cal，并绑定 checkpoint SHA-256。Brier 使用逐样本所有类别平方误差之和的均值，二分类数值是正类单列 Brier 的两倍。ECE 用 15 个等宽置信度区间。输出的熵／1−max(p) 只是待验证的分类不确定性分数，不是回归误差条，也没有分解 epistemic/aleatoric uncertainty。
+evaluate 的温度只拟合 cal，并绑定 checkpoint SHA-256。Brier 使用逐样本所有类别平方误差之和的均值，二分类数值是正类单列 Brier 的两倍。ECE 用 15 个等宽置信度区间。evaluate 与 predict 的逐样本输出字段含义一致：`probabilities` 为原始概率，`calibrated_probabilities` 为校准后概率，`prediction` 取校准后概率的最大类。输出的熵／1−max(p) 只是待验证的分类不确定性分数，不是回归误差条，也没有分解 epistemic/aleatoric uncertainty。
 
 benchmark 测 batch=1，覆盖文本生成、分词、构图、模型前向和概率传回 CPU；预热后用不同测试样本计时，CUDA 同步，报告 p50/p95 与吞吐。要求至少指定数量的独立样本，不重复一条材料凑满 1000。当前没有缓存流程对照或专用 GNN ensemble／MatterChat 同机比较，因此不能声称比它们更快。
 
