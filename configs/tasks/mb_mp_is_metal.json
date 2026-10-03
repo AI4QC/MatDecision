@@ -1,0 +1,11 @@
+{
+  "id": "mb_mp_is_metal",
+  "source_dataset": "matbench_mp_is_metal",
+  "source_target": "is_metal",
+  "target_kind": "classification",
+  "question": "Is this crystal metallic according to the Materials Project DFT classification?",
+  "classes": ["nonmetal", "metal"],
+  "positive_class": 1,
+  "metric": "roc_auc",
+  "input_modality": "structure"
+}

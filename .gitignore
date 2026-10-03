@@ -15,3 +15,5 @@ __pycache__/
 docs/research/sources/**/*.png
 docs/research/sources/**/*.txt
 docs/research/sources/**/matterchat-arxiv.pdf
+*.egg-info/
+.venv-gpu/

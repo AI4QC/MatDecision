@@ -1,0 +1,665 @@
+{
+  "models": {
+    "pure": {
+      "source": "outputs/slurm-validation-20261002/pure",
+      "passed": true,
+      "historical_predictions": {
+        "cal": {
+          "max_absolute_error": 0.0,
+          "within_original_tolerance": true
+        },
+        "test": {
+          "max_absolute_error": 0.0,
+          "within_original_tolerance": true
+        }
+      },
+      "partitions": {
+        "cal": {
+          "samples": 13,
+          "legacy_max_absolute_error": 0.0,
+          "repeat_max_absolute_error": 0.0,
+          "input_batches_identical": true,
+          "roundtrip_max_absolute_error": 0.0
+        },
+        "test": {
+          "samples": 26,
+          "legacy_max_absolute_error": 0.0,
+          "repeat_max_absolute_error": 0.0,
+          "input_batches_identical": true,
+          "roundtrip_max_absolute_error": 0.0
+        }
+      },
+      "backward_smoke": {
+        "passed": true,
+        "loss": 0.5653667449951172,
+        "gradient_tensors": 228,
+        "weights_unchanged": true,
+        "optimizer_steps": 0
+      },
+      "old_format": 1,
+      "new_format": 2,
+      "gpu": "NVIDIA GeForce RTX 4090",
+      "oracle": "hash_verified_legacy_source_same_numerical_policy",
+      "legacy_source_hash": "c3081d03a18b7e31d243689e3a401ad1abeb9de66d463a11fdb8b1d8d23983df",
+      "current_source_hash": "ede8c772f319b015a56ce1f41aecd72a7dc7f0b9f04b21cf605b2564e4139750",
+      "numerics": {
+        "policy_version": 1,
+        "deterministic": true,
+        "warn_only": false,
+        "cublas_workspace_config": ":4096:8",
+        "cudnn_benchmark": false,
+        "cudnn_deterministic": true,
+        "matmul_tf32": false,
+        "cudnn_tf32": false
+      },
+      "protected_file_count": 7,
+      "inputs_unchanged": true
+    },
+    "gnn": {
+      "source": "outputs/slurm-validation-20261002/gnn",
+      "passed": true,
+      "historical_predictions": {
+        "cal": {
+          "max_absolute_error": 2.7567148208618164e-07,
+          "within_original_tolerance": true
+        },
+        "test": {
+          "max_absolute_error": 2.384185791015625e-07,
+          "within_original_tolerance": true
+        }
+      },
+      "partitions": {
+        "cal": {
+          "samples": 13,
+          "legacy_max_absolute_error": 0.0,
+          "repeat_max_absolute_error": 0.0,
+          "input_batches_identical": true,
+          "roundtrip_max_absolute_error": 0.0
+        },
+        "test": {
+          "samples": 26,
+          "legacy_max_absolute_error": 0.0,
+          "repeat_max_absolute_error": 0.0,
+          "input_batches_identical": true,
+          "roundtrip_max_absolute_error": 0.0
+        }
+      },
+      "backward_smoke": {
+        "passed": true,
+        "loss": 0.6025144457817078,
+        "gradient_tensors": 73,
+        "weights_unchanged": true,
+        "optimizer_steps": 0
+      },
+      "old_format": 1,
+      "new_format": 2,
+      "gpu": "NVIDIA GeForce RTX 4090",
+      "oracle": "hash_verified_legacy_source_same_numerical_policy",
+      "legacy_source_hash": "c3081d03a18b7e31d243689e3a401ad1abeb9de66d463a11fdb8b1d8d23983df",
+      "current_source_hash": "ede8c772f319b015a56ce1f41aecd72a7dc7f0b9f04b21cf605b2564e4139750",
+      "numerics": {
+        "policy_version": 1,
+        "deterministic": true,
+        "warn_only": false,
+        "cublas_workspace_config": ":4096:8",
+        "cudnn_benchmark": false,
+        "cudnn_deterministic": true,
+        "matmul_tf32": false,
+        "cudnn_tf32": false
+      },
+      "protected_file_count": 7,
+      "inputs_unchanged": true
+    },
+    "f1": {
+      "source": "outputs/slurm-validation-20261002/f1",
+      "passed": true,
+      "historical_predictions": {
+        "cal": {
+          "max_absolute_error": 7.450580596923828e-08,
+          "within_original_tolerance": true
+        },
+        "test": {
+          "max_absolute_error": 8.940696716308594e-08,
+          "within_original_tolerance": true
+        }
+      },
+      "partitions": {
+        "cal": {
+          "samples": 13,
+          "legacy_max_absolute_error": 0.0,
+          "repeat_max_absolute_error": 0.0,
+          "input_batches_identical": true,
+          "roundtrip_max_absolute_error": 0.0
+        },
+        "test": {
+          "samples": 26,
+          "legacy_max_absolute_error": 0.0,
+          "repeat_max_absolute_error": 0.0,
+          "input_batches_identical": true,
+          "roundtrip_max_absolute_error": 0.0
+        }
+      },
+      "backward_smoke": {
+        "passed": true,
+        "loss": 0.7725462913513184,
+        "gradient_tensors": 10,
+        "weights_unchanged": true,
+        "optimizer_steps": 0
+      },
+      "old_format": 1,
+      "new_format": 2,
+      "gpu": "NVIDIA GeForce RTX 4090",
+      "oracle": "hash_verified_legacy_source_same_numerical_policy",
+      "legacy_source_hash": "c3081d03a18b7e31d243689e3a401ad1abeb9de66d463a11fdb8b1d8d23983df",
+      "current_source_hash": "ede8c772f319b015a56ce1f41aecd72a7dc7f0b9f04b21cf605b2564e4139750",
+      "numerics": {
+        "policy_version": 1,
+        "deterministic": true,
+        "warn_only": false,
+        "cublas_workspace_config": ":4096:8",
+        "cudnn_benchmark": false,
+        "cudnn_deterministic": true,
+        "matmul_tf32": false,
+        "cudnn_tf32": false
+      },
+      "protected_file_count": 7,
+      "inputs_unchanged": true
+    },
+    "f2": {
+      "source": "outputs/slurm-validation-20261002/f2",
+      "passed": true,
+      "historical_predictions": {
+        "cal": {
+          "max_absolute_error": 0.125,
+          "within_original_tolerance": false
+        },
+        "test": {
+          "max_absolute_error": 0.125,
+          "within_original_tolerance": false
+        }
+      },
+      "partitions": {
+        "cal": {
+          "samples": 13,
+          "legacy_max_absolute_error": 0.0,
+          "repeat_max_absolute_error": 0.0,
+          "input_batches_identical": true,
+          "roundtrip_max_absolute_error": 0.0
+        },
+        "test": {
+          "samples": 26,
+          "legacy_max_absolute_error": 0.0,
+          "repeat_max_absolute_error": 0.0,
+          "input_batches_identical": true,
+          "roundtrip_max_absolute_error": 0.0
+        }
+      },
+      "backward_smoke": {
+        "passed": true,
+        "loss": 0.9179999828338623,
+        "gradient_tensors": 9,
+        "weights_unchanged": true,
+        "optimizer_steps": 0
+      },
+      "old_format": 1,
+      "new_format": 2,
+      "gpu": "NVIDIA GeForce RTX 4090",
+      "oracle": "hash_verified_legacy_source_same_numerical_policy",
+      "legacy_source_hash": "c3081d03a18b7e31d243689e3a401ad1abeb9de66d463a11fdb8b1d8d23983df",
+      "current_source_hash": "ede8c772f319b015a56ce1f41aecd72a7dc7f0b9f04b21cf605b2564e4139750",
+      "numerics": {
+        "policy_version": 1,
+        "deterministic": true,
+        "warn_only": false,
+        "cublas_workspace_config": ":4096:8",
+        "cudnn_benchmark": false,
+        "cudnn_deterministic": true,
+        "matmul_tf32": false,
+        "cudnn_tf32": false
+      },
+      "protected_file_count": 7,
+      "inputs_unchanged": true
+    }
+  },
+  "protected_inputs_before": {
+    "artifacts/datasets/slurm-smoke-20261002/audit.json": {
+      "bytes": 4069,
+      "sha256": "5d70f260d619c0b939bf8a868c0dffae6f67ab3ef9d172c307e390c4400fdec0"
+    },
+    "artifacts/datasets/slurm-smoke-20261002/rows.jsonl": {
+      "bytes": 390005,
+      "sha256": "154a464a645df891f0da18dfd6068b1e27e2ca02b28cf52e7ed013a7488d887b"
+    },
+    "artifacts/datasets/slurm-smoke-20261002/split.json": {
+      "bytes": 3946,
+      "sha256": "310a39ae3801f89aef871e8ae2960132dccc67ff1473255178b2376d95f8c27f"
+    },
+    "artifacts/datasets/slurm-smoke-20261002/task.json": {
+      "bytes": 363,
+      "sha256": "4a9d15452ab6c2c21999eac34e14ee0971e283f41e7638ee3ed9d3b6fb217e72"
+    },
+    "artifacts/smoke-local/data/rows.jsonl": {
+      "bytes": 15213,
+      "sha256": "cfa368da7a3abfd010de8cd160bf86469eafcbfbf0926e7c258580dbb2917aa3"
+    },
+    "artifacts/smoke-local/data/split.json": {
+      "bytes": 417,
+      "sha256": "a48e1ae6874c8ae314f86e9d591f7c0d705dd655742610c2d463a1ab43fe1ebb"
+    },
+    "artifacts/smoke-local/data/task.json": {
+      "bytes": 152,
+      "sha256": "d724dd0bddfaf9972129ae36a2861cfc38ff3565c2300a8ce12d5f6020cef534"
+    },
+    "data/README.md": {
+      "bytes": 2464,
+      "sha256": "fec5a008cfa0d6c0e0d903c14fba8cc8cfb729293e5d60cc74cecd1149112d34"
+    },
+    "data/manifest.json": {
+      "bytes": 35213,
+      "sha256": "030b2f5736d2a43c9432b6b6203468aae0a5c57da92b2a0fed953babcee415be"
+    },
+    "data/metadata/matminer_matbench_registry.json": {
+      "bytes": 25948,
+      "sha256": "199d6303f14a02d6cb064d51055353803edcbd714c6dcdaa27386378b5f2f4c0"
+    },
+    "data/raw/matbench/matbench_mp_is_metal.json.gz": {
+      "bytes": 136698078,
+      "sha256": "9a028ed5750a4c76ca36e9f3c8d48fe0bf3fb21b76ec2289e58ae7048d527919"
+    },
+    "outputs/slurm-validation-20261002/pure/run.json": {
+      "bytes": 24296,
+      "sha256": "842ae61de9f9fc05e3018b78ed21a243d707e9766d98acdfe25ae2b88238c5e4"
+    },
+    "outputs/slurm-validation-20261002/pure/history.json": {
+      "bytes": 125,
+      "sha256": "7d18dae122ddcdcf453263e69746a4907033c3eb2120313093c01645b391974b"
+    },
+    "outputs/slurm-validation-20261002/pure/training_profile.json": {
+      "bytes": 288,
+      "sha256": "53d5e18d34746cd304f7c5fe482e5d4083c677263ca9febe818c5f40ea416f5e"
+    },
+    "outputs/slurm-validation-20261002/pure/first_step_gradients.json": {
+      "bytes": 37491,
+      "sha256": "f008da8ec65a55c5bbde92ef144c9d84d698d5e5613bb33ce54e54ce6d0e89cb"
+    },
+    "outputs/slurm-validation-20261002/pure/gpu_validation.json": {
+      "bytes": 497,
+      "sha256": "aaf99970dda0b8343fe3ff5e1e9b2c307c23d0563d7bc13ef470ed3d251eacab"
+    },
+    "outputs/slurm-validation-20261002/pure/best.pt": {
+      "bytes": 29607336,
+      "sha256": "510d60e0a937f88cbdd5661407efc781efec6f0bf892dddddac3d42bb56aa228"
+    },
+    "outputs/slurm-validation-20261002/pure/evaluation/cal_predictions.jsonl": {
+      "bytes": 3974,
+      "sha256": "a6c32b075b146481534fdce0305215a09c2efbf300987ed8c5a414b063d2f61b"
+    },
+    "outputs/slurm-validation-20261002/pure/evaluation/test_predictions.jsonl": {
+      "bytes": 7948,
+      "sha256": "6c6f1f828938eb68c77864959d986d8bf0789ea58dba331af6cfeadf01e4ebad"
+    },
+    "outputs/slurm-validation-20261002/pure/evaluation/calibration.json": {
+      "bytes": 617,
+      "sha256": "f52bf78ec56108220f2a6c70af1a516eea40ba4793b24f7b4e2d8a2bfd86a76c"
+    },
+    "outputs/slurm-validation-20261002/pure/evaluation/metrics.json": {
+      "bytes": 14128,
+      "sha256": "9c6a9a466282d54064f7cce8c4db7b02092a090da79a409bb1157418e6a0ea0c"
+    },
+    "outputs/slurm-validation-20261002/gnn/training_profile.json": {
+      "bytes": 287,
+      "sha256": "af3df6f92d5771a447cc64402a6dcc1d19fd4b43c08a5fa427ce869241191589"
+    },
+    "outputs/slurm-validation-20261002/gnn/first_step_gradients.json": {
+      "bytes": 8979,
+      "sha256": "aa826d89f9fcb06dba35a7f1f0813639321fb4eb6519742044ea5fdde93d4566"
+    },
+    "outputs/slurm-validation-20261002/gnn/run.json": {
+      "bytes": 5875,
+      "sha256": "db5c24d8fa5a49139397400aa50f79195b73c7bfbd3d74f1c11528b280fb2c59"
+    },
+    "outputs/slurm-validation-20261002/gnn/history.json": {
+      "bytes": 249,
+      "sha256": "ae2fb9de3a9d179f4cb5c0e4763761e00dae823ae9d9214d435c1d1ab8625474"
+    },
+    "outputs/slurm-validation-20261002/gnn/best.pt": {
+      "bytes": 2797454,
+      "sha256": "c80072d3f9bbe03c1c0cc20b3cb168674675eea178e967d9d9716a011f92987a"
+    },
+    "outputs/slurm-validation-20261002/gnn/gpu_validation.json": {
+      "bytes": 497,
+      "sha256": "fe97d30a38fe2c128b2d1c71f69457165c91b3f0ef7b0adc6afd0643154ce37f"
+    },
+    "outputs/slurm-validation-20261002/gnn/evaluation/test_predictions.jsonl": {
+      "bytes": 8572,
+      "sha256": "db53ce9aab3b0a2c8b0c27494e13a84ca4660080ccc9accb1647944a5413e4f2"
+    },
+    "outputs/slurm-validation-20261002/gnn/evaluation/calibration.json": {
+      "bytes": 617,
+      "sha256": "0c083b401da9efc078a84eed40f22278fff60fad35fb4b4c8dd392604ab39007"
+    },
+    "outputs/slurm-validation-20261002/gnn/evaluation/metrics.json": {
+      "bytes": 15623,
+      "sha256": "043dfb9b0b7ceec52f7115f553797a0ddf0021737ab18eab8fd45f4868548e9b"
+    },
+    "outputs/slurm-validation-20261002/gnn/evaluation/cal_predictions.jsonl": {
+      "bytes": 4294,
+      "sha256": "ef779ba907038f58cfa3386797cd5f96f934dfffea5d5741965c850807ebba49"
+    },
+    "outputs/slurm-validation-20261002/f1/history.json": {
+      "bytes": 123,
+      "sha256": "c1538e0250bcde5463f93da877762f4e5a4cc43900823f1c4948f80af4dc84ea"
+    },
+    "outputs/slurm-validation-20261002/f1/run.json": {
+      "bytes": 3214,
+      "sha256": "a30f2732f5d623193030722c0bb17a250475eca7cb2f1ac4bd00ad504f201f4c"
+    },
+    "outputs/slurm-validation-20261002/f1/training_profile.json": {
+      "bytes": 288,
+      "sha256": "b06e4a96af9d3db3265ad5ffac5f2f236bd5ee5423343397149ae56a936e3e63"
+    },
+    "outputs/slurm-validation-20261002/f1/best.pt": {
+      "bytes": 33536408,
+      "sha256": "138febec67caeebd2ac8212069e728530bf94950a6ed4f4244aa832f3e6fe440"
+    },
+    "outputs/slurm-validation-20261002/f1/first_step_gradients.json": {
+      "bytes": 1064,
+      "sha256": "1d5089feca30062d5e8965f3d8898495fa39b6568cb9e35fe918abb3eef74f84"
+    },
+    "outputs/slurm-validation-20261002/f1/gpu_validation.json": {
+      "bytes": 498,
+      "sha256": "b7504a3662d8bc459f03d2c2e7fd6c2820ed2c61b2cfe7500ef2de607a55765e"
+    },
+    "outputs/slurm-validation-20261002/f1/evaluation/calibration.json": {
+      "bytes": 617,
+      "sha256": "14d76563cfc99acb3dc7864b75e85bac00d5924f37b6d80e1c82c26295bd8602"
+    },
+    "outputs/slurm-validation-20261002/f1/evaluation/cal_predictions.jsonl": {
+      "bytes": 4275,
+      "sha256": "20847b688d67aeb78d4f949f5cc65aaf8bc1e63c741aa458c3a7ad8c24f9941f"
+    },
+    "outputs/slurm-validation-20261002/f1/evaluation/test_predictions.jsonl": {
+      "bytes": 8570,
+      "sha256": "c1d9c44a762837b82e2987b367e1126931f33be79d681150060f5ca29adf1fca"
+    },
+    "outputs/slurm-validation-20261002/f1/evaluation/metrics.json": {
+      "bytes": 15500,
+      "sha256": "1c6af78f601020f38d2ab2edef1811410c2f6773eac6fe3fb9d2910724fdbfde"
+    },
+    "outputs/slurm-validation-20261002/f2/best.pt": {
+      "bytes": 33727709,
+      "sha256": "821510329037cd8fe5f922ad3f854a7d0509748c3340d6e2f4edb90435c29a07"
+    },
+    "outputs/slurm-validation-20261002/f2/training_profile.json": {
+      "bytes": 286,
+      "sha256": "f4351d5adc7cf0e291975a8bd6a386c97c952c1dee9cb888e8134c5033912c86"
+    },
+    "outputs/slurm-validation-20261002/f2/first_step_gradients.json": {
+      "bytes": 1016,
+      "sha256": "8190e187739f3b49096a32b39af6614191a62571bb4681f8cbbc1dd77e4b1dae"
+    },
+    "outputs/slurm-validation-20261002/f2/run.json": {
+      "bytes": 3278,
+      "sha256": "8caffa1bfbecef80e6ffc0d9c4a4c9b69df1cb637a7ce47f0d85d93bf143585b"
+    },
+    "outputs/slurm-validation-20261002/f2/history.json": {
+      "bytes": 125,
+      "sha256": "0263c7fc00317c480de2b33fcc325740a3d4dfb67ed6c683d583926a787de9e2"
+    },
+    "outputs/slurm-validation-20261002/f2/gpu_validation.json": {
+      "bytes": 497,
+      "sha256": "5c6ce624e4f2721bc2c81cb2fee5ce6cee86e36a3d3c1840195fd0dc6a143d63"
+    },
+    "outputs/slurm-validation-20261002/f2/evaluation/cal_predictions.jsonl": {
+      "bytes": 3975,
+      "sha256": "d926f5e1dfc6fccae8e81bb14cc761aeb1cd4fa93a60d709a569b823ae2bb6ff"
+    },
+    "outputs/slurm-validation-20261002/f2/evaluation/test_predictions.jsonl": {
+      "bytes": 7920,
+      "sha256": "86a8327ca7b4f5314b877be0a9b6107ac82a95bbb5fea7277ad8c130607c6479"
+    },
+    "outputs/slurm-validation-20261002/f2/evaluation/metrics.json": {
+      "bytes": 14237,
+      "sha256": "03d8fe96ef4d2557d2f9ea233840ab32538300ebe65ea17fc78b32c84fe8c3a6"
+    },
+    "outputs/slurm-validation-20261002/f2/evaluation/calibration.json": {
+      "bytes": 617,
+      "sha256": "1c1b87fc253c73034ab8c4c2d06372b812796d07bffe1b472e89fb95dd802fd2"
+    }
+  },
+  "protected_inputs_after": {
+    "artifacts/datasets/slurm-smoke-20261002/audit.json": {
+      "bytes": 4069,
+      "sha256": "5d70f260d619c0b939bf8a868c0dffae6f67ab3ef9d172c307e390c4400fdec0"
+    },
+    "artifacts/datasets/slurm-smoke-20261002/rows.jsonl": {
+      "bytes": 390005,
+      "sha256": "154a464a645df891f0da18dfd6068b1e27e2ca02b28cf52e7ed013a7488d887b"
+    },
+    "artifacts/datasets/slurm-smoke-20261002/split.json": {
+      "bytes": 3946,
+      "sha256": "310a39ae3801f89aef871e8ae2960132dccc67ff1473255178b2376d95f8c27f"
+    },
+    "artifacts/datasets/slurm-smoke-20261002/task.json": {
+      "bytes": 363,
+      "sha256": "4a9d15452ab6c2c21999eac34e14ee0971e283f41e7638ee3ed9d3b6fb217e72"
+    },
+    "artifacts/smoke-local/data/rows.jsonl": {
+      "bytes": 15213,
+      "sha256": "cfa368da7a3abfd010de8cd160bf86469eafcbfbf0926e7c258580dbb2917aa3"
+    },
+    "artifacts/smoke-local/data/split.json": {
+      "bytes": 417,
+      "sha256": "a48e1ae6874c8ae314f86e9d591f7c0d705dd655742610c2d463a1ab43fe1ebb"
+    },
+    "artifacts/smoke-local/data/task.json": {
+      "bytes": 152,
+      "sha256": "d724dd0bddfaf9972129ae36a2861cfc38ff3565c2300a8ce12d5f6020cef534"
+    },
+    "data/README.md": {
+      "bytes": 2464,
+      "sha256": "fec5a008cfa0d6c0e0d903c14fba8cc8cfb729293e5d60cc74cecd1149112d34"
+    },
+    "data/manifest.json": {
+      "bytes": 35213,
+      "sha256": "030b2f5736d2a43c9432b6b6203468aae0a5c57da92b2a0fed953babcee415be"
+    },
+    "data/metadata/matminer_matbench_registry.json": {
+      "bytes": 25948,
+      "sha256": "199d6303f14a02d6cb064d51055353803edcbd714c6dcdaa27386378b5f2f4c0"
+    },
+    "data/raw/matbench/matbench_mp_is_metal.json.gz": {
+      "bytes": 136698078,
+      "sha256": "9a028ed5750a4c76ca36e9f3c8d48fe0bf3fb21b76ec2289e58ae7048d527919"
+    },
+    "outputs/slurm-validation-20261002/pure/run.json": {
+      "bytes": 24296,
+      "sha256": "842ae61de9f9fc05e3018b78ed21a243d707e9766d98acdfe25ae2b88238c5e4"
+    },
+    "outputs/slurm-validation-20261002/pure/history.json": {
+      "bytes": 125,
+      "sha256": "7d18dae122ddcdcf453263e69746a4907033c3eb2120313093c01645b391974b"
+    },
+    "outputs/slurm-validation-20261002/pure/training_profile.json": {
+      "bytes": 288,
+      "sha256": "53d5e18d34746cd304f7c5fe482e5d4083c677263ca9febe818c5f40ea416f5e"
+    },
+    "outputs/slurm-validation-20261002/pure/first_step_gradients.json": {
+      "bytes": 37491,
+      "sha256": "f008da8ec65a55c5bbde92ef144c9d84d698d5e5613bb33ce54e54ce6d0e89cb"
+    },
+    "outputs/slurm-validation-20261002/pure/gpu_validation.json": {
+      "bytes": 497,
+      "sha256": "aaf99970dda0b8343fe3ff5e1e9b2c307c23d0563d7bc13ef470ed3d251eacab"
+    },
+    "outputs/slurm-validation-20261002/pure/best.pt": {
+      "bytes": 29607336,
+      "sha256": "510d60e0a937f88cbdd5661407efc781efec6f0bf892dddddac3d42bb56aa228"
+    },
+    "outputs/slurm-validation-20261002/pure/evaluation/cal_predictions.jsonl": {
+      "bytes": 3974,
+      "sha256": "a6c32b075b146481534fdce0305215a09c2efbf300987ed8c5a414b063d2f61b"
+    },
+    "outputs/slurm-validation-20261002/pure/evaluation/test_predictions.jsonl": {
+      "bytes": 7948,
+      "sha256": "6c6f1f828938eb68c77864959d986d8bf0789ea58dba331af6cfeadf01e4ebad"
+    },
+    "outputs/slurm-validation-20261002/pure/evaluation/calibration.json": {
+      "bytes": 617,
+      "sha256": "f52bf78ec56108220f2a6c70af1a516eea40ba4793b24f7b4e2d8a2bfd86a76c"
+    },
+    "outputs/slurm-validation-20261002/pure/evaluation/metrics.json": {
+      "bytes": 14128,
+      "sha256": "9c6a9a466282d54064f7cce8c4db7b02092a090da79a409bb1157418e6a0ea0c"
+    },
+    "outputs/slurm-validation-20261002/gnn/training_profile.json": {
+      "bytes": 287,
+      "sha256": "af3df6f92d5771a447cc64402a6dcc1d19fd4b43c08a5fa427ce869241191589"
+    },
+    "outputs/slurm-validation-20261002/gnn/first_step_gradients.json": {
+      "bytes": 8979,
+      "sha256": "aa826d89f9fcb06dba35a7f1f0813639321fb4eb6519742044ea5fdde93d4566"
+    },
+    "outputs/slurm-validation-20261002/gnn/run.json": {
+      "bytes": 5875,
+      "sha256": "db5c24d8fa5a49139397400aa50f79195b73c7bfbd3d74f1c11528b280fb2c59"
+    },
+    "outputs/slurm-validation-20261002/gnn/history.json": {
+      "bytes": 249,
+      "sha256": "ae2fb9de3a9d179f4cb5c0e4763761e00dae823ae9d9214d435c1d1ab8625474"
+    },
+    "outputs/slurm-validation-20261002/gnn/best.pt": {
+      "bytes": 2797454,
+      "sha256": "c80072d3f9bbe03c1c0cc20b3cb168674675eea178e967d9d9716a011f92987a"
+    },
+    "outputs/slurm-validation-20261002/gnn/gpu_validation.json": {
+      "bytes": 497,
+      "sha256": "fe97d30a38fe2c128b2d1c71f69457165c91b3f0ef7b0adc6afd0643154ce37f"
+    },
+    "outputs/slurm-validation-20261002/gnn/evaluation/test_predictions.jsonl": {
+      "bytes": 8572,
+      "sha256": "db53ce9aab3b0a2c8b0c27494e13a84ca4660080ccc9accb1647944a5413e4f2"
+    },
+    "outputs/slurm-validation-20261002/gnn/evaluation/calibration.json": {
+      "bytes": 617,
+      "sha256": "0c083b401da9efc078a84eed40f22278fff60fad35fb4b4c8dd392604ab39007"
+    },
+    "outputs/slurm-validation-20261002/gnn/evaluation/metrics.json": {
+      "bytes": 15623,
+      "sha256": "043dfb9b0b7ceec52f7115f553797a0ddf0021737ab18eab8fd45f4868548e9b"
+    },
+    "outputs/slurm-validation-20261002/gnn/evaluation/cal_predictions.jsonl": {
+      "bytes": 4294,
+      "sha256": "ef779ba907038f58cfa3386797cd5f96f934dfffea5d5741965c850807ebba49"
+    },
+    "outputs/slurm-validation-20261002/f1/history.json": {
+      "bytes": 123,
+      "sha256": "c1538e0250bcde5463f93da877762f4e5a4cc43900823f1c4948f80af4dc84ea"
+    },
+    "outputs/slurm-validation-20261002/f1/run.json": {
+      "bytes": 3214,
+      "sha256": "a30f2732f5d623193030722c0bb17a250475eca7cb2f1ac4bd00ad504f201f4c"
+    },
+    "outputs/slurm-validation-20261002/f1/training_profile.json": {
+      "bytes": 288,
+      "sha256": "b06e4a96af9d3db3265ad5ffac5f2f236bd5ee5423343397149ae56a936e3e63"
+    },
+    "outputs/slurm-validation-20261002/f1/best.pt": {
+      "bytes": 33536408,
+      "sha256": "138febec67caeebd2ac8212069e728530bf94950a6ed4f4244aa832f3e6fe440"
+    },
+    "outputs/slurm-validation-20261002/f1/first_step_gradients.json": {
+      "bytes": 1064,
+      "sha256": "1d5089feca30062d5e8965f3d8898495fa39b6568cb9e35fe918abb3eef74f84"
+    },
+    "outputs/slurm-validation-20261002/f1/gpu_validation.json": {
+      "bytes": 498,
+      "sha256": "b7504a3662d8bc459f03d2c2e7fd6c2820ed2c61b2cfe7500ef2de607a55765e"
+    },
+    "outputs/slurm-validation-20261002/f1/evaluation/calibration.json": {
+      "bytes": 617,
+      "sha256": "14d76563cfc99acb3dc7864b75e85bac00d5924f37b6d80e1c82c26295bd8602"
+    },
+    "outputs/slurm-validation-20261002/f1/evaluation/cal_predictions.jsonl": {
+      "bytes": 4275,
+      "sha256": "20847b688d67aeb78d4f949f5cc65aaf8bc1e63c741aa458c3a7ad8c24f9941f"
+    },
+    "outputs/slurm-validation-20261002/f1/evaluation/test_predictions.jsonl": {
+      "bytes": 8570,
+      "sha256": "c1d9c44a762837b82e2987b367e1126931f33be79d681150060f5ca29adf1fca"
+    },
+    "outputs/slurm-validation-20261002/f1/evaluation/metrics.json": {
+      "bytes": 15500,
+      "sha256": "1c6af78f601020f38d2ab2edef1811410c2f6773eac6fe3fb9d2910724fdbfde"
+    },
+    "outputs/slurm-validation-20261002/f2/best.pt": {
+      "bytes": 33727709,
+      "sha256": "821510329037cd8fe5f922ad3f854a7d0509748c3340d6e2f4edb90435c29a07"
+    },
+    "outputs/slurm-validation-20261002/f2/training_profile.json": {
+      "bytes": 286,
+      "sha256": "f4351d5adc7cf0e291975a8bd6a386c97c952c1dee9cb888e8134c5033912c86"
+    },
+    "outputs/slurm-validation-20261002/f2/first_step_gradients.json": {
+      "bytes": 1016,
+      "sha256": "8190e187739f3b49096a32b39af6614191a62571bb4681f8cbbc1dd77e4b1dae"
+    },
+    "outputs/slurm-validation-20261002/f2/run.json": {
+      "bytes": 3278,
+      "sha256": "8caffa1bfbecef80e6ffc0d9c4a4c9b69df1cb637a7ce47f0d85d93bf143585b"
+    },
+    "outputs/slurm-validation-20261002/f2/history.json": {
+      "bytes": 125,
+      "sha256": "0263c7fc00317c480de2b33fcc325740a3d4dfb67ed6c683d583926a787de9e2"
+    },
+    "outputs/slurm-validation-20261002/f2/gpu_validation.json": {
+      "bytes": 497,
+      "sha256": "5c6ce624e4f2721bc2c81cb2fee5ce6cee86e36a3d3c1840195fd0dc6a143d63"
+    },
+    "outputs/slurm-validation-20261002/f2/evaluation/cal_predictions.jsonl": {
+      "bytes": 3975,
+      "sha256": "d926f5e1dfc6fccae8e81bb14cc761aeb1cd4fa93a60d709a569b823ae2bb6ff"
+    },
+    "outputs/slurm-validation-20261002/f2/evaluation/test_predictions.jsonl": {
+      "bytes": 7920,
+      "sha256": "86a8327ca7b4f5314b877be0a9b6107ac82a95bbb5fea7277ad8c130607c6479"
+    },
+    "outputs/slurm-validation-20261002/f2/evaluation/metrics.json": {
+      "bytes": 14237,
+      "sha256": "03d8fe96ef4d2557d2f9ea233840ab32538300ebe65ea17fc78b32c84fe8c3a6"
+    },
+    "outputs/slurm-validation-20261002/f2/evaluation/calibration.json": {
+      "bytes": 617,
+      "sha256": "1c1b87fc253c73034ab8c4c2d06372b812796d07bffe1b472e89fb95dd802fd2"
+    }
+  },
+  "protected_inputs_unchanged": true,
+  "vendor_files_verified": 19,
+  "current_source_sha256": "ede8c772f319b015a56ce1f41aecd72a7dc7f0b9f04b21cf605b2564e4139750",
+  "slurm": {
+    "9683": {
+      "model": "pure",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed_seconds": 60
+    },
+    "9684": {
+      "model": "gnn",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed_seconds": 20
+    },
+    "9685": {
+      "model": "f1",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed_seconds": 55
+    },
+    "9686": {
+      "model": "f2",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed_seconds": 56
+    }
+  }
+}
