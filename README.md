@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo/matdecision-logo.png" alt="MatDecision logo" width="560">
+</p>
+
 # MatDecision
 
 面向自有材料数据，研究 GNN 与开源决策模型能否兼顾性质分类精度、推理效率和可靠不确定性。目标训练设备按 **单卡 48GB 显存**规划；此前 24GB 的假设已更正。实验顺序是先测试纯决策模型，再研究 GNN 特征拼接和图 token 融合。
