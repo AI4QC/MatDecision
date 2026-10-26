@@ -50,12 +50,14 @@ Matbench 压缩源文件保留原始行顺序、标签和结构；官方五折�
 python scripts/manage_data.py verify --manifest data/phase2_manifest.json --all
 ```
 
-已有旧数据的合作者只需补充新增附件；新工作区需下载三个数据附件。下载标签为 `data-v2026.10.26`：
+已有旧数据的合作者只需补充新增附件；新工作区需下载三个数据附件。新增包和涵盖全部三个包的 `SHA256SUMS` 位于 `data-v2026.10.26`；两个内容未变的旧包直接复用 `data-v2026.09.29`，已逐一核对 GitHub 返回的 SHA-256，避免重复存储。
 
 ```bash
 mkdir -p artifacts/downloads/phase2
 gh release download data-v2026.10.26 --repo AI4QC/matdicision \
   --dir artifacts/downloads/phase2 --pattern '*.tar.gz' --pattern SHA256SUMS
+gh release download data-v2026.09.29 --repo AI4QC/matdicision \
+  --dir artifacts/downloads/phase2 --pattern 'matdecision-*-data-2026-09-29.tar.gz'
 (cd artifacts/downloads/phase2 && sha256sum -c SHA256SUMS)
 # 新克隆的空数据目录：
 tar --keep-old-files -xzf artifacts/downloads/phase2/matdecision-raw-data-2026-09-29.tar.gz
@@ -64,7 +66,7 @@ tar --keep-old-files -xzf artifacts/downloads/phase2/matdecision-phase2-data-202
 python scripts/manage_data.py verify --manifest data/phase2_manifest.json --all
 ```
 
-已有旧包的工作区只解压第三个附件；若已有新增数据，先校验，避免重复解包。三个附件分别覆盖旧 raw、旧 prepared、新增 phase2 内容，数据成员之间不重叠。`--keep-old-files` 会拒绝覆盖已有文件。
+已有旧包的工作区不必重新下载旧附件，只补充并解压第三个附件；若已有新增数据，先校验，避免重复解包。三个附件分别覆盖旧 raw、旧 prepared、新增 phase2 内容，数据成员之间不重叠。`--keep-old-files` 会拒绝覆盖已有文件。
 
 也可从固定上游恢复必要原始数据，再生成 JARVIS 绑定文件：
 
@@ -83,4 +85,4 @@ python scripts/manage_data.py verify --manifest data/phase2_manifest.json
 - JARVIS 原始结构：[Figshare 数据集](https://doi.org/10.6084/m9.figshare.6815699.v11)，该记录标注 CC BY 4.0；文件 ID、MD5 和 SHA-256 见完整清单。
 - JARVIS 分类协议：[固定 benchmark 目录](https://github.com/usnistgov/jarvis_leaderboard/tree/57afc55f94c8a6f4562f73a3173968cd4b2f83b1/jarvis_leaderboard/benchmarks/AI/SinglePropertyClass)。原始 ZIP 字节不变。
 
-新数据文件和准备脚本不包含模型权重、认证信息或机器绝对路径。此前数据 Release 不改动；本次新 Release 准备独立附件和校验值。
+新数据文件和准备脚本不包含模型权重、认证信息或机器绝对路径。此前数据 Release 不改动；本次新 Release 提供新增附件、完整校验值和两个旧附件的获取入口。

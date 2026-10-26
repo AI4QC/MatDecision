@@ -3,8 +3,8 @@
   "prepared_on": "2026-10-26",
   "repository": "AI4QC/matdicision",
   "planned_tag": "data-v2026.10.26",
-  "status": "upload_in_progress",
-  "uploaded": false,
+  "status": "all_assets_uploaded_and_remote_sha256_verified",
+  "uploaded": true,
   "data_manifest": "data/phase2_manifest.json",
   "files": 100,
   "data_bytes": 2200207983,
@@ -34,7 +34,11 @@
         "data/raw/jarvis/jdft_3d-12-12-2022.json.zip",
         "data/raw/jarvis/jdft_3d-8-18-2021.json.zip",
         "data/raw/matbench/protocols/matbench_v0.1_validation.json"
-      ]
+      ],
+      "release_tag": "data-v2026.10.26",
+      "asset_id": 678231021,
+      "download_url": "https://github.com/AI4QC/Matdicision/releases/download/untagged-c963ae34eb7efc974927/matdecision-phase2-data-2026-10-26.tar.gz",
+      "remote_sha256_verified": true
     },
     {
       "name": "matdecision-prepared-data-2026-09-29.tar.gz",
@@ -105,7 +109,11 @@
         "data/prepared/matbench_phonons/fold-3/samples.parquet",
         "data/prepared/matbench_phonons/fold-4/samples.parquet",
         "data/prepared/matbench_phonons/graphs.npz"
-      ]
+      ],
+      "release_tag": "data-v2026.09.29",
+      "asset_id": 600033089,
+      "download_url": "https://github.com/AI4QC/Matdicision/releases/download/data-v2026.09.29/matdecision-prepared-data-2026-09-29.tar.gz",
+      "remote_sha256_verified": true
     },
     {
       "name": "matdecision-raw-data-2026-09-29.tar.gz",
@@ -132,7 +140,11 @@
         "data/raw/matbench_discovery/2023-12-13-wbm-summary.csv.gz",
         "data/raw/matbench_discovery/2024-08-04-wbm-initial-atoms.extxyz.zip",
         "data/raw/matbench_discovery/2024-08-04-wbm-relaxed-atoms.extxyz.zip"
-      ]
+      ],
+      "release_tag": "data-v2026.09.29",
+      "asset_id": 600033095,
+      "download_url": "https://github.com/AI4QC/Matdicision/releases/download/data-v2026.09.29/matdecision-raw-data-2026-09-29.tar.gz",
+      "remote_sha256_verified": true
     }
   ],
   "verification": {
@@ -144,5 +156,8 @@
   "weights_included": false,
   "model_training_launched": false,
   "release_id": 424275930,
-  "release_url": "https://github.com/AI4QC/Matdicision/releases/tag/data-v2026.10.26"
+  "release_url": "https://github.com/AI4QC/Matdicision/releases/tag/data-v2026.10.26",
+  "distribution": "New phase2 archive and combined checksums in data-v2026.10.26; unchanged raw/prepared archives reused from data-v2026.09.29.",
+  "checksum_asset_id": 678231048,
+  "checksum_sha256": "a7a5ac1ebc22292d3be605e5860be9426943bb6768eff8650c840948ea2e1deb"
 }
