@@ -1,8 +1,8 @@
 # MatDecision
 
-面向自有材料数据，研究 GNN 与开源决策模型能否兼顾性质分类精度、推理效率和可靠不确定性。目标训练设备为 RTX 4090 24GB；实验顺序是先测试纯决策模型，再研究 GNN 特征拼接和图 token 融合。
+面向自有材料数据，研究 GNN 与开源决策模型能否兼顾性质分类精度、推理效率和可靠不确定性。目标训练设备按 **单卡 48GB 显存**规划；此前 24GB 的假设已更正。实验顺序是先测试纯决策模型，再研究 GNN 特征拼接和图 token 融合。
 
-**当前状态：四条分类路径已完成本地正确性测试，并通过 Slurm 在 RTX 4090（48 GiB 级别）上使用真实 THIS/THAT 权重和 128 条 Matbench 晶体验证训练、重载与校准。正式收敛训练、24 GiB 卡和性能对比仍待验证。**
+**当前状态：首批 Matbench 金属性五折、三个种子、四条路径的 60 次运行已完成。下一阶段的模型调研、优先级计划及数据包已整理；新模型训练尚未启动。** [首批结果及适用边界](docs/research/evidence/2026-10-26/phase1_result_anchor.json)。
 
 [Slurm GPU 验证报告](reports/slurm_validation_2026-10-02.md) 记录作业号、实测显存和适用边界。
 
@@ -22,10 +22,16 @@
 
 ## 研究计划
 
+- [最新决策模型调研](docs/research/2026-10-26-decision-model-landscape.zh-CN.md)：[PDF](docs/research/2026-10-26-decision-model-landscape.zh-CN.pdf) / [HTML](docs/research/2026-10-26-decision-model-landscape.zh-CN.html)，13 个家族、24 个权重仓库，按 48GB 显存评估。
+- [下一阶段计划](docs/plans/2026-10-26-next-phase-material-decisions.zh-CN.md)：[PDF](docs/plans/2026-10-26-next-phase-material-decisions.zh-CN.pdf) / [HTML](docs/plans/2026-10-26-next-phase-material-decisions.zh-CN.html)，先比较纯决策模型，再做跨任务及 GNN 融合。
+- [新数据包说明](data/PHASE2_DATA.zh-CN.md)：100 个数据／缓存文件的完整清单、官方协议、结构绑定与恢复方法；附件见 [data-v2026.10.26](https://github.com/AI4QC/matdicision/releases/tag/data-v2026.10.26)。
+
+首期文档保留研究背景和文献记录；硬件预算与下一步实验安排以以上新版文档为准。
+
 - [计划 Markdown](docs/plans/2026-09-29-crystal-decision-models.zh-CN.md)
 - [计划 PDF](docs/plans/2026-09-29-crystal-decision-models.zh-CN.pdf)
 - [计划 HTML](docs/plans/2026-09-29-crystal-decision-models.zh-CN.html)
-- [模型与 24GB 显存可行性调研](docs/research/2026-09-29-decision-models-crystal-feasibility.zh-CN.md)
+- [首期模型调研（包含已更正的硬件假设）](docs/research/2026-09-29-decision-models-crystal-feasibility.zh-CN.md)
 - [MatterChat 全文阅读与研究定位](docs/research/2026-09-29-matterchat-reading-notes.zh-CN.md)
 
 ## GNN 对照与公开成绩
@@ -103,6 +109,6 @@ scripts/               数据校验、下载与文档导出
 vendor/cgtnet/         GNN 适配器开发所需的参考源码
 ```
 
-`src/matdecision` 提供分类数据准备、训练、校准、预测及计时入口，`configs/experiments` 包含四条模型路径。`vendor/cgtnet` 来源快照通过只读适配器接入，训练依赖与文档导出环境分开处理。完整研究计划中的其他模型对照、官方 JARVIS 历史结构导入、多性质扩展和正式性能评测尚未完成。第三方代码、论文、数据和模型保留各自来源及许可，本仓库未为它们重新授权。
+`src/matdecision` 提供分类数据准备、训练、校准、预测及计时入口，`configs/experiments` 包含四条模型路径。`vendor/cgtnet` 来源快照通过只读适配器接入，训练依赖与文档导出环境分开处理。首期金属性训练与 F1/F2 融合已有完整结果，JARVIS 历史结构绑定已完成数据准备；新模型与多性质训练适配见下一阶段计划。第三方代码、论文、数据和模型保留各自来源及许可，本仓库未为它们重新授权。
 
 模型、任务、数据和校准等扩展通过公共接口与注册表接入，详见 [接口与兼容性说明](docs/INTERFACES.zh-CN.md) 和 [独立扩展示例](examples/extension_demo.py)。旧配置与 v1 checkpoint 保留读取支持，新 checkpoint 写入 v2 并校验组件 API 版本。

@@ -1,0 +1,597 @@
+{
+  "as_of": "2026-10-26",
+  "run_id": "matbench-full-20261021-r1",
+  "source_sha256": {
+    "summary.json": "6e1dd7823207a2709a258b0e7acaf9da54fae225c51520315bf4446fb2d17ede",
+    "per_fold_seed.csv": "814d2f9079a77ade2fda79bab5e61c73bdd2bdd160b5d642d924f97d810d21e8"
+  },
+  "verification_scope": "Recomputed seed means and SD from summary; 60-run CSV uniqueness and training cost. Prediction-level metrics and archived full integrity were not rerun.",
+  "source_archive_reverified": false,
+  "raw_predictions_recomputed_this_review": false,
+  "task": {
+    "id": "mb_mp_is_metal",
+    "source_dataset": "matbench_mp_is_metal",
+    "source_target": "is_metal",
+    "target_kind": "classification",
+    "question": "Is this crystal metallic according to the Materials Project DFT classification?",
+    "classes": [
+      "nonmetal",
+      "metal"
+    ],
+    "positive_class": 1,
+    "metric": "roc_auc",
+    "input_modality": "structure"
+  },
+  "samples_per_model_seed": 106113,
+  "folds": 5,
+  "model_seeds": [
+    17,
+    42,
+    2026
+  ],
+  "split_seed": 17,
+  "verified_run_rows": 60,
+  "aggregation": "For each model seed, merge the five outer test folds into OOF predictions; then report the mean and sample SD over the three seeds. Not an independent 15-replicate analysis or the official mean-of-fold score.",
+  "protocol": "matbench_official_outer_composition_grouped_inner_v1",
+  "composition_ood": false,
+  "hardware": {
+    "next_phase_target_vram_gb": 48,
+    "target_source": "User correction on 2026-10-26; supersedes earlier 24GB planning assumption.",
+    "recorded_gpu_names": [
+      "NVIDIA GeForce RTX 4090 D"
+    ],
+    "latency_caveat": "Observed end-to-end batch-one latency on shared infrastructure; not a controlled same-card exclusive benchmark."
+  },
+  "models": {
+    "pure": {
+      "name": "THIS/THAT 1.0 BF16 LoRA",
+      "oof_metrics": {
+        "raw": {
+          "accuracy": {
+            "values": [
+              0.8906731503208843,
+              0.8879684864248489,
+              0.8890428128504518
+            ],
+            "mean": 0.889228149865395,
+            "std": 0.0013618237971413194,
+            "n": 3,
+            "std_ddof": 1
+          },
+          "roc_auc": {
+            "values": [
+              0.9512815385303385,
+              0.9502372441059435,
+              0.9505469429317541
+            ],
+            "mean": 0.9506885751893454,
+            "std": 0.0005363604044841704,
+            "n": 3,
+            "std_ddof": 1
+          },
+          "nll": {
+            "values": [
+              0.2764720125202885,
+              0.2785954750405594,
+              0.27927720148608776
+            ],
+            "mean": 0.27811489634897857,
+            "std": 0.0014630407350998873,
+            "n": 3,
+            "std_ddof": 1
+          },
+          "brier": {
+            "values": [
+              0.16452749986370832,
+              0.1662197190711915,
+              0.16602867320594245
+            ],
+            "mean": 0.16559196404694743,
+            "std": 0.0009267888803316337,
+            "n": 3,
+            "std_ddof": 1
+          },
+          "ece": {
+            "values": [
+              0.01789999302851921,
+              0.017694665778773898,
+              0.0185588899211843
+            ],
+            "mean": 0.01805118290949247,
+            "std": 0.0004515137065059934,
+            "n": 3,
+            "std_ddof": 1
+          }
+        },
+        "calibrated": {
+          "accuracy": {
+            "values": [
+              0.8906731503208843,
+              0.8879684864248489,
+              0.8890428128504518
+            ],
+            "mean": 0.889228149865395,
+            "std": 0.0013618237971413194,
+            "n": 3,
+            "std_ddof": 1
+          },
+          "roc_auc": {
+            "values": [
+              0.9513294508275137,
+              0.9505010506495215,
+              0.9509900975318936
+            ],
+            "mean": 0.9509401996696429,
+            "std": 0.0004164481494943639,
+            "n": 3,
+            "std_ddof": 1
+          },
+          "nll": {
+            "values": [
+              0.273498031974304,
+              0.27554016645859986,
+              0.2751640830143077
+            ],
+            "mean": 0.2747340938157372,
+            "std": 0.0010868515750336242,
+            "n": 3,
+            "std_ddof": 1
+          },
+          "brier": {
+            "values": [
+              0.16355494186948688,
+              0.1650980178597463,
+              0.16475391731826752
+            ],
+            "mean": 0.16446895901583355,
+            "std": 0.0008100443219499137,
+            "n": 3,
+            "std_ddof": 1
+          },
+          "ece": {
+            "values": [
+              0.005777760756961405,
+              0.006179916612858511,
+              0.005064520968961374
+            ],
+            "mean": 0.005674066112927097,
+            "std": 0.0005648816646052769,
+            "n": 3,
+            "std_ddof": 1
+          }
+        }
+      },
+      "p50_ms_mean_across_seeds": 122.73122663706697,
+      "p50_ms_by_seed": [
+        123.6861435463652,
+        123.25473339296877,
+        121.25280297186691
+      ],
+      "checkpoint": "flock-io/this-that-model-1.0",
+      "revision": "3d927195c4f9845efe66c5715883a7a0f42b1239"
+    },
+    "gnn": {
+      "name": "CGTNet-R",
+      "oof_metrics": {
+        "raw": {
+          "accuracy": {
+            "values": [
+              0.8754912216222329,
+              0.8778943202058184,
+              0.8731258187027037
+            ],
+            "mean": 0.875503786843585,
+            "std": 0.0023842755838812974,
+            "n": 3,
+            "std_ddof": 1
+          },
+          "roc_auc": {
+            "values": [
+              0.9387707680473568,
+              0.9401776580448471,
+              0.9366779066320777
+            ],
+            "mean": 0.9385421109080939,
+            "std": 0.0017610445915130122,
+            "n": 3,
+            "std_ddof": 1
+          },
+          "nll": {
+            "values": [
+              0.30536836264377987,
+              0.301776207983085,
+              0.30971926417890133
+            ],
+            "mean": 0.30562127826858876,
+            "std": 0.00397756334549537,
+            "n": 3,
+            "std_ddof": 1
+          },
+          "brier": {
+            "values": [
+              0.18421551803555353,
+              0.18139934505638713,
+              0.18699391943999144
+            ],
+            "mean": 0.18420292751064404,
+            "std": 0.0027973084428443884,
+            "n": 3,
+            "std_ddof": 1
+          },
+          "ece": {
+            "values": [
+              0.0030924457310900037,
+              0.005845201578887599,
+              0.007844480830377734
+            ],
+            "mean": 0.005594042713451779,
+            "std": 0.0023859526353179968,
+            "n": 3,
+            "std_ddof": 1
+          }
+        },
+        "calibrated": {
+          "accuracy": {
+            "values": [
+              0.8754912216222329,
+              0.8778943202058184,
+              0.8731258187027037
+            ],
+            "mean": 0.875503786843585,
+            "std": 0.0023842755838812974,
+            "n": 3,
+            "std_ddof": 1
+          },
+          "roc_auc": {
+            "values": [
+              0.938848563918004,
+              0.9402158225954969,
+              0.9368626557894154
+            ],
+            "mean": 0.9386423474343054,
+            "std": 0.001686068158753778,
+            "n": 3,
+            "std_ddof": 1
+          },
+          "nll": {
+            "values": [
+              0.3052868318157308,
+              0.30146591067266415,
+              0.30912807916166535
+            ],
+            "mean": 0.30529360721668675,
+            "std": 0.003831088737944386,
+            "n": 3,
+            "std_ddof": 1
+          },
+          "brier": {
+            "values": [
+              0.1841386889360526,
+              0.18126876934058003,
+              0.186811229259446
+            ],
+            "mean": 0.18407289584535955,
+            "std": 0.002771815656955944,
+            "n": 3,
+            "std_ddof": 1
+          },
+          "ece": {
+            "values": [
+              0.003585118234229609,
+              0.003508064188844293,
+              0.0030666731463440747
+            ],
+            "mean": 0.0033866185231393254,
+            "std": 0.00027974651843597957,
+            "n": 3,
+            "std_ddof": 1
+          }
+        }
+      },
+      "p50_ms_mean_across_seeds": 10.312625672668219,
+      "p50_ms_by_seed": [
+        10.223081975709647,
+        10.207995015662163,
+        10.506800026632845
+      ]
+    },
+    "f1": {
+      "name": "Frozen-parent vector fusion",
+      "oof_metrics": {
+        "raw": {
+          "accuracy": {
+            "values": [
+              0.8926615965998511,
+              0.8926898683478933,
+              0.8912103135336857
+            ],
+            "mean": 0.8921872594938101,
+            "std": 0.000846178101635089,
+            "n": 3,
+            "std_ddof": 1
+          },
+          "roc_auc": {
+            "values": [
+              0.9531027787628372,
+              0.9536850330735095,
+              0.9524313332038419
+            ],
+            "mean": 0.9530730483467296,
+            "std": 0.0006273784854715689,
+            "n": 3,
+            "std_ddof": 1
+          },
+          "nll": {
+            "values": [
+              0.28012845198966346,
+              0.2715455525781337,
+              0.27830329208633914
+            ],
+            "mean": 0.2766590988847121,
+            "std": 0.004521511809153775,
+            "n": 3,
+            "std_ddof": 1
+          },
+          "brier": {
+            "values": [
+              0.16249332913749878,
+              0.1597112506714966,
+              0.16272315825358957
+            ],
+            "mean": 0.161642579354195,
+            "std": 0.0016765226560088186,
+            "n": 3,
+            "std_ddof": 1
+          },
+          "ece": {
+            "values": [
+              0.02788024275888279,
+              0.019762416280304902,
+              0.025828800592411005
+            ],
+            "mean": 0.024490486543866232,
+            "std": 0.004221147954463844,
+            "n": 3,
+            "std_ddof": 1
+          }
+        },
+        "calibrated": {
+          "accuracy": {
+            "values": [
+              0.8926615965998511,
+              0.8926898683478933,
+              0.8912103135336857
+            ],
+            "mean": 0.8921872594938101,
+            "std": 0.000846178101635089,
+            "n": 3,
+            "std_ddof": 1
+          },
+          "roc_auc": {
+            "values": [
+              0.9531967699858441,
+              0.9539570842773599,
+              0.9526221496332522
+            ],
+            "mean": 0.9532586679654854,
+            "std": 0.0006696164170049203,
+            "n": 3,
+            "std_ddof": 1
+          },
+          "nll": {
+            "values": [
+              0.2692390562308727,
+              0.26653296157513473,
+              0.27025140275246845
+            ],
+            "mean": 0.268674473519492,
+            "std": 0.0019224376259882293,
+            "n": 3,
+            "std_ddof": 1
+          },
+          "brier": {
+            "values": [
+              0.16014584558198391,
+              0.15846201128689877,
+              0.16083370271685277
+            ],
+            "mean": 0.15981385319524516,
+            "std": 0.001220202552189056,
+            "n": 3,
+            "std_ddof": 1
+          },
+          "ece": {
+            "values": [
+              0.0029413930899147155,
+              0.0034771012399363306,
+              0.004516423421708848
+            ],
+            "mean": 0.003644972583853298,
+            "std": 0.0008008219075420266,
+            "n": 3,
+            "std_ddof": 1
+          }
+        }
+      },
+      "p50_ms_mean_across_seeds": 133.60099498337755,
+      "p50_ms_by_seed": [
+        133.5894679359626,
+        133.46514501608908,
+        133.74837199808098
+      ]
+    },
+    "f2": {
+      "name": "Frozen-parent graph-token fusion",
+      "oof_metrics": {
+        "raw": {
+          "accuracy": {
+            "values": [
+              0.8921338573030637,
+              0.891257433113756,
+              0.8911631939536155
+            ],
+            "mean": 0.8915181614568117,
+            "std": 0.0005352861721966331,
+            "n": 3,
+            "std_ddof": 1
+          },
+          "roc_auc": {
+            "values": [
+              0.952246658125764,
+              0.9522461325243806,
+              0.9515345790085883
+            ],
+            "mean": 0.9520091232195776,
+            "std": 0.00041096742596200735,
+            "n": 3,
+            "std_ddof": 1
+          },
+          "nll": {
+            "values": [
+              0.27895268085081537,
+              0.27481158482884094,
+              0.2783746168966331
+            ],
+            "mean": 0.27737962752542983,
+            "std": 0.0022426930134123993,
+            "n": 3,
+            "std_ddof": 1
+          },
+          "brier": {
+            "values": [
+              0.16292753061009999,
+              0.16222157677684643,
+              0.16347215318041042
+            ],
+            "mean": 0.16287375352245229,
+            "std": 0.0006270201883948104,
+            "n": 3,
+            "std_ddof": 1
+          },
+          "ece": {
+            "values": [
+              0.026060661537686883,
+              0.018782831519344827,
+              0.02372140460265993
+            ],
+            "mean": 0.02285496588656388,
+            "std": 0.0037154729820754735,
+            "n": 3,
+            "std_ddof": 1
+          }
+        },
+        "calibrated": {
+          "accuracy": {
+            "values": [
+              0.8921338573030637,
+              0.891257433113756,
+              0.8911631939536155
+            ],
+            "mean": 0.8915181614568117,
+            "std": 0.0005352861721966331,
+            "n": 3,
+            "std_ddof": 1
+          },
+          "roc_auc": {
+            "values": [
+              0.9525436088143395,
+              0.9524338963462368,
+              0.9517396446739945
+            ],
+            "mean": 0.952239049944857,
+            "std": 0.0004359626415625213,
+            "n": 3,
+            "std_ddof": 1
+          },
+          "nll": {
+            "values": [
+              0.27076197075401126,
+              0.27092594340951975,
+              0.27220099567515765
+            ],
+            "mean": 0.2712963032795629,
+            "std": 0.0007877645624955919,
+            "n": 3,
+            "std_ddof": 1
+          },
+          "brier": {
+            "values": [
+              0.16076795830592303,
+              0.16118124073277112,
+              0.1617814507731103
+            ],
+            "mean": 0.16124354993726814,
+            "std": 0.000509611197860802,
+            "n": 3,
+            "std_ddof": 1
+          },
+          "ece": {
+            "values": [
+              0.00524151355016573,
+              0.0031587775229840707,
+              0.004715011680623606
+            ],
+            "mean": 0.004371767584591135,
+            "std": 0.0010829633981931115,
+            "n": 3,
+            "std_ddof": 1
+          }
+        }
+      },
+      "p50_ms_mean_across_seeds": 136.97720166722624,
+      "p50_ms_by_seed": [
+        136.89710848848335,
+        137.66412949189544,
+        136.3703670212999
+      ]
+    }
+  },
+  "paired_accuracy_delta_pp": {
+    "pure_minus_gnn": {
+      "values": [
+        1.5181928698651426,
+        1.0074166219030567,
+        1.5916994147748165
+      ],
+      "mean": 1.3724363021810053,
+      "std": 0.3182457042582057,
+      "n": 3
+    },
+    "f1_minus_pure": {
+      "values": [
+        0.19884462789667712,
+        0.47213819230443876,
+        0.21675006832339028
+      ],
+      "mean": 0.29591096284150203,
+      "std": 0.1528796209517657,
+      "n": 3
+    },
+    "f2_minus_pure": {
+      "values": [
+        0.14607069821793717,
+        0.3288946688907113,
+        0.21203811031637043
+      ],
+      "mean": 0.22900115914167296,
+      "std": 0.0925848790690307,
+      "n": 3
+    }
+  },
+  "training_cost_gpu_hours": {
+    "pure": 292.72531310523254,
+    "gnn": 11.143200903429534,
+    "f1": 45.65038723039696,
+    "f2": 54.17048672339111,
+    "total_unique_successful_runs": 403.68938796245016,
+    "f1_complete_parent_plus_fusion_path": 349.51890123905906,
+    "f2_complete_parent_plus_fusion_path": 358.0390007320532
+  },
+  "interpretation_limits": [
+    "One task and one GNN backbone only; no general superiority over GNNs or state-of-the-art claim.",
+    "NLL, Brier and ECE do not establish OOD detection or conformal coverage.",
+    "Brier values retain the source convention; verify its definition before cross-method comparison.",
+    "Training costs are observed successful-run profile totals; fusion costs shown separately are incremental and require both parents."
+  ],
+  "training_cost_note": "Do not sum the two complete fusion paths: their pure and GNN parents are shared. Feature extraction, preprocessing and allocation overhead are not comprehensively included in these training-profile totals."
+}

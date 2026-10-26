@@ -1,0 +1,474 @@
+{
+  "status": "passed",
+  "scope": "Counts, partition separation, and exact-once outer test coverage. Raw source order retained; ID-to-row adapter must follow Matbench canonical ordering.",
+  "tasks": {
+    "matbench_dielectric": {
+      "rows": 4764,
+      "official_ids": 4764,
+      "folds": {
+        "fold_0": {
+          "train": 3811,
+          "test": 953
+        },
+        "fold_1": {
+          "train": 3811,
+          "test": 953
+        },
+        "fold_2": {
+          "train": 3811,
+          "test": 953
+        },
+        "fold_3": {
+          "train": 3811,
+          "test": 953
+        },
+        "fold_4": {
+          "train": 3812,
+          "test": 952
+        }
+      },
+      "columns": [
+        "structure",
+        "n"
+      ],
+      "row_order_preserved": true,
+      "source_index_start": [
+        0,
+        1
+      ],
+      "example_official_id": "mb-dielectric-0001"
+    },
+    "matbench_expt_gap": {
+      "rows": 4604,
+      "official_ids": 4604,
+      "folds": {
+        "fold_0": {
+          "train": 3683,
+          "test": 921
+        },
+        "fold_1": {
+          "train": 3683,
+          "test": 921
+        },
+        "fold_2": {
+          "train": 3683,
+          "test": 921
+        },
+        "fold_3": {
+          "train": 3683,
+          "test": 921
+        },
+        "fold_4": {
+          "train": 3684,
+          "test": 920
+        }
+      },
+      "columns": [
+        "composition",
+        "gap expt"
+      ],
+      "row_order_preserved": true,
+      "source_index_start": [
+        0,
+        1
+      ],
+      "example_official_id": "mb-expt-gap-0001"
+    },
+    "matbench_expt_is_metal": {
+      "rows": 4921,
+      "official_ids": 4921,
+      "folds": {
+        "fold_0": {
+          "train": 3936,
+          "test": 985
+        },
+        "fold_1": {
+          "train": 3937,
+          "test": 984
+        },
+        "fold_2": {
+          "train": 3937,
+          "test": 984
+        },
+        "fold_3": {
+          "train": 3937,
+          "test": 984
+        },
+        "fold_4": {
+          "train": 3937,
+          "test": 984
+        }
+      },
+      "columns": [
+        "composition",
+        "is_metal"
+      ],
+      "row_order_preserved": true,
+      "source_index_start": [
+        0,
+        1
+      ],
+      "example_official_id": "mb-expt-is-metal-0001"
+    },
+    "matbench_glass": {
+      "rows": 5680,
+      "official_ids": 5680,
+      "folds": {
+        "fold_0": {
+          "train": 4544,
+          "test": 1136
+        },
+        "fold_1": {
+          "train": 4544,
+          "test": 1136
+        },
+        "fold_2": {
+          "train": 4544,
+          "test": 1136
+        },
+        "fold_3": {
+          "train": 4544,
+          "test": 1136
+        },
+        "fold_4": {
+          "train": 4544,
+          "test": 1136
+        }
+      },
+      "columns": [
+        "composition",
+        "gfa"
+      ],
+      "row_order_preserved": true,
+      "source_index_start": [
+        0,
+        1
+      ],
+      "example_official_id": "mb-glass-0001"
+    },
+    "matbench_mp_e_form": {
+      "rows": 132752,
+      "official_ids": 132752,
+      "folds": {
+        "fold_0": {
+          "train": 106201,
+          "test": 26551
+        },
+        "fold_1": {
+          "train": 106201,
+          "test": 26551
+        },
+        "fold_2": {
+          "train": 106202,
+          "test": 26550
+        },
+        "fold_3": {
+          "train": 106202,
+          "test": 26550
+        },
+        "fold_4": {
+          "train": 106202,
+          "test": 26550
+        }
+      },
+      "columns": [
+        "structure",
+        "e_form"
+      ],
+      "row_order_preserved": true,
+      "source_index_start": [
+        0,
+        1
+      ],
+      "example_official_id": "mb-mp-e-form-000001"
+    },
+    "matbench_jdft2d": {
+      "rows": 636,
+      "official_ids": 636,
+      "folds": {
+        "fold_0": {
+          "train": 508,
+          "test": 128
+        },
+        "fold_1": {
+          "train": 509,
+          "test": 127
+        },
+        "fold_2": {
+          "train": 509,
+          "test": 127
+        },
+        "fold_3": {
+          "train": 509,
+          "test": 127
+        },
+        "fold_4": {
+          "train": 509,
+          "test": 127
+        }
+      },
+      "columns": [
+        "structure",
+        "exfoliation_en"
+      ],
+      "row_order_preserved": true,
+      "source_index_start": [
+        0,
+        1
+      ],
+      "example_official_id": "mb-jdft2d-001"
+    },
+    "matbench_log_gvrh": {
+      "rows": 10987,
+      "official_ids": 10987,
+      "folds": {
+        "fold_0": {
+          "train": 8789,
+          "test": 2198
+        },
+        "fold_1": {
+          "train": 8789,
+          "test": 2198
+        },
+        "fold_2": {
+          "train": 8790,
+          "test": 2197
+        },
+        "fold_3": {
+          "train": 8790,
+          "test": 2197
+        },
+        "fold_4": {
+          "train": 8790,
+          "test": 2197
+        }
+      },
+      "columns": [
+        "structure",
+        "log10(G_VRH)"
+      ],
+      "row_order_preserved": true,
+      "source_index_start": [
+        0,
+        1
+      ],
+      "example_official_id": "mb-log-gvrh-00001"
+    },
+    "matbench_log_kvrh": {
+      "rows": 10987,
+      "official_ids": 10987,
+      "folds": {
+        "fold_0": {
+          "train": 8789,
+          "test": 2198
+        },
+        "fold_1": {
+          "train": 8789,
+          "test": 2198
+        },
+        "fold_2": {
+          "train": 8790,
+          "test": 2197
+        },
+        "fold_3": {
+          "train": 8790,
+          "test": 2197
+        },
+        "fold_4": {
+          "train": 8790,
+          "test": 2197
+        }
+      },
+      "columns": [
+        "structure",
+        "log10(K_VRH)"
+      ],
+      "row_order_preserved": true,
+      "source_index_start": [
+        0,
+        1
+      ],
+      "example_official_id": "mb-log-kvrh-00001"
+    },
+    "matbench_mp_gap": {
+      "rows": 106113,
+      "official_ids": 106113,
+      "folds": {
+        "fold_0": {
+          "train": 84890,
+          "test": 21223
+        },
+        "fold_1": {
+          "train": 84890,
+          "test": 21223
+        },
+        "fold_2": {
+          "train": 84890,
+          "test": 21223
+        },
+        "fold_3": {
+          "train": 84891,
+          "test": 21222
+        },
+        "fold_4": {
+          "train": 84891,
+          "test": 21222
+        }
+      },
+      "columns": [
+        "structure",
+        "gap pbe"
+      ],
+      "row_order_preserved": true,
+      "source_index_start": [
+        0,
+        1
+      ],
+      "example_official_id": "mb-mp-gap-000001"
+    },
+    "matbench_mp_is_metal": {
+      "rows": 106113,
+      "official_ids": 106113,
+      "folds": {
+        "fold_0": {
+          "train": 84890,
+          "test": 21223
+        },
+        "fold_1": {
+          "train": 84890,
+          "test": 21223
+        },
+        "fold_2": {
+          "train": 84890,
+          "test": 21223
+        },
+        "fold_3": {
+          "train": 84891,
+          "test": 21222
+        },
+        "fold_4": {
+          "train": 84891,
+          "test": 21222
+        }
+      },
+      "columns": [
+        "structure",
+        "is_metal"
+      ],
+      "row_order_preserved": true,
+      "source_index_start": [
+        0,
+        1
+      ],
+      "example_official_id": "mb-mp-is-metal-000001"
+    },
+    "matbench_perovskites": {
+      "rows": 18928,
+      "official_ids": 18928,
+      "folds": {
+        "fold_0": {
+          "train": 15142,
+          "test": 3786
+        },
+        "fold_1": {
+          "train": 15142,
+          "test": 3786
+        },
+        "fold_2": {
+          "train": 15142,
+          "test": 3786
+        },
+        "fold_3": {
+          "train": 15143,
+          "test": 3785
+        },
+        "fold_4": {
+          "train": 15143,
+          "test": 3785
+        }
+      },
+      "columns": [
+        "structure",
+        "e_form"
+      ],
+      "row_order_preserved": true,
+      "source_index_start": [
+        0,
+        1
+      ],
+      "example_official_id": "mb-perovskites-00001"
+    },
+    "matbench_phonons": {
+      "rows": 1265,
+      "official_ids": 1265,
+      "folds": {
+        "fold_0": {
+          "train": 1012,
+          "test": 253
+        },
+        "fold_1": {
+          "train": 1012,
+          "test": 253
+        },
+        "fold_2": {
+          "train": 1012,
+          "test": 253
+        },
+        "fold_3": {
+          "train": 1012,
+          "test": 253
+        },
+        "fold_4": {
+          "train": 1012,
+          "test": 253
+        }
+      },
+      "columns": [
+        "structure",
+        "last phdos peak"
+      ],
+      "row_order_preserved": true,
+      "source_index_start": [
+        0,
+        1
+      ],
+      "example_official_id": "mb-phonons-0001"
+    },
+    "matbench_steels": {
+      "rows": 312,
+      "official_ids": 312,
+      "folds": {
+        "fold_0": {
+          "train": 249,
+          "test": 63
+        },
+        "fold_1": {
+          "train": 249,
+          "test": 63
+        },
+        "fold_2": {
+          "train": 250,
+          "test": 62
+        },
+        "fold_3": {
+          "train": 250,
+          "test": 62
+        },
+        "fold_4": {
+          "train": 250,
+          "test": 62
+        }
+      },
+      "columns": [
+        "composition",
+        "yield strength"
+      ],
+      "row_order_preserved": true,
+      "source_index_start": [
+        0,
+        1
+      ],
+      "example_official_id": "mb-steels-001"
+    }
+  }
+}

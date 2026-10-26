@@ -1,9 +1,13 @@
 # Paths are relative to the repository root.
 manifest: data/manifest.json
+phase2_manifest: data/phase2_manifest.json
+phase2_delivery: data/PHASE2_DATA.zh-CN.md
 matbench:
   version: v0.1
   raw_dir: data/raw/matbench
   prepared_dir: data/prepared
+  official_splits: data/raw/matbench/protocols/matbench_v0.1_validation.json
+  official_commit: 936176db18ca4cd7b38cbd957c017a5bac770c6b
   tasks:
     - matbench_mp_is_metal
     - matbench_expt_is_metal
@@ -24,7 +28,13 @@ jarvis:
   phase1_protocol: official_single_property_class
   official_benchmark_commit: 57afc55f94c8a6f4562f73a3173968cd4b2f83b1
   official_benchmark_evidence: docs/research/evidence/2026-09-30/gnn_benchmark_records.json
-  official_structure_import_status: pending_version_and_id_alignment
+  official_structure_snapshot: data/raw/jarvis/jdft_3d-12-12-2022.json.zip
+  official_structure_import_status: explicit_snapshot_bound_ids_and_labels_verified
+  historical_submission_snapshot_identity: not_asserted
+  phase2_labels: [mbj_bandgap, spillage, magmom_oszicar, slme, optb88vdw_bandgap]
+  phase2_protocol_variants: [official, id_disjoint]
+  phase2_primary_variant: id_disjoint
+  phase2_data_audit: data/metadata/phase2_data_audit.json
   custom_snapshot_tasks: [jv_opt_gap_zero, jv_mbj_gap_bins]
   later_labels: [ehull, formation_energy_peratom, bulk_modulus_kv, shear_modulus_gv, magmom_outcar]
 matbench_discovery:

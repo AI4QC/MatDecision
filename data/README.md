@@ -1,5 +1,7 @@
 # 数据目录
 
+**2026-10-26 下一阶段交付：** 100 个数据／缓存文件，包括完整 Matbench、三个 JARVIS 快照、五个官方分类协议，以及保留官方划分和移除跨分区重复 ID 的两套结构绑定数据。附件见 [data-v2026.10.26](https://github.com/AI4QC/matdicision/releases/tag/data-v2026.10.26)；详见[数据交付说明](PHASE2_DATA.zh-CN.md)和[完整清单](phase2_manifest.json)。以下为仍然有效的首期数据说明。
+
 所有清单路径以仓库根目录为基准。[sources.yaml](../configs/data/sources.yaml) 定义数据入口，[manifest.json](manifest.json) 记录每个文件的来源 URL、大小和 SHA-256。
 
 | 内容 | 原始／缓存文件数 | 仓库位置 | 使用阶段 |
