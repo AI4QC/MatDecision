@@ -39,11 +39,12 @@ Built with `paper-storyline` Workflow A; paper-type skeleton from `paper-storyli
 | F1 | diagram: workflow | — (method) | — | One crystal enters a text decision model and a crystal-graph model, and leaves as a calibrated class probability. | main | draft r1 |
 | F2 | figure: phase-1 metrics, paired deltas, cost | pending (plan H1/H3 anchor) | pending (phase1_result_anchor.json) | On mp_is_metal the decision model beats CGTNet-R and fusion adds a small, seed-consistent gain at large cost. | main or SI (open) | draft r1 |
 | F3 | figure: per-task comparison | pending (plan H1) | pending (phase-2 stage C) | Decision models are competitive on composition-dominated properties. | main | planned |
-| F4 | figure: fusion gain vs geometry dependence | pending (plan H3) | pending (phase-2 stage D) | The gain from geometry grows with how strongly the property depends on local structure. | main (core) | planned |
+| F4 | figure: per-task fusion gain with attribution controls | pending (plan H3) | pending (phase-2 stage D) | On each structural task, a fusion gain counts as coming from the crystal graph only if it survives matched-capacity, mismatched-graph and second-backbone controls and an existing text+graph fusion baseline. | main (core) | planned |
 | F5 | figure: ablations and error complementarity | pending | pending (phase-2 stage E) | Gains trace to structure information, not to a larger head or decision training alone. | main | planned |
-| F6 | figure: reliability and screening | pending (plan H4) | pending (per-sample predictions) | Calibrated probabilities lower error at fixed coverage. | main | blocked |
+| F6 | figure: probability quality, OOD and conformal coverage | pending (plan H4a) | pending (per-sample predictions) | Temperature scaling makes the probabilities numerically more reliable; how much of that survives a composition shift is measured, not assumed. | main | blocked |
+| F7 | figure: selective prediction and budgeted screening | pending (plan H4b) | pending (per-sample predictions; screening scenario) | At a fixed screening budget, models are compared by hits and enrichment; calibration leaves the binary confidence ranking, and hence risk–coverage, unchanged. | main | blocked |
 
-Planning draft from `figures/figure_outline.md` (2026-10-28). C#/E# are not defined yet; legend sentences are hypotheses to test, not results. SI items S1–S7 are listed in the figure outline only.
+Planning draft from `figures/figure_outline.md` (2026-10-28). C#/E# are not defined yet; legend sentences are hypotheses to test, not results. SI items S1–S9 are listed in the figure outline only. Revised 2026-10-28 after `review/2026-10-27-prx-intelligence-reassessment-zh-CN.md`: F4 no longer claims a monotone trend across tasks; the former F6 is split into F6 (probability quality) and F7 (selection and screening).
 
 <!-- Illustrative rows (invented; ignored by the checker):
 | F1 | figure: schematic + parity plot | C1 | E1, E2 | The committee matches DFT barriers across three systems | main | mock-up |

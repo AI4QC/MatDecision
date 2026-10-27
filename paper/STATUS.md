@@ -45,4 +45,5 @@
 
 - Confirm mode, paper type, audience, sensitivity, authors (00_brief.md [CHECK] fields).
 - Is the 2026-12-31 APC-waiver date a real target, given phase 2 has not started?
-- Figures (see figures/figure_outline.md "当前总结"): pre-register the geometry-dependence ordering of properties for F4; F2 main vs SI; where H2 goes; F1 example material. F6 and S2 need phase-1 per-sample predictions and per-fold CSV retrieved from the server.
+- Figures (see figures/figure_outline.md "当前总结"): freeze the F4 control and comparison protocol; define the F7 screening scenario (pool, positive target, budget); F2 main vs SI; where H2 goes; F1 example material. F6, F7 and S2 need phase-1 per-sample predictions and per-fold CSV retrieved from the server.
+- Reassessment (review/2026-10-27-prx-intelligence-reassessment-zh-CN.md): run the minimal two-structural-task control before widening the model screen.
