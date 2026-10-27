@@ -38,7 +38,7 @@ Style config：`paper/figures/python/figure_style.py`（r1，2026-10-28；配色
 - 问题／结论／限制：读者在 F1 看懂“同一个晶体如何同时进入文本决策模型和晶体图模型，如何得到可校准的概率”。不承载任何定量结果；概率条为示意值。
 - 主图理由：期刊读者跨物理与 ML，两条表示路径与候选 token 读出是理解后续所有图的前提。
 - 尺寸：通栏 178 × 84 mm（毫米坐标直接作图，按印刷尺寸渲染）。
-- 当前修订：r1（2026-10-28）。输出 `F1/F1_workflow.pdf`（矢量）与 `.png`（600 dpi）；图注 `F1/caption.md`；脚本 `python/f1_workflow.py`（在仓库根目录运行）。尚未提交 git，旧版不可恢复（首版无需）。
+- 当前修订：图 r1、图注 r2（2026-10-28；图注改正：二分类单一温度不改变置信度排序，校准与选择分开评估）。输出 `F1/F1_workflow.pdf`（矢量）与 `.png`（600 dpi）；图注 `F1/caption.md`；脚本 `python/f1_workflow.py`（在仓库根目录运行）。尚未提交 git，旧版不可恢复（首版无需）。
 - 已实现 vs 计划：实线 = 已实现（pure、GNN、F1、F2、温度校准、risk–coverage）；虚线框 = 阶段二计划（另外 8 个决策模型；ALIGNN、AtomNet、Roost；保形预测集合）。
 - 视觉焦点：决策 LM 框中的 token 条——F2 图 token（青绿）前置于提示词 token，读取 answer 位置。
 - 已核对与代码一致：pure／F2 走候选 token 读出（`models/fusion.py` `PureStrategy`、`GraphTokenStrategy`）；F1 拼接 h 与 g 后接新头（`ConcatenationStrategy`）；GNN 平均池化接线性头（`models/gnn.py`）；温度只在 cal 拟合（`evaluate.py`）。
