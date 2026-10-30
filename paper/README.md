@@ -1,7 +1,11 @@
-# paper/ — PRX Intelligence 论文工作区
+# paper/ — PRX Intelligence 论文草稿区
 
-- 维护：MatDecision 作者组　｜　建立日期：2026-10-27　｜　状态：Stage 0（简报待作者确认）
-- 用途：按 paper-workflow 把仓库结果整理成论文。证据（E#）、论点（C#）、图（F#）、行动项（A#）分别只在 `01_evidence.md`、`02_logic.md`、`03_storyline.md`、`ACTION_PLAN.md` 中定义；正文中的数字必须能追溯到 `01_evidence.md`。
-- 与仓库其余文档的关系：研究计划和原始结果锚点仍以 `docs/` 为准，此处只引用不复制。
-- 语言：工作区说明用中文；论文正文（`sections/`）按期刊要求用英文。
-- 本目录含未发表结果，未经作者同意不提交、不推送、不发送到外部服务。
+更新：2026-10-30。
+
+- **目标期刊**：PRX Intelligence（APS），Research Article。无篇幅限制；须有数据可用性声明并披露 AI 工具使用；推荐 REVTeX。2026-12-31 前投稿免 APC。来源：[About](https://journals.aps.org/prxintelligence/about)、[作者指南](https://journals.aps.org/prxintelligence/authors)（2026-10-27 核对）。
+- **主线与实验**：以 [坐标信息与 GNN 互补性计划](../docs/plans/2026-10-30-coordinate-information-and-gnn-complementarity.zh-CN.md) 为准，本目录不另立计划。
+- **数字来源**：直接引用已核对的 [Phase 2 当前汇总](../docs/research/evidence/2026-10-30/phase2-current-summary.csv) 与 [第一阶段锚点](../docs/research/evidence/2026-10-26/phase1_result_anchor.json)，不在此处复制。
+- **图**：见 [figures/figure_outline.md](figures/figure_outline.md)。
+- **评估记录**：`review/` 保存 2026-10-27 的三份期刊适配评估，作历史参考。
+
+待作者决定：写作分工、作者名单、是否以 2026-12-31 为投稿目标。
