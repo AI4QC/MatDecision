@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "kind": "mattext-representation-cache",
+  "input": {
+    "filename": "input.jsonl",
+    "sha256": "57d2c1c25089451f00e8bfac9306a090697ae2bb307fc02de90855c84a8b3aa0"
+  },
+  "split_file": null,
+  "backend": {
+    "mattext": {
+      "version": "0.0.2",
+      "commit": "2a594a4c69237da2daccab04e0515cf8cdcd715d",
+      "url": "https://github.com/lamalab-org/MatText.git"
+    },
+    "xtal2txt": {
+      "version": "0.2.0",
+      "commit": "c6cf9593596ce99f054f1ebbdc4346d7dbec99fb",
+      "url": "https://github.com/lamalab-org/xtal2txt.git"
+    },
+    "python": "3.11.7",
+    "installed_versions": {
+      "PubChemPy": "1.0.5",
+      "PyYAML": "6.0.3",
+      "ase": "3.22.1",
+      "bibtexparser": "1.4.3",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "cloudpickle": "3.1.2",
+      "contourpy": "1.3.3",
+      "cycler": "0.12.1",
+      "dnspython": "2.9.1",
+      "fonttools": "4.68.0",
+      "idna": "3.20",
+      "inflect": "7.6.0",
+      "jaraco.functools": "4.6.0",
+      "joblib": "1.6.0",
+      "kiwisolver": "1.5.1",
+      "latexcodec": "3.0.1",
+      "matminer": "0.10.1",
+      "matplotlib": "3.11.2",
+      "mattext": "0.0.2",
+      "monty": "2026.10.21",
+      "more-itertools": "11.2.1",
+      "mpmath": "1.3.0",
+      "narwhals": "2.28.0",
+      "networkx": "3.6.1",
+      "numpy": "1.26.4",
+      "orjson": "3.13.0",
+      "packaging": "26.3",
+      "palettable": "3.3.3",
+      "pandas": "2.3.3",
+      "pillow": "13.0.0",
+      "plotly": "7.1.0",
+      "pybtex": "0.26.1",
+      "pylatexenc": "2.11",
+      "pymatgen": "2025.10.7",
+      "pymongo": "4.19.0",
+      "pyparsing": "3.3.3",
+      "python-dateutil": "3.0.0",
+      "pytz": "2026.6",
+      "requests": "2.34.2",
+      "robocrys": "0.2.12",
+      "ruamel.yaml": "0.19.1",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.17.1",
+      "six": "1.17.0",
+      "spglib": "2.8.0",
+      "sympy": "1.14.0",
+      "tabulate": "0.10.0",
+      "threadpoolctl": "3.7.0",
+      "tqdm": "4.70.1",
+      "typeguard": "4.6.0",
+      "typing_extensions": "4.16.0",
+      "tzdata": "2026.6",
+      "uncertainties": "3.2.3",
+      "urllib3": "2.8.0",
+      "xtal2txt": "0.2.0"
+    }
+  },
+  "representations": [
+    "composition",
+    "atom_sequences",
+    "atom_sequences_plusplus",
+    "cif_p1",
+    "crystal_text_llm"
+  ],
+  "precision": {
+    "composition": {
+      "coordinates": false
+    },
+    "atom_sequences": {
+      "coordinates": false,
+      "preserves_site_order": true
+    },
+    "atom_sequences_plusplus": {
+      "coordinates": false,
+      "lattice_length_decimals": 8,
+      "lattice_angles": "integer truncation in upstream"
+    },
+    "cif_p1": {
+      "fractional_coordinate_decimals_requested": 8,
+      "note": "Upstream CIF writer then regex rounding; verify roundtrip before training"
+    },
+    "crystal_text_llm": {
+      "fractional_coordinate_decimals": 2,
+      "lattice_length_decimals": 1,
+      "lattice_angles": "integer truncation in upstream",
+      "ignores_decimal_places_argument": true
+    }
+  },
+  "counts_by_split": {
+    "test": 2,
+    "train": 2,
+    "val": 2
+  },
+  "total_rows": 6,
+  "character_lengths": {
+    "composition": {
+      "min": 2,
+      "max": 7,
+      "total": 27
+    },
+    "atom_sequences": {
+      "min": 2,
+      "max": 17,
+      "total": 52
+    },
+    "atom_sequences_plusplus": {
+      "min": 46,
+      "max": 59,
+      "total": 307
+    },
+    "cif_p1": {
+      "min": 648,
+      "max": 906,
+      "total": 4592
+    },
+    "crystal_text_llm": {
+      "min": 40,
+      "max": 128,
+      "total": 481
+    }
+  },
+  "tokenization_audited": false,
+  "texts_truncated": false,
+  "geometry_roundtrip_audited": false,
+  "output": {
+    "filename": "rows.jsonl",
+    "sha256": "3070d064458d44ce04466652e226b81d23f9179f1891f2b1822a22cbc44ac503"
+  }
+}

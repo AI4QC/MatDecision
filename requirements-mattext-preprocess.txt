@@ -1,0 +1,8 @@
+# Minimal CPU environment for the five formats supported by prepare_mattext.py.
+# Install the two pinned upstream packages separately with --no-deps; see docs.
+numpy==1.26.4
+pymatgen==2025.10.7
+robocrys==0.2.12
+ase==3.22.1
+# pymatgen 2025.10.7 imports the 1.x bibtexparser.bparser API via robocrys.
+bibtexparser==1.4.3

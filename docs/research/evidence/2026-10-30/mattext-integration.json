@@ -1,0 +1,93 @@
+{
+  "as_of": "2026-10-30",
+  "mattext_commit": "2a594a4c69237da2daccab04e0515cf8cdcd715d",
+  "xtal2txt_commit": "c6cf9593596ce99f054f1ebbdc4346d7dbec99fb",
+  "source_audit": [
+    {
+      "repository": "lamalab-org/mattext",
+      "file": "src/mattext/__init__.py",
+      "sha256": "274143b65ff83fc5f773c89455185fc3ca19877a9f4dd4f69741e801d41a2755"
+    },
+    {
+      "repository": "lamalab-org/mattext",
+      "file": "src/mattext/representations/transformations.py",
+      "sha256": "d51013fb5c78a2a0cd3633d17e799bc7093fafe41decdf8c3d456b9cca3e75e9"
+    },
+    {
+      "repository": "lamalab-org/mattext",
+      "file": "src/mattext/representations/__init__.py",
+      "sha256": "796e75f5aaf17e10f1e98eed2261b36e6a274b5d6c59cacfad4236acbfb61c4f"
+    },
+    {
+      "repository": "lamalab-org/xtal2txt",
+      "file": "src/xtal2txt/core.py",
+      "sha256": "b166a493bc8171d7f64ae609d60561b785a97ecbcd362abb11557c52e6244697"
+    }
+  ],
+  "findings": {
+    "public_TextRep": "reexport of xtal2txt.core.TextRep",
+    "conversion_failure": "may return None despite strict=True; exporter must reject",
+    "crystal_text_llm_fractional_decimals": 2,
+    "crystal_text_llm_lattice_length_decimals": 1,
+    "crystal_text_llm_angle_format": "integer truncation",
+    "atom_sequences_plusplus_angle_format": "integer truncation",
+    "transform_reexport": "MatText imports xtal2txt.transformations, but dependency exposes xtal2txt.transforms; not enabled by this adapter"
+  },
+  "scope": "offline text conversion only; no training or coordinate interventions launched",
+  "validation": {
+    "command": "MATTEXT_INTEGRATION=1 .venv/mattext-preprocess/bin/python -m unittest discover -s tests -p test_prepare_mattext.py",
+    "tests_passed": 14,
+    "contract_tests": 11,
+    "real_upstream_integration_tests": 3,
+    "failures": 0,
+    "skipped": 0,
+    "jarvis_records": 6,
+    "representations_per_record": 5,
+    "source_manifest_hash_verified": true,
+    "cif_roundtrip": {
+      "atoms_and_composition": "equal",
+      "lattice_lengths_absolute_tolerance_angstrom": 1e-07,
+      "lattice_angles_absolute_tolerance_degree": 1e-07,
+      "periodic_same_element_assignment_max_distance_tolerance_angstrom": 1e-05
+    },
+    "precision_probe": {
+      "fractional_x_values": [
+        0.1231,
+        0.1241
+      ],
+      "crystal_text_llm_text_equal": true,
+      "cif_p1_text_equal": false
+    },
+    "whole_dataset_roundtrip_audited": false,
+    "tokenization_audited": false,
+    "training_launched": false,
+    "initial_dependency_failure": "bibtexparser 2.1.0 lacks bparser; fixed with bibtexparser==1.4.3; final suite passed"
+  },
+  "smoke_artifacts": [
+    {
+      "path": "mattext-smoke/cache/manifest.json",
+      "sha256": "28012ec2c4f16d3329e5406614096cdde6585bdbfee887b24c37aaaf8328ba80",
+      "bytes": 3820
+    },
+    {
+      "path": "mattext-smoke/cache/rows.jsonl",
+      "sha256": "3070d064458d44ce04466652e226b81d23f9179f1891f2b1822a22cbc44ac503",
+      "bytes": 10225
+    },
+    {
+      "path": "mattext-smoke/input.jsonl",
+      "sha256": "57d2c1c25089451f00e8bfac9306a090697ae2bb307fc02de90855c84a8b3aa0",
+      "bytes": 2753
+    },
+    {
+      "path": "mattext-smoke/source.json",
+      "sha256": "1631af8f43fa538fc5193575279f75e06ccb8736ec800d7e9645927d45656e49",
+      "bytes": 930
+    }
+  ],
+  "implementation": {
+    "scripts/prepare_mattext.py": "b4477e0cc246b91f8e90d072677df0e6229a3296fba13adef62645b317e8446d",
+    "tests/test_prepare_mattext.py": "3137b0701055c342ce9e53d76dd8fc65014b432899f67faf7d35fc07108a4473",
+    "requirements-mattext-preprocess.txt": "ecb9a5f73572e9eb52091aada997bb7422dffa19a4fe80dc18736b5bde79813c"
+  }
+}
