@@ -6,13 +6,13 @@
 
 ## 标题
 
-**Decision-tuned language models capture crystal composition and lattice, and graph neural networks add atomic geometry, in property prediction**
+**Fusing graph neural networks with decision-tuned language models recovers crystal geometry for property prediction**
 
-备选：*Fusing graph neural networks with decision-tuned language models recovers crystal geometry for property prediction*
+备选：*Decision-tuned language models capture crystal composition and lattice, and graph neural networks add atomic geometry, in property prediction*
 
 ## 核心论点
 
-晶体性质预测所用的信息可以按组成、晶格和原子几何三个层次分解。决策微调语言模型能从文本中利用组成与晶格信息，但不能利用以文本给出的原子坐标；与之融合的周期图神经网络补充了每个材料特有的原子几何信息。各层次信息对预测的贡献随目标性质而不同。
+决策微调语言模型能从文本中利用组成与晶格信息，但不能利用以文本给出的原子坐标；将周期图神经网络与之融合，可以恢复每个材料特有的原子几何信息，这是融合增益的来源。据此，晶体性质预测所用的信息可以按组成、晶格和原子几何三个层次分解，各层次的贡献随目标性质而不同。
 
 ## 摘要要点
 
@@ -24,8 +24,8 @@
 
 ## 亮点
 
-1. Composition and lattice information in text are used by decision-tuned language models, whereas atomic coordinates in text are not.
-2. Counterfactual graph controls attribute the gain of language-model–graph fusion to material-specific atomic geometry. †
+1. Counterfactual graph controls attribute the gain of language-model–graph fusion to material-specific atomic geometry. †
+2. Composition and lattice information in text are used by decision-tuned language models, whereas atomic coordinates in text are not.
 3. The relative contributions of composition, lattice and geometry differ between band-gap and spillage classification. †
 
 ---
