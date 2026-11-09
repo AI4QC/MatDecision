@@ -1,0 +1,82 @@
+# Supplementary Information 大纲
+
+更新：2026-11-10。与 [outline.md](outline.md) v6 和 [figures/figure_outline.md](figures/figure_outline.md) 对应。
+
+**数据状态**：
+- **已有**：仓库 CSV 中已有数据，可直接作图或制表；
+- **待算**：原始预测或日志在香港集群上，需要运行分析脚本；
+- **待补**：需要新的实验。
+
+数据来源缩写：
+- `P3` = `reports/phase3_20261109/`
+- `P2` = `docs/research/evidence/2026-10-30/phase2-current-summary.csv`
+- `P1` = `docs/research/evidence/2026-10-26/phase1_result_anchor.json`
+
+**放进 SI 的原则**：主结论的证据必须出现在正文。与主结论方向相反的结果（例如 Qwen 分类头在 C2 上的正向差值）留在正文，不移入 SI。SI 只放三类内容：完整性与可重复性材料、主图的逐项展开、不同协议下的重复结果。
+
+---
+
+## Supplementary Notes
+
+| 编号 | 内容 | 对应正文 | 状态 |
+|---|---|---|---|
+| Note S1 | 数据集与划分：JARVIS MBJ 与 spillage 的来源版本、标签定义（MBJ 带隙的分类阈值）、结构分组规则、训练/验证/校准/测试样本数、划分哈希 | Methods | 已有（`P3/model_runs.csv` 的 split_hash、rows_sha256；`docs/research/evidence/2026-10-26/jarvis_classification_protocols.json`） |
+| Note S2 | 文本输入模板 C0–C3 与 C1 加随机坐标，每种给一个完整示例；原子数显式给出的理由；数值精度 | II.A | C0–C2 已有；C3 与随机坐标对照待补 |
+| Note S3 | 合成任务：类别项与成对距离项的定义、周期边界与截断、阈值只在训练集上拟合、构型分组；相对 Alampara 等人的改动 | II.B | 已有（需从数据生成脚本整理成文字） |
+| Note S4 | 模型与训练：D0 与 Qwen3.5-2B 的版本和 revision；分类头与标签生成的概率计算方式；三种 GNN 的配置；融合模型的结构与冻结设置 | Methods | 已有（需整理） |
+| Note S5 | 反事实图的构造：同组成供体的选取规则（只在同一分区内选，不使用测试标签）、供体覆盖率、保留组成去除几何的图的构造、以错配图重新训练的设置 | II.C | 待补 |
+| Note S6 | 统计方法：样本级配对 bootstrap（三个种子共用同一组重采样）、TOST 等效检验与界限的确定方法、McNemar 检验、Holm 校正；预先登记的 H1–H3 及登记日期 | Methods | 方法已有（`scripts/analysis/paired_bootstrap.py`）；登记待补 |
+| Note S7 | 基线审计与数值一致性：MBJ seed 17 的无干预复算漂移（1/3639 个预测类别改变）；seed 42 置零对照使用的独立诊断基线；预测文件的哈希核对与指标重算 | Methods | 已有（`P3/README.md`、`P3/phase3_report.pdf` 末页） |
+| Note S8 | 计时协议：批大小、预热、测量范围（端到端或仅前向）、硬件型号 | II.F | 已有；同一设备重测待补 |
+
+## Supplementary Figures
+
+| 编号 | 内容 | 支撑的正文结论 | 数据来源 | 状态 |
+|---|---|---|---|---|
+| Fig. S1 | 信息阶梯的逐种子结果：三类文本模型 × 两个任务，C0、C1、C2 的 AUROC 与准确率 | II.B | `P3/information_paired_seeds.csv` | 已有 |
+| Fig. S2 | 合成任务的完整 α 曲线（0、0.2、0.4、0.5、0.6、0.8、1），AUROC 与 NLL | II.B | 新实验 | 待补 |
+| Fig. S3 | C1 与 C2 的训练和验证损失曲线，用于排除“C2 未收敛” | II.B | 集群训练日志 | 待算 |
+| Fig. S4 | C2 输入的 token 长度分布，以及按模型最大长度计算的坐标覆盖率 | II.A、II.B | 输入数据与 tokenizer | 待补（CPU） |
+| Fig. S5 | 推理时干预（CGTNet 融合）的全部 30 项结果：错配图、置零，以及“错配减置零”的逐种子差值 | II.C | `P3/mechanism_results.csv`；配对 bootstrap | 均值已有；区间待算 |
+| Fig. S6 | 各种子融合头对图分支的依赖程度（置零前后的平均概率总变差）与错配图引起的 AUROC 下降 | II.C（探索性） | 配对 bootstrap 输出的 mean_tv | 待算 |
+| Fig. S7 | 校准：校准前后的可靠性图；全部模型的 ECE、NLL、Brier | II.F | 汇总值在 `P3/model_runs.csv`；可靠性图需逐样本预测 | 汇总已有；可靠性图待算 |
+| Fig. S8 | risk–coverage 曲线，全部模型，两个任务 | II.F | 逐样本预测 | 待算 |
+| Fig. S9 | 反事实对照在 CGTNet 与 AtomNet 融合上的结果，格式同图 3b | II.C | 新实验 | 待补 |
+| Fig. S10 | 低数据全部结果：五种模型 × 两个任务 × 1%、10%，含准确率、AUROC、ECE | II.F | `P3/lowdata_summary.csv` | 一个划分已有 |
+| Fig. S11 | 主要对比在 ≥3 个独立划分上的重复 | 全部 | 新实验 | 待补 |
+| Fig. S12 | 跨决策模型的融合增益：D0、D7（4B）、D8（0.6B 嵌入模型）单独与融合 CGTNet 后的 AUROC（第二阶段协议，测试集 1,815 和 1,137 个材料） | II.C | `P2` | 已有 |
+| Fig. S13 | 只有组成信息的任务：Glass 与 Expt-is-metal 上 D0、D7、D8、LightGBM、Roost 的 AUROC | Discussion（局限） | `P2` | 已有 |
+| Fig. S14 | 融合结构的敏感性：F1（拼接头）与 F2 在 MBJ、spillage 上的结果；F2 低于语言模型单独 | Discussion（局限） | `P2` | 已有 |
+| Fig. S15 | 第一阶段 Matbench `mp_is_metal`：语言模型、CGTNet、F1、F2 的 OOF 结果与训练成本 | 背景 | `P1`；草稿 `figures/F2/` | 已有草稿 |
+| Fig. S16 | 推理时延与吞吐量：p50、p95，按模型与硬件分列 | II.F | `P3/model_runs.csv` 的 bench_* 与 benchmark_gpu 列 | 已有；同一设备重测待补 |
+
+## Supplementary Tables
+
+| 编号 | 内容 | 数据来源 | 状态 |
+|---|---|---|---|
+| Table S1 | 数据统计：两个任务的训练/验证/校准/测试样本数、正类比例、划分哈希；合成任务的同类信息 | `P3/model_runs.csv`；正类比例需从数据计算 | 部分已有；正类比例待算 |
+| Table S2 | 全部模型的完整指标：准确率、balanced accuracy、macro-F1、AUROC、PR-AUC；原始与校准后的 ECE、NLL、Brier | `P3/model_runs.csv`、`P3/main_model_summary.csv` | 已有 |
+| Table S3 | 超参数与训练成本：学习率、批大小、累积步数、训练轮数、GPU 型号、GPU·h | `P3/model_runs.csv`（batch_size、accumulation）；训练日志 | 部分已有；GPU·h 待算 |
+| Table S4 | 全部配对对比的结果（54 组）：逐种子与合并的 ΔAUROC、Δ准确率、95% 区间、McNemar p 值、Holm 校正后的 p 值 | `scripts/analysis/paired_bootstrap.py` | 待算（同学正在运行） |
+| Table S5 | 合成任务全部结果：五种模型 × 三个 α，准确率、AUROC、ECE、时延 | `P3/synthetic_summary.csv` | 已有 |
+| Table S6 | 推理时干预逐项结果：协议、参考准确率、干预后准确率、差值、基线类型 | `P3/mechanism_results.csv` | 已有 |
+| Table S7 | 同组成供体的覆盖率：每个任务中有同组成供体的测试材料比例，按组成复杂度分层 | 新分析 | 待补（CPU） |
+| Table S8 | 预先登记的假设：H1–H3 的定义、主指标、等效界限、检验方法与登记日期 | 新文件 | 待补，必须在新划分运行前完成 |
+| Table S9 | 运行来源：每个运行的名称、checkpoint SHA-256、预测文件 SHA-256、数据目录与来源说明 | `P3/model_runs.csv`、`P3/mechanism_results.csv` | 已有 |
+
+---
+
+## 汇总
+
+- **已有，可直接整理**：Note S1、S3、S4、S7、S8；Fig. S1、S10（一个划分）、S12–S16；Table S2、S5、S6、S9。
+- **待算，需集群上的预测或日志**：Fig. S3、S5（区间）、S6、S7（可靠性图）、S8；Table S1（正类比例）、S3（GPU·h）、S4。
+- **待补，需新实验或新分析**：Note S2（C3 与随机坐标对照）、S5、S6（登记）；Fig. S2、S4、S9、S11；Table S7、S8。
+
+“已有”中有部分项目需要先整理成文字或表格，表中已注明。
+
+**集群上一次可以完成的“待算”项**：同学运行 `paired_bootstrap.py` 时，可以顺带导出：
+- Fig. S3 所需的训练日志；
+- Fig. S7、S8 所需的逐样本预测；
+- Table S1 所需的正类比例。
+
+这样“待算”项一次就能补齐。

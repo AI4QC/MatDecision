@@ -67,21 +67,22 @@
   - 参数量匹配的纯文本预测头；
   - D0 与 GNN 的概率集成。
   若增益来源于原子几何，则只有真实图组保持增益 †。
-- **阳性对照**：合成任务中，换成错配图或将图嵌入置零后，融合模型准确率下降 40–49 个百分点。
-- 推理时干预的现有结果（在 CGTNet 融合上）：错配图引起的下降在 6 组中有 5 组大于置零，符号检验 p ≈ 0.11。这一结果作为探索性结果报告。
+- **图 3c，阳性对照**：合成任务中，换成错配图或将图嵌入置零后，融合模型准确率下降 40–49 个百分点。
+- 推理时干预的现有结果（在 CGTNet 融合上）：错配图引起的下降在 6 组中有 5 组大于置零，符号检验 p ≈ 0.11。作为探索性结果报告（图 S5）。
+- **跨决策模型的重复**：在第二阶段的协议下（与本文主划分不同的划分，测试集为 1,815 和 1,137 个材料），融合 CGTNet 后 AUROC 的提高对三种 THIS-THAT 模型均成立：D0 在 MBJ 上 +0.002、spillage 上 +0.009；D7（4B）+0.002、+0.008；D8（0.6B 嵌入模型）+0.005、+0.006。不与主结果合并，单列于 SI（图 S12）。
 
-### D. The language model contributes more than compositional features（图 3c）†
+### D. The language model contributes more than compositional features（图 3d）†
 - 融合模型相对 GNN 单独的增益（MBJ 上 0.011–0.026）大于相对 D0 单独的增益（0.002–0.008），说明在两种模型中，语言模型提供了更多的判别信息。
 - 对照：GNN 与组成及晶格特征的融合（例如 Magpie 特征加 MLP），用于检验语言模型的贡献是否超出手工组成和晶格特征 †。
 
-### E. The contribution of each information level depends on the property（图 4）†
+### E. The contribution of each information level depends on the property（图 4a）†
 - 以配对差值把 AUROC 分解为组成（C0）、晶格（C1−C0）和几何（融合 − D0）三部分，用同一划分、同一种子的配对运行计算。
 - MBJ：晶格 +0.010，几何 +0.002–0.008。spillage：晶格 +0.002，几何 +0.006–0.025。
 - 解释限定为数据层面的陈述：两种性质对晶格和局域几何的依赖程度不同。不提出物理机制。
 
-### F. Decision tuning and computational cost（一段，细节见 SI）
-- 低数据：训练集占 1% 时，D0 在 MBJ 上的 AUROC 种子标准差为 0.004，Qwen 两种模型约为 0.2；训练集占 10% 时，D0 的 AUROC 为 0.913，与 CGTNet 相同，高于 Qwen（0.865 和 0.881）†。D0 与 Qwen3.5-2B 的预训练谱系未确认，比较限定为架构与规模相近条件下的经验比较。
-- 推理时延：GNN 9–33 ms，语言模型约 92–102 ms，融合模型约 100–128 ms（同一设备重测 †）。温度校准后，融合模型的 ECE 不高于语言模型单独。
+### F. Decision tuning and computational cost（图 4b、4c；细节见 SI）
+- 低数据（图 4b）：训练集占 1% 时，D0 在 MBJ 上的 AUROC 种子标准差为 0.004，Qwen 两种模型约为 0.2；训练集占 10% 时，D0 的 AUROC 为 0.913，与 CGTNet 相同，高于 Qwen（0.865 和 0.881）†。D0 与 Qwen3.5-2B 的预训练谱系未确认，比较限定为架构与规模相近条件下的经验比较。
+- 推理时延（图 4c）：GNN 9–33 ms，语言模型约 92–102 ms，融合模型约 100–128 ms（同一设备重测 †）。温度校准后，融合模型的 ECE 不高于语言模型单独（图 S7）。
 
 ## III. Discussion
 
@@ -95,7 +96,8 @@
    - 语言模型规模约 2B；
    - D0 谱系未确认；
    - 同组成供体覆盖率有限；
-   - 信息分解基于配对差值，不同层次之间的交互项未单独估计。
+   - 信息分解基于配对差值，不同层次之间的交互项未单独估计；
+   - 在只有组成信息的任务上，决策微调语言模型不具有一致优势：Glass 上 AUROC 低于 LightGBM 和 Roost（D0 0.881，LightGBM 0.931，Roost 0.901）；Expt-is-metal 上与二者相当（D7 0.961，LightGBM 0.958，Roost 0.957；D7 曾在 fold 0 上做过模型筛选）（图 S13）。本文结论不涉及这类任务。
 6. 后续工作：回归任务、组成外推、端到端训练的融合模型。
 
 ## IV. Methods
@@ -117,9 +119,9 @@
   - 基线审计：MBJ seed 17 的基线漂移；seed 42 置零对照使用独立的诊断基线。
 - 温度校准与计时协议；数据与代码可用性；AI 工具使用声明。
 
-## Supplementary Information
+## 图与 SI
 
-低数据全表；逐种子与逐 GNN 的反事实对照；推理时干预的全部结果；第一阶段结果；MatText 表示；硬件与时延细节。
+主图面板见 [figures/figure_outline.md](figures/figure_outline.md)，SI 的内容与数据状态见 [si_outline.md](si_outline.md)。正文中的 “图 Sx”“表 Sx” 编号以 SI 大纲为准。
 
 ---
 
