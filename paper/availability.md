@@ -11,7 +11,7 @@
 | 253 个运行的逐样本预测、指标与时延记录；30 项干预结果 | 全部图表与统计 | 香港集群 `/HOME/shared/matdicision/phase3/report-20261109/raw-data/`；汇总 CSV 在 `reports/phase3_20261109/` | 公开仓库 | 打包上传；文件 SHA-256 已记录在 `model_runs.csv` 和 `mechanism_results.csv` |
 | 各图的源数据 | 图 1–4、SI 图 | 尚未生成（计划放在 `paper/figures/source_data/`） | 随论文的补充材料 | 作图时生成 |
 | 训练好的权重（融合头；微调后的语言模型与 GNN） | 复现 | 香港集群 | 公开仓库，或在许可不允许时说明限制 | 先确认 THIS-THAT 与 Qwen3.5-2B 派生权重能否再分发：`AUTHOR_INPUT_NEEDED` |
-| 第一、二阶段的结果（SI 图 S12–S15） | SI | `docs/research/evidence/` | 随论文的补充材料，或与上一行一并存档 | — |
+| 第一、二阶段的结果（SI 图 S4b、S5） | SI | `docs/research/evidence/` | 随论文的补充材料，或与上一行一并存档 | — |
 
 ## 2. Data availability（可直接粘贴，替换占位符后使用）
 

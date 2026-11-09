@@ -27,30 +27,56 @@
 | Note S5 | 反事实图的构造：同组成供体的选取规则（只在同一分区内选，不使用测试标签）、供体覆盖率、保留组成去除几何的图的构造、以错配图重新训练的设置 | II.C | 待补 |
 | Note S6 | 统计方法：组级配对 bootstrap（以结构/组成组为重采样单位，三个种子共用同一组重采样）、多划分合并规则、反事实对照的子集规则、TOST 等效检验与界限的确定方法、McNemar 检验、仅用于 H1–H3 的 Holm 校正；预先登记的 H1–H3 及登记日期 | Methods | 方法已有（`scripts/analysis/paired_bootstrap.py`）；登记待补 |
 | Note S7 | 基线审计与数值一致性：MBJ seed 17 的无干预复算漂移（1/3639 个预测类别改变）；seed 42 置零对照使用的独立诊断基线；预测文件的哈希核对与指标重算 | Methods | 已有（`P3/README.md`、`P3/phase3_report.pdf` 末页） |
-| Note S8 | 计时协议：批大小、预热、测量范围（端到端或仅前向）、硬件型号 | II.F | 已有；同一设备重测待补 |
+| Note S8 | 计时协议：批大小、预热、测量范围（端到端或仅前向）、硬件型号 | II.F（Fig. S3d） | 已有；同一设备重测待补 |
 | Note S9 | 对照基线的构造：参数量匹配的纯文本预测头（参数量的计算方式）、概率集成（权重只在验证集上确定）、GNN 加 Magpie 组成与晶格特征（特征列表与网络结构） | II.C、II.D | 待补 |
 
 ## Supplementary Figures
 
-| 编号 | 内容 | 支撑的正文结论 | 数据来源 | 状态 |
-|---|---|---|---|---|
-| Fig. S1 | 信息阶梯的逐种子结果：三类文本模型 × 两个任务，C0、C1、C2 的 AUROC 与准确率 | II.B | `P3/information_paired_seeds.csv` | 已有 |
-| Fig. S2 | 合成任务的完整 α 曲线（0、0.2、0.4、0.5、0.6、0.8、1），AUROC 与 NLL | II.B | 新实验 | 待补 |
-| Fig. S3 | C1 与 C2 的训练和验证损失曲线，用于排除“C2 未收敛” | II.B | 集群训练日志 | 待算 |
-| Fig. S4 | C2 输入的 token 长度分布，以及按模型最大长度计算的坐标覆盖率 | II.A、II.B | 输入数据与 tokenizer | 待补（CPU） |
-| Fig. S5 | 推理时干预（CGTNet 融合）的全部 30 项结果：错配图、置零，以及“错配减置零”的逐种子差值 | II.C | `P3/mechanism_results.csv`；配对 bootstrap | 均值已有；区间待算 |
-| Fig. S6 | 各种子融合头对图分支的依赖程度（置零前后的平均概率总变差）与错配图引起的 AUROC 下降 | II.C（探索性） | 配对 bootstrap 输出的 mean_tv | 待算 |
-| Fig. S7 | 校准：校准前后的可靠性图；全部模型的 ECE、NLL、Brier | II.F | 汇总值在 `P3/model_runs.csv`；可靠性图需逐样本预测 | 汇总已有；可靠性图待算 |
-| Fig. S8 | risk–coverage 曲线，全部模型，两个任务 | II.F | 逐样本预测 | 待算 |
-| Fig. S9 | 反事实对照在 CGTNet 与 AtomNet 融合上的结果，格式同图 3b | II.C | 新实验 | 待补 |
-| Fig. S10 | 低数据全部结果：五种模型 × 两个任务 × 1%、10%、100%，含准确率、AUROC、ECE；D0 与 Qwen 的种子方差 | II.F | `P3/lowdata_summary.csv`（与主表的测试集 ID 是否一致待核对） | 一个划分已有 |
-| Fig. S11 | 主要对比在 ≥3 个独立划分上的重复 | 全部 | 新实验 | 待补 |
-| Fig. S12 | 跨决策模型的融合增益：D0、D7（4B）、D8（0.6B 嵌入模型）单独与融合 CGTNet 后的 AUROC（第二阶段协议，测试集 1,815 和 1,137 个材料） | II.C | `P2` | 已有 |
-| Fig. S13 | 只有组成信息的任务：Glass 与 Expt-is-metal 上 D0、D7、D8、LightGBM、Roost 的 AUROC | Discussion（局限） | `P2` | 已有 |
-| Fig. S14 | 融合结构的敏感性：F1（拼接头）与 F2 在 MBJ、spillage 上的结果；F2 低于语言模型单独 | Discussion（局限） | `P2` | 已有 |
-| Fig. S15 | 第一阶段 Matbench `mp_is_metal`：语言模型、CGTNet、F1、F2 的 OOF 结果与训练成本 | 背景 | `P1`；草稿 `figures/F2/` | 已有草稿 |
-| Fig. S16 | AUROC 与推理时延（p50，对数轴）的散点图；p50、p95 与吞吐量，按模型与硬件分列 | II.F | `P3/model_runs.csv` 的 bench_* 与 benchmark_gpu 列 | 已有；同一设备重测待补 |
-| Fig. S17 | 同组成多晶型对：测试集中组成相同、标签不同的结构对数量；D0（C1、C2）、GNN 与融合模型在这些结构对上的区分准确率 | II.C | 逐样本预测与 `rows.jsonl` | 待算 |
+17 个单项合并为 5 张多面板图，每张图对应正文的一节，图题即结论句。面板的数据来源与状态逐行列出。
+
+### Fig. S1. Language models do not use atomic coordinates written as text（对应 II.A、II.B）
+
+| 面板 | 内容 | 数据来源 | 状态 |
+|---|---|---|---|
+| a | 信息阶梯的逐种子结果：三类文本模型 × 两个任务，C0、C1、C2 的 AUROC 与准确率 | `P3/information_paired_seeds.csv` | 已有 |
+| b | 合成任务的完整 α 曲线（0、0.2、0.4、0.5、0.6、0.8、1），AUROC 与 NLL | 新实验 | 待补 |
+| c | C1 与 C2 的训练和验证损失曲线，用于排除“C2 未收敛” | 集群训练日志 | 待算 |
+| d | C2 输入的 token 长度分布，以及按模型最大长度计算的坐标覆盖率 | 输入数据与 tokenizer | 待补（CPU） |
+
+### Fig. S2. Additional evidence that fusion gains derive from material-specific geometry（对应 II.C）
+
+| 面板 | 内容 | 数据来源 | 状态 |
+|---|---|---|---|
+| a | 反事实对照在 CGTNet 与 AtomNet 融合上的结果，格式同图 3b | 新实验 | 待补 |
+| b | 推理时干预（CGTNet 融合）的全部 30 项：错配图、置零，以及“错配减置零”的逐种子差值（探索性） | `P3/mechanism_results.csv`；配对 bootstrap | 均值已有；区间待算 |
+| c | 各种子融合头对图分支的依赖程度（置零前后的平均概率总变差）与错配图引起的 AUROC 下降（探索性） | 配对 bootstrap 输出的 mean_tv | 待算 |
+| d | 同组成多晶型对：组成相同、标签不同的结构对数量；D0（C1、C2）、GNN 与融合模型在这些结构对上的区分准确率 | 逐样本预测与 `rows.jsonl` | 待算 |
+
+### Fig. S3. Data efficiency, reliability and cost（对应 II.F）
+
+| 面板 | 内容 | 数据来源 | 状态 |
+|---|---|---|---|
+| a | 低数据：五种模型 × 两个任务 × 1%、10%、100% 的 AUROC，种子标准差为误差线 | `P3/lowdata_summary.csv`（与主表的测试集 ID 是否一致待核对） | 一个划分已有 |
+| b | 校准前后的可靠性图（D0、ALIGNN、D0 + ALIGNN），以及全部模型的 ECE、NLL、Brier | 汇总值在 `P3/model_runs.csv`；可靠性图需逐样本预测 | 汇总已有；可靠性图待算 |
+| c | risk–coverage 曲线，全部模型，两个任务 | 逐样本预测 | 待算 |
+| d | AUROC 与推理时延（p50，对数轴）的散点图，标注硬件 | `P3/model_runs.csv` 的 bench_* 与 benchmark_gpu 列 | 已有；同一设备重测待补 |
+
+### Fig. S4. Main contrasts replicate across splits and decision-tuned models（对应 II.B、II.C）
+
+| 面板 | 内容 | 数据来源 | 状态 |
+|---|---|---|---|
+| a | H1–H3 与信息分解在 ≥3 个独立划分上的结果，每个划分一列 | 新实验 | 待补 |
+| b | 第二阶段协议下三种决策微调模型（D0、D7、D8）单独与融合 CGTNet 后的 AUROC（测试集 1,815 和 1,137 个材料，划分与正文不同） | `P2` | 已有 |
+
+### Fig. S5. Scope: composition-only tasks, fusion architecture and earlier results（对应 Discussion 的局限）
+
+| 面板 | 内容 | 数据来源 | 状态 |
+|---|---|---|---|
+| a | 只有组成信息的任务：Glass 与 Expt-is-metal 上 D0、D7、D8、LightGBM、Roost 的 AUROC | `P2` | 已有 |
+| b | 融合结构的敏感性：F1（拼接头）与 F2 在 MBJ、spillage 上的结果；F2 低于语言模型单独 | `P2` | 已有 |
+| c | 第一阶段 Matbench `mp_is_metal`：语言模型、CGTNet、F1、F2 的 OOF AUROC 与训练成本 | `P1`；草稿 `figures/F2/`（需由五面板压缩为两面板） | 已有草稿 |
+
+**合并原则**：探索性结果（S2b、S2c）与确认性结果放在同一张图时，在面板标题中注明“探索性”。第二阶段、第一阶段的结果用不同划分，只放在 S4b、S5 中，不与正文的数据混合作图。
 
 ## Supplementary Tables
 
@@ -70,17 +96,17 @@
 
 ## 汇总
 
-- **已有，可直接整理**：Note S1、S3、S4、S7、S8；Fig. S1、S10（一个划分）、S12–S16；Table S2、S5、S6、S9。
-- **待算，需集群上的预测或日志**：Fig. S3、S5（区间）、S6、S7（可靠性图）、S8、S17；Table S1（组数与正类比例）、S3（GPU·h）、S4。
-- **待补，需新实验或新分析**：Note S2（C3 与随机坐标对照）、S5、S6（登记）、S9；Fig. S2、S4、S9、S11；Table S7、S8。
+- **已有，可直接整理**：Note S1、S3、S4、S7、S8；Fig. S1a、S3a（一个划分）、S3d、S4b、S5a–c；Table S2、S5、S6、S9。
+- **待算，需集群上的预测或日志**：Fig. S1c、S2b（区间）、S2c、S2d、S3b（可靠性图）、S3c；Table S1（组数与正类比例）、S3（GPU·h）、S4。
+- **待补，需新实验或新分析**：Note S2（C3 与随机坐标对照）、S5、S6（登记）、S9；Fig. S1b、S1d、S2a、S4a；Table S7、S8。
 
 “已有”中有部分项目需要先整理成文字或表格，表中已注明。
 
 **集群上一次可以完成的“待算”项**：同学运行 `paired_bootstrap.py` 时，可以顺带导出：
-- Fig. S3 所需的训练日志；
-- Fig. S7、S8 所需的逐样本预测；
+- Fig. S1c 所需的训练日志；
+- Fig. S3b、S3c 所需的逐样本预测；
 - Table S1 所需的组数与正类比例；
-- Fig. S17 所需的同组成多晶型对；
+- Fig. S2d 所需的同组成多晶型对；
 - 低数据与主表测试集 ID 的一致性。
 
 这样“待算”项一次就能补齐。
