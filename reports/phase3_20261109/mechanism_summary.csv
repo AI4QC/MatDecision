@@ -1,0 +1,11 @@
+dataset,intervention,n_seeds,accuracy_delta_mean,accuracy_delta_sd,protocols
+alpha_0,mismatched_graph,3,-0.4466666666666667,0.020526405757787507,strict_original_baseline
+alpha_0,zero_graph_embedding,3,-0.4478333333333333,0.019763181255388364,strict_original_baseline
+alpha_0p5,mismatched_graph,3,-0.4871666666666667,0.0036855573979160216,strict_original_baseline
+alpha_0p5,zero_graph_embedding,3,-0.4035,0.08290506619019136,strict_original_baseline
+alpha_1,mismatched_graph,3,0.0,0.0,strict_original_baseline
+alpha_1,zero_graph_embedding,3,0.0,0.0,strict_original_baseline
+jarvis_mbj,mismatched_graph,3,-0.055234954657873016,0.07842806256980578,strict_original_baseline
+jarvis_mbj,zero_graph_embedding,3,-0.00320600897682514,0.0011105940874766081,paired_diagnostic_independently_verified_zero_baseline_difference;strict_original_baseline
+jarvis_spillage,mismatched_graph,3,-0.050867220521789824,0.0599218873145113,strict_original_baseline
+jarvis_spillage,zero_graph_embedding,3,-0.011951610552397648,0.011354581958059903,strict_original_baseline
