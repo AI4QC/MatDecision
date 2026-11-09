@@ -57,6 +57,23 @@ def test_known_accuracy_gap_is_covered():
     assert r["mcnemar_p"] < 1e-10
 
 
+def test_group_resampling_widens_interval_for_correlated_groups():
+    # Each group of 10 materials is either all right or all wrong for A, so the
+    # effective sample size is the number of groups, not the number of materials.
+    n, size = 1000, 10
+    groups = np.arange(n) // size
+    y = np.ones(n, dtype=int)
+    a_right = np.random.default_rng(4).random(n // size)[groups] < 0.6
+    a = pb.Sample(preds(y, np.where(a_right, 0.9, 0.1)))
+    b = pb.Sample(preds(y, np.full(n, 0.6)))
+    width = {}
+    for name, g in (("sample", None), ("group", groups)):
+        r = pb.compare([("17", a, b)], 400, np.random.default_rng(0), g)[0]
+        width[name] = r["delta_accuracy_hi"] - r["delta_accuracy_lo"]
+        assert r["n_groups"] == (n if g is None else n // size)
+    assert width["group"] > 2 * width["sample"]
+
+
 def test_parse_records_maps_string_labels_and_logits():
     p = pb.parse_records([
         dict(id="a", classes=["no", "yes"], label="yes", logits=[0.0, 2.0]),
@@ -89,6 +106,11 @@ def report(tmp_path):
     y = rng.integers(0, 2, n)
     runs, mech = [], []
     pr = {}
+    data = tmp_path / "raw" / "data"
+    data.mkdir(parents=True)
+    with open(data / "rows.jsonl", "w") as h:  # 40 groups of 3 materials
+        for i in range(n):
+            h.write(json.dumps(dict(id=f"m{i}", group=f"g{i // 3}", label=int(y[i]))) + "\n")
     for seed in ("17", "42"):
         for model, noise in (("d0", 0.45), ("f1", 0.3), ("gnn", 0.4)):
             name = f"{model}-jarvis_x-s{seed}"
@@ -97,7 +119,8 @@ def report(tmp_path):
             order = rng.permutation(n)  # rows stored in different orders
             write_preds(tmp_path / "raw" / name / "evaluation/test_predictions.jsonl", y, p1, order)
             acc = float(((p1 > 0.5) == y).mean())
-            runs.append(dict(run=name, raw_accuracy=acc, shared_run_path=f"/SHARED/{name}"))
+            runs.append(dict(run=name, raw_accuracy=acc, shared_run_path=f"/SHARED/{name}",
+                             shared_data_dir="/SHARED/data"))
         for iv in ("mismatched_graph", "zero_graph_embedding"):
             name = f"f1-jarvis_x-c1-r3-seed{seed}-{iv}"
             p1 = np.clip(y + rng.normal(0, 0.5, n), 0.01, 0.99)
@@ -127,6 +150,7 @@ def test_end_to_end_gate_and_contrasts(report):
     fams = {(r["family"], r["seed"]) for r in rows}
     assert ("fusion_vs_text", "pooled") in fams and ("mechanism_mismatched_vs_zero", "42") in fams
     r = next(r for r in rows if r["family"] == "fusion_vs_text" and r["seed"] == "17")
+    assert (r["n"], r["n_groups"]) == (120, 40)
     expected = ((pr["f1-jarvis_x-s17"] > 0.5) == y).mean() - ((pr["d0-jarvis_x-s17"] > 0.5) == y).mean()
     assert r["delta_accuracy"] == pytest.approx(expected)
     mech = [r for r in rows if r["family"] == "mechanism_vs_reference" and r["seed"] != "pooled"]

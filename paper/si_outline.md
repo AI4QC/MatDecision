@@ -25,7 +25,7 @@
 | Note S3 | 合成任务：类别项与成对距离项的定义、周期边界与截断、阈值只在训练集上拟合、构型分组；相对 Alampara 等人的改动 | II.B | 已有（需从数据生成脚本整理成文字） |
 | Note S4 | 模型与训练：D0 与 Qwen3.5-2B 的版本和 revision；分类头与标签生成的概率计算方式；三种 GNN 的配置；融合模型的结构与冻结设置 | Methods | 已有（需整理） |
 | Note S5 | 反事实图的构造：同组成供体的选取规则（只在同一分区内选，不使用测试标签）、供体覆盖率、保留组成去除几何的图的构造、以错配图重新训练的设置 | II.C | 待补 |
-| Note S6 | 统计方法：样本级配对 bootstrap（三个种子共用同一组重采样）、TOST 等效检验与界限的确定方法、McNemar 检验、Holm 校正；预先登记的 H1–H3 及登记日期 | Methods | 方法已有（`scripts/analysis/paired_bootstrap.py`）；登记待补 |
+| Note S6 | 统计方法：组级配对 bootstrap（以结构/组成组为重采样单位，三个种子共用同一组重采样）、多划分合并规则、反事实对照的子集规则、TOST 等效检验与界限的确定方法、McNemar 检验、仅用于 H1–H3 的 Holm 校正；预先登记的 H1–H3 及登记日期 | Methods | 方法已有（`scripts/analysis/paired_bootstrap.py`）；登记待补 |
 | Note S7 | 基线审计与数值一致性：MBJ seed 17 的无干预复算漂移（1/3639 个预测类别改变）；seed 42 置零对照使用的独立诊断基线；预测文件的哈希核对与指标重算 | Methods | 已有（`P3/README.md`、`P3/phase3_report.pdf` 末页） |
 | Note S8 | 计时协议：批大小、预热、测量范围（端到端或仅前向）、硬件型号 | II.F | 已有；同一设备重测待补 |
 
@@ -42,13 +42,13 @@
 | Fig. S7 | 校准：校准前后的可靠性图；全部模型的 ECE、NLL、Brier | II.F | 汇总值在 `P3/model_runs.csv`；可靠性图需逐样本预测 | 汇总已有；可靠性图待算 |
 | Fig. S8 | risk–coverage 曲线，全部模型，两个任务 | II.F | 逐样本预测 | 待算 |
 | Fig. S9 | 反事实对照在 CGTNet 与 AtomNet 融合上的结果，格式同图 3b | II.C | 新实验 | 待补 |
-| Fig. S10 | 低数据全部结果：五种模型 × 两个任务 × 1%、10%，含准确率、AUROC、ECE | II.F | `P3/lowdata_summary.csv` | 一个划分已有 |
+| Fig. S10 | 低数据全部结果：五种模型 × 两个任务 × 1%、10%、100%，含准确率、AUROC、ECE；D0 与 Qwen 的种子方差 | II.F | `P3/lowdata_summary.csv` | 一个划分已有 |
 | Fig. S11 | 主要对比在 ≥3 个独立划分上的重复 | 全部 | 新实验 | 待补 |
 | Fig. S12 | 跨决策模型的融合增益：D0、D7（4B）、D8（0.6B 嵌入模型）单独与融合 CGTNet 后的 AUROC（第二阶段协议，测试集 1,815 和 1,137 个材料） | II.C | `P2` | 已有 |
 | Fig. S13 | 只有组成信息的任务：Glass 与 Expt-is-metal 上 D0、D7、D8、LightGBM、Roost 的 AUROC | Discussion（局限） | `P2` | 已有 |
 | Fig. S14 | 融合结构的敏感性：F1（拼接头）与 F2 在 MBJ、spillage 上的结果；F2 低于语言模型单独 | Discussion（局限） | `P2` | 已有 |
 | Fig. S15 | 第一阶段 Matbench `mp_is_metal`：语言模型、CGTNet、F1、F2 的 OOF 结果与训练成本 | 背景 | `P1`；草稿 `figures/F2/` | 已有草稿 |
-| Fig. S16 | 推理时延与吞吐量：p50、p95，按模型与硬件分列 | II.F | `P3/model_runs.csv` 的 bench_* 与 benchmark_gpu 列 | 已有；同一设备重测待补 |
+| Fig. S16 | AUROC 与推理时延（p50，对数轴）的散点图；p50、p95 与吞吐量，按模型与硬件分列 | II.F | `P3/model_runs.csv` 的 bench_* 与 benchmark_gpu 列 | 已有；同一设备重测待补 |
 
 ## Supplementary Tables
 
@@ -57,7 +57,7 @@
 | Table S1 | 数据统计：两个任务的训练/验证/校准/测试样本数、正类比例、划分哈希；合成任务的同类信息 | `P3/model_runs.csv`；正类比例需从数据计算 | 部分已有；正类比例待算 |
 | Table S2 | 全部模型的完整指标：准确率、balanced accuracy、macro-F1、AUROC、PR-AUC；原始与校准后的 ECE、NLL、Brier | `P3/model_runs.csv`、`P3/main_model_summary.csv` | 已有 |
 | Table S3 | 超参数与训练成本：学习率、批大小、累积步数、训练轮数、GPU 型号、GPU·h | `P3/model_runs.csv`（batch_size、accumulation）；训练日志 | 部分已有；GPU·h 待算 |
-| Table S4 | 全部配对对比的结果（54 组）：逐种子与合并的 ΔAUROC、Δ准确率、95% 区间、McNemar p 值、Holm 校正后的 p 值 | `scripts/analysis/paired_bootstrap.py` | 待算（同学正在运行） |
+| Table S4 | 全部配对对比的结果（54 组）：逐种子与合并的 ΔAUROC、Δ准确率、组级 bootstrap 95% 区间、组数、McNemar p 值。Holm 校正只出现在 Table S8 的 H1–H3 中 | `scripts/analysis/paired_bootstrap.py` | 待算（同学正在运行） |
 | Table S5 | 合成任务全部结果：五种模型 × 三个 α，准确率、AUROC、ECE、时延 | `P3/synthetic_summary.csv` | 已有 |
 | Table S6 | 推理时干预逐项结果：协议、参考准确率、干预后准确率、差值、基线类型 | `P3/mechanism_results.csv` | 已有 |
 | Table S7 | 同组成供体的覆盖率：每个任务中有同组成供体的测试材料比例，按组成复杂度分层 | 新分析 | 待补（CPU） |

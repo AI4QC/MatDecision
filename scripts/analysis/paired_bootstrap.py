@@ -5,12 +5,14 @@ each contrast (fusion vs text, fusion vs graph, mechanism intervention vs its
 reference, mismatched vs zeroed graph, C0/C1/C2), reports per seed:
 
 * accuracy, AUROC and mean true-class probability differences (A - B) with
-  sample-level bootstrap 95% intervals;
+  bootstrap 95% intervals that resample the split's structure/composition
+  groups (``--resample group``, default; read from ``rows.jsonl`` in each
+  run's data directory), because materials in one group are not independent;
 * exact McNemar p-value on the discordant pairs;
 * mean total variation between the two probability vectors.
 
 A ``pooled`` row averages the per-seed differences; its interval resamples the
-same test materials jointly for all seeds (the seeds share one test split), so
+same test groups jointly for all seeds (the seeds share one test split), so
 it reflects test-sample uncertainty given these three trained seeds.
 ``seed_sd`` is reported separately and is not folded into that interval.
 
@@ -159,8 +161,11 @@ def stats(a: Sample, b: Sample, w):
 METRICS = ("accuracy", "auc", "p_true")
 
 
-def bootstrap_weights(n, n_boot, rng):
-    return [np.bincount(rng.integers(0, n, n), minlength=n).astype(np.float64) for _ in range(n_boot)]
+def bootstrap_weights(groups, n_boot, rng):
+    """Resample whole groups with replacement; each sample inherits its group's count."""
+    n_groups = int(groups.max()) + 1
+    return [np.bincount(rng.integers(0, n_groups, n_groups), minlength=n_groups)[groups].astype(np.float64)
+            for _ in range(n_boot)]
 
 
 def summarize(point, draws):
@@ -172,11 +177,15 @@ def summarize(point, draws):
     } | {f"delta_{m}_hi": hi[i] for i, m in enumerate(METRICS)}
 
 
-def compare(pairs, n_boot, rng):
-    """pairs: list of (seed, Sample A, Sample B) on one shared id order."""
+def compare(pairs, n_boot, rng, groups=None):
+    """pairs: list of (seed, Sample A, Sample B) on one shared id order.
+
+    groups: integer group code per sample (0..G-1); None resamples single samples.
+    """
     n = len(pairs[0][1].correct)
+    groups = np.arange(n) if groups is None else np.asarray(groups)
     ones = np.ones(n)
-    weights = bootstrap_weights(n, n_boot, rng)
+    weights = bootstrap_weights(groups, n_boot, rng)
     rows, seed_points, seed_draws = [], [], []
     for seed, a, b in pairs:
         point = stats(a, b, ones)
@@ -188,6 +197,7 @@ def compare(pairs, n_boot, rng):
             dict(
                 seed=seed,
                 n=n,
+                n_groups=int(groups.max()) + 1,
                 acc_a=a.correct.mean(),
                 acc_b=b.correct.mean(),
                 a_only_correct=disc_a,
@@ -206,6 +216,7 @@ def compare(pairs, n_boot, rng):
             dict(
                 seed="pooled",
                 n=n,
+                n_groups=int(groups.max()) + 1,
                 acc_a=np.mean([r["acc_a"] for r in rows]),
                 acc_b=np.mean([r["acc_b"] for r in rows]),
                 mean_tv=np.mean([r["mean_tv"] for r in rows]),
@@ -300,7 +311,20 @@ class Store:
         self.prefixes = prefixes
         self.verify_hash = verify_hash
         self.cache = {}
+        self.group_cache = {}
         self.gate = []
+
+    def rows_path(self, name):
+        return Path(remap(self.runs[name]["shared_data_dir"], self.prefixes)) / "rows.jsonl"
+
+    def groups(self, name):
+        """id -> structure/composition group, from the run's data directory."""
+        path = self.rows_path(name)
+        if path not in self.group_cache:
+            with open(path) as handle:
+                rows = (json.loads(line) for line in handle if line.strip())
+                self.group_cache[path] = {r["id"]: r["group"] for r in rows}
+        return self.group_cache[path]
 
     def path(self, key):
         kind, name = key
@@ -335,12 +359,12 @@ class Store:
         return pred
 
 
-def run(report: Path, output: Path, prefixes, n_boot=2000, seed=0, verify_hash=True, only=None):
+def run(report: Path, output: Path, prefixes, n_boot=2000, seed=0, verify_hash=True, only=None, resample="group"):
     if output.exists():
         raise FileExistsError(f"Refusing to overwrite {output}")
     store = Store(report, prefixes, verify_hash)
     rng = np.random.default_rng(seed)
-    rows = []
+    rows, data_run = [], {}
     for contrast in build_contrasts(report):
         if only and contrast["dataset"] not in only:
             continue
@@ -352,6 +376,19 @@ def run(report: Path, output: Path, prefixes, n_boot=2000, seed=0, verify_hash=T
             if not np.array_equal(a.labels, b.labels):
                 raise ValueError(f"Label mismatch in {contrast['label']} seed {s}")
             pairs.append((s, Sample(a), Sample(b)))
+        codes = None
+        if resample == "group":
+            # Plain runs carry the data directory; mechanism rows do not, so a contrast
+            # between two interventions reuses the reference run of the same dataset.
+            plain = [k[1] for _, a_key, b_key in contrast["pairs"] for k in (a_key, b_key) if k[0] == "run"]
+            if plain:
+                data_run[contrast["dataset"]] = plain[0]
+            name = data_run[contrast["dataset"]]
+            by_id = store.groups(name)
+            missing = [key for key in order if key not in by_id]
+            if missing:
+                raise ValueError(f"{len(missing)} test ids have no group in {store.rows_path(name)}")
+            _, codes = np.unique([by_id[key] for key in order], return_inverse=True)
         extra = {}
         if contrast["family"] == "mechanism_vs_reference":
             # The intervention was scored against its own no-intervention rerun; flag
@@ -360,7 +397,7 @@ def run(report: Path, output: Path, prefixes, n_boot=2000, seed=0, verify_hash=T
                 m = store.mech[a_key[1]]
                 ref_ok = abs(float(m["reference_accuracy"]) - float(store.runs[b_key[1]]["raw_accuracy"])) <= ACC_TOL
                 extra[s] = dict(mechanism_protocol=m["protocol"], reference_matches_saved_run=ref_ok)
-        for r in compare(pairs, n_boot, rng):
+        for r in compare(pairs, n_boot, rng, codes):
             rows.append(dict(dataset=contrast["dataset"], family=contrast["family"],
                              contrast=contrast["label"], **r, **extra.get(r["seed"], {})))
     output.parent.mkdir(parents=True, exist_ok=True)
@@ -370,7 +407,7 @@ def run(report: Path, output: Path, prefixes, n_boot=2000, seed=0, verify_hash=T
         writer.writeheader()
         writer.writerows(rows)
     gate_path = output.with_name(output.stem + "_gate.json")
-    gate_path.write_text(json.dumps(dict(n_boot=n_boot, seed=seed, accuracy_tolerance=ACC_TOL,
+    gate_path.write_text(json.dumps(dict(n_boot=n_boot, seed=seed, resample=resample, accuracy_tolerance=ACC_TOL,
                                          files=store.gate), indent=2))
     return rows
 
@@ -383,6 +420,8 @@ def main():
                         help="OLD=NEW remap for shared paths, e.g. when files were copied locally")
     parser.add_argument("--n-boot", type=int, default=2000)
     parser.add_argument("--seed", type=int, default=0)
+    parser.add_argument("--resample", choices=("group", "sample"), default="group",
+                        help="bootstrap unit: split groups (default) or single materials")
     parser.add_argument("--dataset", action="append", help="limit to these datasets")
     parser.add_argument("--no-hash", action="store_true", help="skip SHA-256 checks of mechanism files")
     parser.add_argument("--list-files", action="store_true", help="print required files and whether they exist")
@@ -391,14 +430,15 @@ def main():
     if args.list_files:
         store = Store(args.report_dir, prefixes)
         keys = {k for c in build_contrasts(args.report_dir) for _, a, b in c["pairs"] for k in (a, b)}
+        paths = {store.path(k) for k in keys} | {store.rows_path(k[1]) for k in keys if k[0] == "run"}
         missing = 0
-        for key in sorted(keys):
-            p = store.path(key)
+        for p in sorted(paths):
             missing += not p.exists()
             print(("ok      " if p.exists() else "MISSING ") + str(p))
-        print(f"{len(keys)} files, {missing} missing")
+        print(f"{len(paths)} files, {missing} missing")
         return
-    rows = run(args.report_dir, args.output, prefixes, args.n_boot, args.seed, not args.no_hash, args.dataset)
+    rows = run(args.report_dir, args.output, prefixes, args.n_boot, args.seed, not args.no_hash, args.dataset,
+               args.resample)
     print(f"wrote {len(rows)} rows to {args.output}")
 
 
