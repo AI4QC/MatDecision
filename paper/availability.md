@@ -19,21 +19,21 @@
 
 ## 3. Code availability（可直接粘贴，替换占位符后使用）
 
-> The code used to prepare the datasets, train and evaluate the models, run the counterfactual graph controls and compute the paired bootstrap statistics is available at [URL: AUTHOR_INPUT_NEEDED] and archived at [DOI: AUTHOR_INPUT_NEEDED] under the [licence: AUTHOR_INPUT_NEEDED] licence. Third-party models were used under their respective licences: THIS-THAT [ref and revision], Qwen3.5-2B [ref and revision], CGTNet [ref], AtomNet [ref] and ALIGNN [ref].
+> The code used to prepare the datasets, train and evaluate the models, run the counterfactual graph controls and compute the paired bootstrap statistics is available at [URL: AUTHOR_INPUT_NEEDED] and archived at [DOI: AUTHOR_INPUT_NEEDED] under the MIT licence; it includes our CGTNet implementation. Third-party models were used under their respective licences: THIS-THAT [ref and revision], Qwen3.5-2B [ref and revision], AtomNet [ref] and ALIGNN [ref].
 
 ## 4. 投稿前必须处理的风险
 
-1. **代码仓库目前是私有的，而且没有 LICENSE 文件。** 声明里写“公开”之前，需要确定公开方式与许可证：`AUTHOR_INPUT_NEEDED`。
+1. **许可证已定为 MIT**（2026-11-10，仓库根目录 `LICENSE`，含 `vendor/cgtnet/`）。**仓库目前仍是私有的**，公开时间（投稿时，还是先以 Zenodo 存档供审稿）：`AUTHOR_INPUT_NEEDED`。
 2. **GitHub release 不是长期存档。** 数据和代码都应各存一份到能分配 DOI 的仓库，可以用 Zenodo 与 GitHub 的集成。
 3. **第三方权重的再分发**：THIS-THAT 与 Qwen3.5-2B 派生权重能否公开，取决于各自的许可证。不能公开时，要写明原因，并给出用公开基础模型复现的完整脚本。
-4. **`vendor/cgtnet` 带有上游许可证文件**（`SOURCE_REPOSITORY_LICENSE.txt`）。公开时要保留，并在代码声明中注明。
+4. **CGTNet 是团队自己的工作**，在本仓库按 MIT 发布。它的来源项目 `matdata` 根目录仍是 CC BY-NC 4.0；如果论文也引用 `matdata`，两处许可证最好统一：`AUTHOR_INPUT_NEEDED`。
 5. **数值一致性**：存档的逐样本预测必须和论文图表用的是同一批文件。用 `paired_bootstrap.py` 的准确率门槛和 SHA-256 核对，把核对记录 `*_gate.json` 一并存档。
 6. **AI 工具使用声明**：PRX Intelligence 要求披露实质性的 AI 使用，需要单独写一段：`AUTHOR_INPUT_NEEDED`。
 
 ## 中文核对
 
 - 数据和代码存放在哪个仓库，DOI 是什么？
-- 代码使用什么许可证？仓库是否公开？
+- 仓库何时公开？（许可证已定为 MIT）
 - 微调后的 THIS-THAT 与 Qwen3.5-2B 权重能否再分发？
 - JARVIS 应当引用哪篇文献、标注哪个快照？
 - AI 工具使用声明怎么写？
