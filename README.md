@@ -6,7 +6,7 @@
 
 面向自有材料数据，研究 GNN 与开源决策模型能否兼顾性质分类精度、推理效率和可靠不确定性。目标训练设备按 **单卡 48GB 显存**规划；此前 24GB 的假设已更正。实验顺序是先测试纯决策模型，再研究 GNN 特征拼接和图 token 融合。
 
-**当前状态（2026-10-30）：Phase 2 已核对 198 项有效运行、26 组模型—任务结果；包含跨任务纯决策模型、传统基线及部分 GNN/F1 对照。坐标利用与 GNN 互补性实验进入计划阶段，MatText 离线表示导出已接入。** [当前汇总与适用边界](docs/plans/2026-10-30-coordinate-information-and-gnn-complementarity.zh-CN.md)、[首批结果](docs/research/evidence/2026-10-26/phase1_result_anchor.json)。新增几何实验尚未训练。
+**当前状态（2026-11-10）：Phase 2 跨模型、跨任务结果与 Phase 3 的 LLM/GNN/融合对照报告已发布；当前使用已有结果开展论文写作，重点是决策模型用于材料性质预测，以及精度、效率和不确定性三个维度的表现。** [最新写作计划](docs/plans/2026-11-10-evidence-based-paper-writing.zh-CN.md)（[PDF](docs/plans/2026-11-10-evidence-based-paper-writing.zh-CN.pdf) / [HTML](docs/plans/2026-11-10-evidence-based-paper-writing.zh-CN.html)）、[Phase 2 报告](reports/phase2_20261030/phase2_report.pdf)、[Phase 3 报告](reports/phase3_20261109/README.md)。本轮写作计划不增加数据或训练任务。
 
 [Slurm GPU 验证报告](reports/slurm_validation_2026-10-02.md) 记录作业号、实测显存和适用边界。
 
@@ -26,13 +26,14 @@
 
 ## 研究计划
 
+- **[决策模型用于材料性质预测：最新论文写作计划](docs/plans/2026-11-10-evidence-based-paper-writing.zh-CN.md)**：[PDF](docs/plans/2026-11-10-evidence-based-paper-writing.zh-CN.pdf) / [HTML](docs/plans/2026-11-10-evidence-based-paper-writing.zh-CN.html)。从 MatterChat 等 LLM 材料预测工作的背景出发，突出通用决策模型的材料域应用、纯模型与 GNN 融合，以及精度、效率和不确定性；附[三维性能证据](docs/research/evidence/2026-11-10/three-objective-summary.csv)和[新颖性检索记录](docs/research/evidence/2026-11-10/decision-model-novelty-check.md)。
 - [坐标信息与 GNN 互补性：当前进度及下一步计划](docs/plans/2026-10-30-coordinate-information-and-gnn-complementarity.zh-CN.md)：[PDF](docs/plans/2026-10-30-coordinate-information-and-gnn-complementarity.zh-CN.pdf) / [HTML](docs/plans/2026-10-30-coordinate-information-and-gnn-complementarity.zh-CN.html)。包含 NCS 全文解读、无/有逐原子坐标的决策模型对照、匹配 LLM、GNN/F1 和 MatText 格式实验，按优先级及 48GB 预算安排。
 - [MatText 接入与数据导出](docs/MATTEXT.zh-CN.md)：固定上游版本，支持五种表示，保留 ID/标签/划分并记录哈希；提供独立 CPU 环境、真实包集成测试和六条 JARVIS 样本的可复现转换记录。
 - [最新决策模型调研](docs/research/2026-10-26-decision-model-landscape.zh-CN.md)：[PDF](docs/research/2026-10-26-decision-model-landscape.zh-CN.pdf) / [HTML](docs/research/2026-10-26-decision-model-landscape.zh-CN.html)，13 个家族、24 个权重仓库，按 48GB 显存评估。
 - [下一阶段计划](docs/plans/2026-10-26-next-phase-material-decisions.zh-CN.md)：[PDF](docs/plans/2026-10-26-next-phase-material-decisions.zh-CN.pdf) / [HTML](docs/plans/2026-10-26-next-phase-material-decisions.zh-CN.html)，先比较纯决策模型，再做跨任务及 GNN 融合。
 - [新数据包说明](data/PHASE2_DATA.zh-CN.md)：100 个数据／缓存文件的完整清单、官方协议、结构绑定与恢复方法；附件见 [data-v2026.10.26](https://github.com/AI4QC/matdicision/releases/tag/data-v2026.10.26)。
 
-首期文档保留研究背景和文献记录；硬件预算与下一步实验安排以以上新版文档为准。
+当前论文写作以 2026-11-10 计划为准；早期计划保留研究背景、文献记录和实验设计历史，硬件预算已统一更正为单卡 48GB。
 
 - [计划 Markdown](docs/plans/2026-09-29-crystal-decision-models.zh-CN.md)
 - [计划 PDF](docs/plans/2026-09-29-crystal-decision-models.zh-CN.pdf)
@@ -117,6 +118,6 @@ scripts/               数据校验、下载与文档导出
 vendor/cgtnet/         GNN 适配器开发所需的参考源码
 ```
 
-`src/matdecision` 提供分类数据准备、训练、校准、预测及计时入口，`configs/experiments` 包含四条模型路径。`vendor/cgtnet` 来源快照通过只读适配器接入，训练依赖、MatText 预处理与文档导出环境分开处理。首期金属性训练与 F1/F2 融合已有完整结果；Phase 2 的跨任务结果和待完成项见 2026-10-30 进度核查。第三方代码、论文、数据和模型保留各自来源及许可，本仓库未为它们重新授权。
+`src/matdecision` 提供分类数据准备、训练、校准、预测及计时入口，`configs/experiments` 包含四条模型路径。`vendor/cgtnet` 来源快照通过只读适配器接入，训练依赖、MatText 预处理与文档导出环境分开处理。首期金属性训练与 F1/F2 融合已有完整结果；Phase 2 和 Phase 3 报告集中保存在 `reports/`，当前写作安排见 2026-11-10 计划。第三方代码、论文、数据和模型保留各自来源及许可，本仓库未为它们重新授权。
 
 模型、任务、数据和校准等扩展通过公共接口与注册表接入，详见 [接口与兼容性说明](docs/INTERFACES.zh-CN.md) 和 [独立扩展示例](examples/extension_demo.py)。旧配置与 v1 checkpoint 保留读取支持，新 checkpoint 写入 v2 并校验组件 API 版本。
