@@ -1,11 +1,11 @@
 {
   "stage": "Paper Outline",
   "batch_size": 5,
-  "batch_start_version": 2,
-  "current_version": "paper-outline-v002",
+  "batch_start_version": 3,
+  "current_version": "paper-outline-v003",
   "completed_versions": 1,
-  "baseline": "4a5bc737532cad72a98984beddb4f64bf6681f12",
-  "source_scope": "v001 frozen sources plus six original literature abstracts/metadata in sources/literature-verification-v002.json",
+  "baseline": "81def02e6749f3b19fb7185ae21d60fb41a8848a",
+  "source_scope": "Unchanged v002 evidence plus derived meeting-guidance-v003.json; original confidential attachments remain external",
   "artifact_root": "/home/sshusers/ting-hiuyu/jev/artifacts/paper-outline-20261116",
   "branch": "writing-paper",
   "status": "awaiting_author_review",
@@ -14,15 +14,15 @@
   "production_submissions": 0,
   "orchestration_metadata_not_manuscript": true,
   "review_verdict": "PASS",
-  "stop_reason": "early_convergence_user_format_request_satisfied",
+  "stop_reason": "early_convergence_bullet_only_writing_order_satisfied",
   "agents": {
     "builder": "finished_no_background_work",
     "reviewer": "finished_no_background_work"
   },
-  "author_feedback": "Paper format; only Introduction prose; Abstract and all other sections concise bullets; remove planning apparatus from manuscript",
-  "total_completed_versions": 2,
+  "author_feedback": "删除已写的引言正文；按讨论的写作顺序，只提供供作者扩写的bullet points。",
+  "total_completed_versions": 3,
   "history_recommit": {
-    "original_reviewed_commit": "81def02e6749f3b19fb7185ae21d60fb41a8848a",
+    "original_reviewed_commit": "d43c0c421c6975f99fd116dfd97e74b3987e8dba",
     "original_history_branch": "archive/paper-outline-before-recommit-20261117",
     "scope": "Local five-version history rebuild requested by author; reviewed artifacts and source snapshots unchanged."
   }

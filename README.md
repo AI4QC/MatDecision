@@ -1,7 +1,7 @@
-# 论文稿
+# 写作骨架
 
-[主稿](current/paper-outline.md)：Introduction为完整中文正文；Abstract、Results、Discussion、Methods和SI为bullet points，附正常参考文献。
+[主稿](current/paper-outline.md)：仅标题和bullet points，引言正文已删除。按作者写作顺序排列：研究问题与中心发现→正文/SI及图表安排→Methods→Results→Discussion→Introduction→Abstract。
 
-当前版本、完整审阅与冻结清单见 `iteration-state.json`、`reviews/` 和 `manifests/`。`sources/`保存证据与原始文献核对记录；`decisions/`保存意见处理。两份v001证据支撑文件保留作历史记录，不属于本轮清洁主稿。
+正文由作者补写。历史版本、审阅和冻结记录见Git历史、`reviews/`、`manifests/`及`decisions/`；来源在`sources/`，状态见`iteration-state.json`。旧支撑文档保留作历史记录。
 
-独立Git仓库分支 `writing-paper`，历史版本可用 `git log --oneline` 和 `git show <commit>:current/paper-outline.md` 查看。每批最多5个完整审阅并提交的版本，提前收敛则停止等待作者反馈。
+独立Git仓库分支`writing-paper`。每批最多5个完整审阅并提交的版本，提前收敛则停止等待作者反馈。

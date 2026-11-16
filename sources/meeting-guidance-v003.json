@@ -1,0 +1,45 @@
+{
+  "source_type": "Meeting-derived workflow guidance, not execution authorization",
+  "meeting_date": "2026-11-13",
+  "source_files": [
+    {
+      "path": "/HOME/sshusers/ting-hiuyu/.codex/attachments/05b6319f-4762-480d-862a-588ec2dfcf31/逐字稿_アヅイヅイヅイ的个人会议室_234641573.pdf",
+      "sha256": "edaefba72ea641652ac1b63a2f9e6a74fc41a0a45d71fceffbd14d57dd79cdda",
+      "bytes": 285491
+    },
+    {
+      "path": "/HOME/sshusers/ting-hiuyu/.codex/attachments/05b6319f-4762-480d-862a-588ec2dfcf31/逐字稿_アヅイヅイヅイ的个人会议室_234641573.txt",
+      "sha256": "242e05d27557899de59ea808f0b5100c85f6fdee203052aeacb87ce2b33d1886",
+      "bytes": 72330
+    }
+  ],
+  "format_relationship": "PDF 32 pages and TXT are the same meeting; normalized extracted texts were identical when read on 2026-11-16.",
+  "reading_scope": "Full 939-line TXT read in chunks and entire PDF text extracted and compared; screen-shared examples were not supplied.",
+  "applicable_guidance": [
+    {
+      "time": "13:16–13:18",
+      "txt_lines": "44–85",
+      "summary": "先明确研究问题、中心发现及主要结果，形成简洁中文bullet骨架，负责人是否认可不得由代理代替判断。"
+    },
+    {
+      "time": "13:19–13:21",
+      "txt_lines": "92–119",
+      "summary": "按证据对主线的作用划分正文和SI；附加数据有用与否要联系所支撑的论点。"
+    },
+    {
+      "time": "13:32–13:43",
+      "txt_lines": "296–467",
+      "summary": "论文骨架确认后再细化图表；每张图对应问题与段落，明确数据与panel职责，保持跨图符号语义一致。"
+    },
+    {
+      "time": "13:56–14:01",
+      "txt_lines": "730–827",
+      "summary": "图表、Caption和大纲关联，再先写Methods与Results，之后完善Introduction；文献按实际支持作用取舍。"
+    }
+  ],
+  "nonbinding_examples": [
+    "示例项目的迭代轮数、图标、配色、实验解释及引用数量不构成本项目指标。",
+    "候选投稿方向需另行评估；没有因此授权发送群聊、上传Overleaf、推送或新增训练。"
+  ],
+  "user_feedback": "删除已写的引言正文；按讨论的写作顺序，只提供供作者扩写的bullet points。"
+}
