@@ -1,0 +1,1261 @@
+{
+  "scope": "Six original methodological/background sources for Introduction; no comprehensive novelty audit or full-text reading. Citation entries are background/definition support only.",
+  "records": [
+    {
+      "id": "alignn",
+      "url": "https://www.nature.com/articles/s41524-021-00650-1",
+      "retrieved_date": "2026-11-16",
+      "http_status": 200,
+      "title": "Atomistic Line Graph Neural Network for improved materials property predictions",
+      "abstract": "Abstract Graph neural networks (GNN) have been shown to provide substantial performance improvements for atomistic material representation and modeling compared with descriptor-based machine learning models. While most existing GNN models for atomistic predictions are based on atomic distance information, they do not explicitly incorporate bond angles, which are critical for distinguishing many atomic structures. Furthermore, many material properties are known to be sensitive to slight changes in bond angles. We present an Atomistic Line Graph Neural Network (ALIGNN), a GNN architecture that performs message passing on both the interatomic bond graph and its line graph corresponding to bond angles. We demonstrate that angle information can be explicitly and efficiently included, leading to improved performance on multiple atomistic prediction tasks. We ALIGNN models for predicting 52 solid-state and molecular properties available in the JARVIS-DFT, Materials project, and QM9 databases. ALIGNN can outperform some previously reported GNN models on atomistic prediction tasks with better or comparable model training speed.",
+      "metadata": {
+        "title": [
+          "Atomistic Line Graph Neural Network for improved materials property predictions"
+        ],
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0000-0001-9737-8074",
+            "authenticated-orcid": false,
+            "given": "Kamal",
+            "family": "Choudhary",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-3459-5888",
+            "authenticated-orcid": false,
+            "given": "Brian",
+            "family": "DeCost",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "npj Computational Materials"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2021,
+              11,
+              15
+            ]
+          ]
+        },
+        "volume": "7",
+        "issue": "1",
+        "page": null,
+        "article-number": "185",
+        "DOI": "10.1038/s41524-021-00650-1"
+      },
+      "publisher_metadata": {
+        "dc.title": [
+          "Atomistic Line Graph Neural Network for improved materials property predictions"
+        ],
+        "dc.source": [
+          "npj Computational Materials 2021 7:1"
+        ],
+        "dc.format": [
+          "text/html"
+        ],
+        "dc.publisher": [
+          "Nature Publishing Group"
+        ],
+        "dc.date": [
+          "2021-11-15"
+        ],
+        "dc.type": [
+          "OriginalPaper"
+        ],
+        "dc.language": [
+          "En"
+        ],
+        "dc.copyright": [
+          "2021 This is a U.S. government work and not under copyright protection in the U.S.; foreign copyright protection may apply"
+        ],
+        "dc.rights": [
+          "2021 This is a U.S. government work and not under copyright protection in the U.S.; foreign copyright protection may apply"
+        ],
+        "dc.rightsAgent": [
+          "journalpermissions@springernature.com"
+        ],
+        "dc.description": [
+          "Graph neural networks (GNN) have been shown to provide substantial performance improvements for atomistic material representation and modeling compared with descriptor-based machine learning models. While most existing GNN models for atomistic predictions are based on atomic distance information, they do not explicitly incorporate bond angles, which are critical for distinguishing many atomic structures. Furthermore, many material properties are known to be sensitive to slight changes in bond angles. We present an Atomistic Line Graph Neural Network (ALIGNN), a GNN architecture that performs message passing on both the interatomic bond graph and its line graph corresponding to bond angles. We demonstrate that angle information can be explicitly and efficiently included, leading to improved performance on multiple atomistic prediction tasks. We ALIGNN models for predicting 52 solid-state and molecular properties available in the JARVIS-DFT, Materials project, and QM9 databases. ALIGNN can outperform some previously reported GNN models on atomistic prediction tasks with better or comparable model training speed."
+        ],
+        "citation_pdf_url": [
+          "https://www.nature.com/articles/s41524-021-00650-1.pdf"
+        ],
+        "citation_fulltext_html_url": [
+          "https://www.nature.com/articles/s41524-021-00650-1"
+        ],
+        "citation_journal_title": [
+          "npj Computational Materials"
+        ],
+        "citation_journal_abbrev": [
+          "npj Comput Mater"
+        ],
+        "citation_publisher": [
+          "Nature Publishing Group"
+        ],
+        "citation_issn": [
+          "2057-3960"
+        ],
+        "citation_title": [
+          "Atomistic Line Graph Neural Network for improved materials property predictions"
+        ],
+        "citation_volume": [
+          "7"
+        ],
+        "citation_issue": [
+          "1"
+        ],
+        "citation_online_date": [
+          "2021/11/15"
+        ],
+        "citation_firstpage": [
+          "185"
+        ],
+        "citation_article_type": [
+          "Article"
+        ],
+        "citation_language": [
+          "en"
+        ],
+        "dc.identifier": [
+          "doi:10.1038/s41524-021-00650-1"
+        ],
+        "citation_doi": [
+          "10.1038/s41524-021-00650-1"
+        ],
+        "citation_springer_api_url": [
+          "http://api.springer.com/xmldata/jats?q=doi:10.1038/s41524-021-00650-1&api_key="
+        ],
+        "dc.creator": [
+          "Choudhary, Kamal",
+          "DeCost, Brian"
+        ],
+        "dc.subject": [
+          "Atomistic models",
+          "Electronic properties and materials"
+        ],
+        "citation_reference": [
+          "citation_journal_title=Nature; citation_title=Deep learning; citation_author=Y LeCun, Y Bengio, G Hinton; citation_volume=521; citation_publication_date=2015; citation_pages=436-444; citation_doi=10.1038/nature14539; citation_id=CR1",
+          "citation_journal_title=IEEE Trans. Neural Netw.; citation_title=The graph neural network model; citation_author=F Scarselli, M Gori, AC Tsoi, M Hagenbuchner, G Monfardini; citation_volume=20; citation_publication_date=2008; citation_pages=61-80; citation_doi=10.1109/TNN.2008.2005605; citation_id=CR2",
+          "citation_journal_title=IEEE Trans. Neural Netw. Learn. Syst.; citation_title=A comprehensive survey on graph neural networks; citation_author=Z Wu; citation_volume=32; citation_publication_date=2020; citation_pages=4; citation_doi=10.1109/TNNLS.2020.2978386; citation_id=CR3",
+          "Dwivedi, V. P., Joshi, C. K., Laurent, T., Bengio, Y. & Bresson, X. Benchmarking graph neural networks. arXiv 2003, 00982. Preprint at \n                  https://arxiv.org/abs/2003.00982\n                  \n                 (2020).",
+          "citation_journal_title=Ind. Inform.; citation_title=A deep graph neural network-based mechanism for social recommendations. IEEE Trans; citation_author=Z Guo, H Wang; citation_volume=17; citation_publication_date=2020; citation_pages=2776; citation_doi=10.1109/TII.2020.2986316; citation_id=CR5",
+          "Chen, Z., Li, X. & Bruna, J. Supervised community detection with line graph neural networks. arXiv. 1705, 08415. Preprint at \n                  https://arxiv.org/abs/1705.08415#\n                  \n                 (2017).",
+          "Li, X. et al. Braingnn: Interpretable brain graph neural network for fmri analysis. Med. Image Anal. 74, 102233 (2021)..",
+          "citation_journal_title=BMC Bioinforma.; citation_title=CoryneRegNet 4.0–A reference database for corynebacterial gene regulatory networks; citation_author=J Baumbach; citation_volume=8; citation_publication_date=2007; citation_pages=1-11; citation_doi=10.1186/1471-2105-8-429; citation_id=CR8",
+          "citation_journal_title=IEEE Access; citation_title=A novel intrusion detection model for a massive network using convolutional neural networks; citation_author=K Wu, Z Chen, W Li; citation_volume=6; citation_publication_date=2018; citation_pages=50850; citation_doi=10.1109/ACCESS.2018.2868993; citation_id=CR9",
+          "Schütt, K. T. et al. Schnet: a continuous-filter convolutional neural network for modeling quantum interactions. arXiv 1706, 08566. Preprint at \n                  https://arxiv.org/abs/1706.08566\n                  \n                 (2017).",
+          "Duvenaud, D. et al. Convolutional networks on graphs for learning molecular fingerprints. arXiv 1509, 09292. Preprint at \n                  https://arxiv.org/abs/1509.09292\n                  \n                 (2015).",
+          "citation_journal_title=J. Comput. Aided; citation_title=Molecular graph convolutions: moving beyond fingerprints; citation_author=S Kearnes, K McCloskey, M Berndl, V Pande, P Riley; citation_volume=30; citation_publication_date=2016; citation_pages=595-608; citation_doi=10.1007/s10822-016-9938-8; citation_id=CR12",
+          "citation_journal_title=PMLR; citation_title=Neural message passing for quantum chemistry; citation_author=J Gilmer, SS Schoenholz, PF Riley, O Vinyals, GE Dahl; citation_volume=70; citation_publication_date=2017; citation_pages=1263; citation_id=CR13",
+          "citation_journal_title=J. Chem. Theory Comput.; citation_title=Prediction errors of molecular machine learning models lower than hybrid DFT error; citation_author=FA Faber; citation_volume=13; citation_publication_date=2017; citation_pages=5255-5264; citation_doi=10.1021/acs.jctc.7b00577; citation_id=CR14",
+          "citation_journal_title=Phys. Rev. Lett.; citation_title=Crystal graph convolutional neural networks for an accurate and interpretable prediction of material properties; citation_author=T Xie, JC Grossman; citation_volume=120; citation_publication_date=2018; citation_pages=145301; citation_doi=10.1103/PhysRevLett.120.145301; citation_id=CR15",
+          "citation_journal_title=Chem. Mater.; citation_title=Graph networks as a universal machine learning framework for molecules and crystals; citation_author=C Chen, W Ye, Y Zuo, C Zheng, SP Ong; citation_volume=31; citation_publication_date=2019; citation_pages=3564-3572; citation_doi=10.1021/acs.chemmater.9b01294; citation_id=CR16",
+          "citation_journal_title=Phys. Rev. Mater.; citation_title=Developing an improved crystal graph convolutional neural network framework for accelerated materials discovery; citation_author=CW Park, C Wolverton; citation_volume=4; citation_publication_date=2020; citation_pages=063801; citation_doi=10.1103/PhysRevMaterials.4.063801; citation_id=CR17",
+          "citation_journal_title=J. Chem. Phys.; citation_title=OrbNet: deep learning for quantum chemistry using symmetry-adapted atomic-orbital features; citation_author=Z Qiao, M Welborn, A Anandkumar, FR Manby, TF Miller; citation_volume=153; citation_publication_date=2020; citation_pages=124111; citation_doi=10.1063/5.0021955; citation_id=CR18",
+          "Klicpera, J., Groß, J. & Günnemann, S. Directional message passing for molecular graphs. arXiv 2003, 03123. Preprint at \n                  https://arxiv.org/abs/2003.03123\n                  \n                 (2020).",
+          "Klicpera, J., Giri, S., Margraf, J. T. & Günnemann, S. Fast and uncertainty-aware directional message passing for non-equilibrium molecules. arXiv 2011, 14115. Preprint at \n                  https://arxiv.org/abs/2011.14115\n                  \n                 (2020).",
+          "citation_journal_title=J. Chem. Theory Comput; citation_title=PhysNet: A neural network for predicting energies, forces, dipole moments, and partial charges; citation_author=OT Unke, M Meuwly; citation_volume=15; citation_publication_date=2019; citation_pages=3678-3693; citation_doi=10.1021/acs.jctc.9b00181; citation_id=CR21",
+          "Shui, Z. & George, K. “Heterogeneous molecular graph neural networks for predicting molecule properties”. 2020 IEEE International Conference on Data Mining (ICDM), 492 (2020).",
+          "citation_journal_title=Nat. Commun.; citation_title=Quantum-chemical insights from deep tensor neural networks; citation_author=KT Schütt, F Arbabzadah, S Chmiela, KR Müller, A Tkatchenko; citation_volume=8; citation_publication_date=2017; citation_pages=1-8; citation_doi=10.1038/ncomms13890; citation_id=CR23",
+          "Anderson, B., Hy, T.-S. & Kondor, R. Cormorant: covariant molecular neural networks. arXiv 1906, 04015. Preprint at \n                  https://arxiv.org/abs/1906.04015\n                  \n                 (2019).",
+          "Zhang, S., Liu, Y. & Xie, L. Molecular mechanics-driven graph neural network with multiplex graph for molecular structures. arXiv 2011, 07457. Preprint at \n                  https://arxiv.org/abs/2011.07457\n                  \n                 (2020).",
+          "citation_journal_title=J. Chem. Phys.; citation_title=Hierarchical modeling of molecular energies using a deep neural network; citation_author=N Lubbers, JS Smith, K Barros; citation_volume=148; citation_publication_date=2018; citation_pages=241715; citation_doi=10.1063/1.5011181; citation_id=CR26",
+          "citation_journal_title=J. Chem. Theory Comput.; citation_title=SchNetPack: A deep learning toolbox for atomistic systems; citation_author=K Schutt; citation_volume=15; citation_publication_date=2018; citation_pages=448; citation_doi=10.1021/acs.jctc.8b00908; citation_id=CR27",
+          "citation_journal_title=Sci. Rep.; citation_title=Elemnet: Deep learning the chemistry of materials from only elemental composition; citation_author=D Jha; citation_volume=8; citation_publication_date=2018; citation_pages=1-13; citation_doi=10.1038/s41598-018-35934-y; citation_id=CR28",
+          "citation_journal_title=J. Phys. Chem. Lett.; citation_title=Combining SchNet and SHARC: The SchNarc machine learning approach for excited-state dynamics; citation_author=J Westermayr, M Gastegger, P Marquetand; citation_volume=11; citation_publication_date=2020; citation_pages=3828; citation_doi=10.1021/acs.jpclett.0c00527; citation_id=CR29",
+          "citation_journal_title=Chem; citation_title=BonDNet: a graph neural network for the prediction of bond dissociation energies for charged molecules; citation_author=M Wen, SM Blau, EWC Spotte-Smith, S Dwaraknath, KA Persson; citation_volume=12; citation_publication_date=2020; citation_pages=1858; citation_id=CR30",
+          "citation_journal_title=Nat. Commun.; citation_title=Universal fragment descriptors for predicting properties of inorganic crystals; citation_author=O Isayev; citation_volume=8; citation_publication_date=2017; citation_doi=10.1038/ncomms15679; citation_id=CR31",
+          "citation_journal_title=Phys. Rev. Mater.; citation_title=Machine learning with force-field-inspired descriptors for materials: Fast screening and mapping energy landscape; citation_author=K Choudhary, B DeCost, F Tavazza; citation_volume=2; citation_publication_date=2018; citation_pages=083801; citation_doi=10.1103/PhysRevMaterials.2.083801; citation_id=CR32",
+          "Wang, M. et al. Deep graph library: a graph-centric, highly-performant package for graph neural networks. arXiv 1909, 01315. Preprit at \n                  https://arxiv.org/abs/1909.01315\n                  \n                 (2019).",
+          "citation_journal_title=Npj Comput. Mater.; citation_title=The joint automated repository for various integrated simulations (JARVIS) for data-driven materials design; citation_author=K Choudhary; citation_volume=6; citation_publication_date=2020; citation_pages=1-13; citation_doi=10.1038/s41524-020-00440-1; citation_id=CR34",
+          "citation_journal_title=Phys. Rev. B; citation_title=Elastic properties of bulk and low-dimensional materials using van der Waals density functional; citation_author=K Choudhary, G Cheon, E Reed, F Tavazza; citation_volume=98; citation_publication_date=2018; citation_pages=014107; citation_doi=10.1103/PhysRevB.98.014107; citation_id=CR35",
+          "citation_journal_title=Sci. Rep.; citation_title=High-throughput identification and characterization of two-dimensional materials using density functional theory; citation_author=K Choudhary, I Kalish, R Beams, F Tavazza; citation_volume=7; citation_publication_date=2017; citation_pages=1-16; citation_doi=10.1038/s41598-017-05402-0; citation_id=CR36",
+          "citation_journal_title=Sci. Data; citation_title=Computational screening of high-performance optoelectronic materials using OptB88vdW and TB-mBJ formalisms; citation_author=K Choudhary; citation_volume=5; citation_publication_date=2018; citation_pages=1-12; citation_doi=10.1038/sdata.2018.82; citation_id=CR37",
+          "citation_journal_title=Chem. Mater.; citation_title=Accelerated discovery of efficient solar cell materials using quantum and machine-learning methods; citation_author=K Choudhary; citation_volume=31; citation_publication_date=2019; citation_pages=5900; citation_doi=10.1021/acs.chemmater.9b02166; citation_id=CR38",
+          "citation_journal_title=Sci. Rep.; citation_title=High-throughput discovery of topologically non-trivial materials using spin-orbit spillage; citation_author=K Choudhary, KF Garrity, F Tavazza; citation_volume=9; citation_publication_date=2019; citation_pages=1-8; citation_doi=10.1038/s41598-019-45028-y; citation_id=CR39",
+          "citation_journal_title=Phys. Rev. B; citation_title=High-throughput search for magnetic topological materials using spin-orbit spillage, machine learning, and experiments; citation_author=K Choudhary, KF Garrity, NJ Ghimire, N Anand, F Tavazza; citation_volume=103; citation_publication_date=2021; citation_pages=155131; citation_doi=10.1103/PhysRevB.103.155131; citation_id=CR40",
+          "citation_journal_title=Sci. Data; citation_title=Density functional theory-based electric field gradient database; citation_author=K Choudhary, JN Ansari, II Mazin, KL Sauer; citation_volume=7; citation_publication_date=2020; citation_pages=1-10; citation_doi=10.1038/s41597-020-00707-8; citation_id=CR41",
+          "citation_journal_title=J. Condens. Matter Phys.; citation_title=Data-driven discovery of 3D and 2D thermoelectric materials; citation_author=K Choudhary, KF Garrity, F Tavazza; citation_volume=32; citation_publication_date=2020; citation_pages=475501; citation_doi=10.1088/1361-648X/aba06b; citation_id=CR42",
+          "citation_journal_title=Npj Comput. Mater.; citation_title=High-throughput density functional perturbation theory and machine learning predictions of infrared, piezoelectric, and dielectric responses; citation_author=K Choudhary; citation_volume=6; citation_publication_date=2020; citation_pages=1-13; citation_doi=10.1038/s41524-020-0337-2; citation_id=CR43",
+          "citation_journal_title=Comput. Mater. Sci.; citation_title=Convergence and machine learning predictions of Monkhorst-Pack k-points and plane-wave cut-off in high-throughput DFT calculations; citation_author=K Choudhary, F Tavazza; citation_volume=161; citation_publication_date=2019; citation_pages=300-308; citation_doi=10.1016/j.commatsci.2019.02.006; citation_id=CR44",
+          "citation_journal_title=APL Mater.; citation_title=Commentary: The Materials Project: a materials genome approach to accelerating materials innovation; citation_author=A Jain; citation_volume=1; citation_publication_date=2013; citation_pages=011002; citation_doi=10.1063/1.4812323; citation_id=CR45",
+          "citation_journal_title=Sci. Data; citation_title=Quantum chemistry structures and properties of 134 kilo molecules; citation_author=R Ramakrishnan, PO Dral, M Rupp, OA Lilienfeld; citation_volume=1; citation_publication_date=2014; citation_doi=10.1038/sdata.2014.22; citation_id=CR46",
+          "citation_journal_title=Phys. Rev. Lett.; citation_title=Generalized gradient approximation made simple; citation_author=JP Perdew, K Burke, M Ernzerhof; citation_volume=77; citation_publication_date=1996; citation_pages=3865; citation_doi=10.1103/PhysRevLett.77.3865; citation_id=CR47",
+          "citation_journal_title=J. Condens. Matter Phys.; citation_title=Chemical accuracy for the van der Waals density functional; citation_author=J Klimeš, DR Bowler, A Michaelides; citation_volume=22; citation_publication_date=2009; citation_pages=022201; citation_doi=10.1088/0953-8984/22/2/022201; citation_id=CR48",
+          "citation_journal_title=Phys. Rev. Lett.; citation_title=Accurate band gaps of semiconductors and insulators with a semilocal exchange-correlation potential; citation_author=F Tran, P Blaha; citation_volume=102; citation_publication_date=2009; citation_pages=226401; citation_doi=10.1103/PhysRevLett.102.226401; citation_id=CR49",
+          "citation_journal_title=Comput. Phys. Commun.; citation_title=BoltzTraP. A code for calculating band-structure dependent quantities; citation_author=GK Madsen, DJ Singh; citation_volume=175; citation_publication_date=2006; citation_pages=67-71; citation_doi=10.1016/j.cpc.2006.03.007; citation_id=CR50",
+          "citation_journal_title=Npj Comput. Mater.; citation_title=A general-purpose machine learning framework for predicting properties of inorganic materials; citation_author=L Ward, A Agrawal, A Choudhary, C Wolverton; citation_volume=2; citation_publication_date=2016; citation_pages=1; citation_doi=10.1038/npjcompumats.2016.28; citation_id=CR51",
+          "citation_journal_title=PMLR; citation_title=Representation learning on graphs with jumping knowledge networks; citation_author=K Xu, C Li, Y Tian, T Sonobe, KI Kawarabayashi, S Jegelka; citation_volume=80; citation_publication_date=2018; citation_pages=5453; citation_id=CR52",
+          "citation_journal_title=Comput. Mater. Sci.; citation_title=Efficiency of ab-initio total energy calculations for metals and semiconductors using a plane-wave basis set; citation_author=G Kresse, null Furthmüller; citation_volume=6; citation_publication_date=1996; citation_pages=15; citation_doi=10.1016/0927-0256(96)00008-0; citation_id=CR53",
+          "citation_journal_title=Phys. Rev. B; citation_title=Ab initio calculation of the macroscopic dielectric constant in silicon; citation_author=S Baroni, R Resta; citation_volume=33; citation_publication_date=1986; citation_pages=7017; citation_doi=10.1103/PhysRevB.33.7017; citation_id=CR54",
+          "citation_journal_title=Phys. Rev. B; citation_title=Linear optical properties in the projector-augmented wave methodology; citation_author=M Gajdoš, K Hummer, G Kresse, J Furthmüller, F Bechstedt; citation_volume=73; citation_publication_date=2006; citation_pages=045112; citation_doi=10.1103/PhysRevB.73.045112; citation_id=CR55",
+          "citation_journal_title=Adv. Neural Inf. Process. Syst.; citation_title=Lightgbm: A highly efficient gradient boosting decision tree; citation_author=G Ke; citation_volume=30; citation_publication_date=2017; citation_pages=3146; citation_id=CR56",
+          "Paszke, A. et al. Pytorch: an imperative style, high-performance deep learning library. arXiv 1912, 01703. Preprint at \n                  https://arxiv.org/abs/1912.01703\n                  \n                 (2019).",
+          "PyTorch-ignite documentation. \n                  https://pytorch.org/ignite/\n                  \n                 (2020).",
+          "Loshchilov, I. & Hutter, F. Decoupled weight decay regularization. arXiv 1711, 05101. Preprint at \n                  https://arxiv.org/abs/1711.05101\n                  \n                 (2017).",
+          "Smith, L. N. A disciplined approach to neural network hyper-parameters: Part 1-learning rate, batch size, momentum, and weight decay. arXiv 1803, 09820. Preprint at \n                  https://arxiv.org/abs/1803.09820\n                  \n                 (2018).",
+          "Liaw, R., Liang, E., Nishihara, R., Moritz, P., Gonzalez, J. E. & Stoica, I. Tune: a research platform for distributed model selection and training. arXiv 1807, 05118. Preprint at \n                  https://arxiv.org/abs/1807.05118\n                  \n                 (2018)."
+        ],
+        "citation_author": [
+          "Choudhary, Kamal",
+          "DeCost, Brian"
+        ],
+        "citation_author_institution": [
+          "Materials Measurement Laboratory, National Institute of Standards and Technology, Gaithersburg, USA",
+          "Theiss ResearchLa Jolla, California, USA",
+          "DeepMaterials LLC, Silver Spring, USA",
+          "Materials Measurement Laboratory, National Institute of Standards and Technology, Gaithersburg, USA"
+        ]
+      },
+      "support_scope": "GNN对原子键图和对应线图传递信息，显式纳入键角；不支持所有GNN普遍优胜。",
+      "verification_level": "primary publisher/arXiv abstract and publisher/structured metadata; not full-text review",
+      "html_sha256": "d24a69cbb7177faf76a4adbc1827a1ec1c2278d82bfdcc195695f4550c357d5c"
+    },
+    {
+      "id": "jablonka",
+      "url": "https://www.nature.com/articles/s42256-023-00788-1",
+      "retrieved_date": "2026-11-16",
+      "http_status": 200,
+      "title": "Leveraging large language models for predictive chemistry",
+      "abstract": "Abstract Machine learning has transformed many fields and has recently found applications in chemistry and materials science. The small datasets commonly found in chemistry sparked the development of sophisticated machine learning approaches that incorporate chemical knowledge for each application and, therefore, require specialized expertise to develop. Here we show that GPT-3, a large language model trained on vast amounts of text extracted from the Internet, can easily be adapted to solve various tasks in chemistry and materials science by fine-tuning it to answer chemical questions in natural language with the correct answer. We compared this approach with dedicated machine learning models for many applications spanning the properties of molecules and materials to the yield of chemical reactions. Surprisingly, our fine-tuned version of GPT-3 can perform comparably to or even outperform conventional machine learning techniques, in particular in the low-data limit. In addition, we can perform inverse design by simply inverting the questions. The ease of use and high performance, especially for small datasets, can impact the fundamental approach to using machine learning in the chemical and material sciences. In addition to a literature search, querying a pre-trained large language model might become a routine way to bootstrap a project by leveraging the collective knowledge encoded in these foundation models, or to provide a baseline for predictive tasks.",
+      "metadata": {
+        "title": [
+          "Leveraging large language models for predictive chemistry"
+        ],
+        "author": [
+          {
+            "given": "Kevin Maik",
+            "family": "Jablonka",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0003-3046-6576",
+            "authenticated-orcid": false,
+            "given": "Philippe",
+            "family": "Schwaller",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-0065-0623",
+            "authenticated-orcid": false,
+            "given": "Andres",
+            "family": "Ortega-Guerrero",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0003-4653-8562",
+            "authenticated-orcid": false,
+            "given": "Berend",
+            "family": "Smit",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Nature Machine Intelligence"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2024,
+              2,
+              6
+            ]
+          ]
+        },
+        "volume": "6",
+        "issue": "2",
+        "page": "161-169",
+        "article-number": null,
+        "DOI": "10.1038/s42256-023-00788-1"
+      },
+      "publisher_metadata": {
+        "dc.title": [
+          "Leveraging large language models for predictive chemistry"
+        ],
+        "dc.source": [
+          "Nature Machine Intelligence 2024 6:2"
+        ],
+        "dc.format": [
+          "text/html"
+        ],
+        "dc.publisher": [
+          "Nature Publishing Group"
+        ],
+        "dc.date": [
+          "2024-02-06"
+        ],
+        "dc.type": [
+          "OriginalPaper"
+        ],
+        "dc.language": [
+          "En"
+        ],
+        "dc.copyright": [
+          "2024 The Author(s)"
+        ],
+        "dc.rights": [
+          "2024 The Author(s)"
+        ],
+        "dc.rightsAgent": [
+          "journalpermissions@springernature.com"
+        ],
+        "dc.description": [
+          "Machine learning has transformed many fields and has recently found applications in chemistry and materials science. The small datasets commonly found in chemistry sparked the development of sophisticated machine learning approaches that incorporate chemical knowledge for each application and, therefore, require specialized expertise to develop. Here we show that GPT-3, a large language model trained on vast amounts of text extracted from the Internet, can easily be adapted to solve various tasks in chemistry and materials science by fine-tuning it to answer chemical questions in natural language with the correct answer. We compared this approach with dedicated machine learning models for many applications spanning the properties of molecules and materials to the yield of chemical reactions. Surprisingly, our fine-tuned version of GPT-3 can perform comparably to or even outperform conventional machine learning techniques, in particular in the low-data limit. In addition, we can perform inverse design by simply inverting the questions. The ease of use and high performance, especially for small datasets, can impact the fundamental approach to using machine learning in the chemical and material sciences. In addition to a literature search, querying a pre-trained large language model might become a routine way to bootstrap a project by leveraging the collective knowledge encoded in these foundation models, or to provide a baseline for predictive tasks. Machine learning techniques are widely employed in chemical science, but are application specific and their development requires dedicated expertise. Jablonka and colleagues fine-tune the GPT-3 model and show that it can provide surprisingly accurate answers to a wide range of chemical questions."
+        ],
+        "citation_pdf_url": [
+          "https://www.nature.com/articles/s42256-023-00788-1.pdf"
+        ],
+        "citation_fulltext_html_url": [
+          "https://www.nature.com/articles/s42256-023-00788-1"
+        ],
+        "citation_journal_title": [
+          "Nature Machine Intelligence"
+        ],
+        "citation_journal_abbrev": [
+          "Nat Mach Intell"
+        ],
+        "citation_publisher": [
+          "Nature Publishing Group"
+        ],
+        "citation_issn": [
+          "2522-5839"
+        ],
+        "citation_title": [
+          "Leveraging large language models for predictive chemistry"
+        ],
+        "citation_volume": [
+          "6"
+        ],
+        "citation_issue": [
+          "2"
+        ],
+        "citation_publication_date": [
+          "2024/02"
+        ],
+        "citation_online_date": [
+          "2024/02/06"
+        ],
+        "citation_firstpage": [
+          "161"
+        ],
+        "citation_lastpage": [
+          "169"
+        ],
+        "citation_article_type": [
+          "Article"
+        ],
+        "citation_language": [
+          "en"
+        ],
+        "dc.identifier": [
+          "doi:10.1038/s42256-023-00788-1"
+        ],
+        "citation_doi": [
+          "10.1038/s42256-023-00788-1"
+        ],
+        "citation_springer_api_url": [
+          "http://api.springer.com/xmldata/jats?q=doi:10.1038/s42256-023-00788-1&api_key="
+        ],
+        "dc.creator": [
+          "Jablonka, Kevin Maik",
+          "Schwaller, Philippe",
+          "Ortega-Guerrero, Andres",
+          "Smit, Berend"
+        ],
+        "dc.subject": [
+          "Chemistry",
+          "Computational science"
+        ],
+        "citation_reference": [
+          "Bommasani, R. et al. On the opportunities and risks of foundation models. Preprint at \n                  https://arxiv.org/abs/2108.07258\n                  \n                 (2021).",
+          "Vaswani, A. et al. Attention is all you need. Adv. Neural Inf. Process. Syst. \n                  https://proceedings.neurips.cc/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf\n                  \n                 (2017).",
+          "Chowdhery, A. et al. PaLM: scaling language modeling with pathways. J. Mach. Learn. Res. 24, 1–113 (2023).",
+          "Hoffmann, J. et al. An empirical analysis of compute-optimal large language model training. Adv. Neural Inf. Process. Syst. 35, 30016–30030 (2022).",
+          "Brown, T. et al. Language models are few-shot learners. Adv. Neural Inf. Process. Syst. 33, 1877–1901 (2020).",
+          "Edwards, C. N., Lai, T., Ros, K., Honke, G. & Ji, H. Translation between molecules and natural language. in Conference On Empirical Methods In Natural Language Processing (eds Goldberg, Y. et al.) 375–413 (Association for Computational Linguistics, 2022).",
+          "citation_journal_title=Digit. Discov.; citation_title=Natural language processing models that automate programming will transform chemistry research and teaching; citation_author=GM Hocky, AD White; citation_volume=1; citation_publication_date=2022; citation_pages=79-83; citation_doi=10.1039/D1DD00009H; citation_id=CR7",
+          "White, A. D. et al. Assessment of chemistry knowledge in large language models that generate. Digit. Discov. 2, 368–376 (2023).",
+          "Taylor, R. et al. Galactica: a large language model for science. Preprint at \n                  https://arxiv.org/abs/2211.09085\n                  \n                 (2022).",
+          "Dunn, A. et al. Structured information extraction from complex scientific text with fine-tuned large language models. Adv. Neural Inf. Process. Syst. 35, 11763–11784 (2022).",
+          "citation_journal_title=J. Phys. Chem. C; citation_title=ChemNLP: a natural language-processing-based library for materials chemistry text data; citation_author=K Choudhary, ML Kelley; citation_volume=127; citation_publication_date=2023; citation_pages=17545-17555; citation_doi=10.1021/acs.jpcc.3c03106; citation_id=CR11",
+          "Jablonka, K. M. et al. 14 examples of how LLMs can transform materials science and chemistry: a reflection on a large language model hackathon. Digit. Discov. 2, 1233–1250 (2023).",
+          "Dinh, T. et al. LIFT: language-interfaced fine-tuning for non-language machine learning tasks. Adv. Neural Inf. Process. Syst. 35, 11763–11784 (2022).",
+          "Karpov, P., Godin, G. & Tetko, I. V. Transformer-CNN: Swiss knife for QSAR modeling and interpretation. J. Cheminform. 12, 17 (2020).",
+          "citation_journal_title=Nature; citation_title=Unsupervised word embeddings capture latent knowledge from materials science literature; citation_author=V Tshitoyan; citation_volume=571; citation_publication_date=2019; citation_pages=95-98; citation_doi=10.1038/s41586-019-1335-8; citation_id=CR15",
+          "citation_journal_title=Nat. Mach. Intell.; citation_title=Regression transformer enables concurrent sequence regression and generation for molecular language modelling; citation_author=J Born, M Manica; citation_volume=5; citation_publication_date=2023; citation_pages=432-444; citation_doi=10.1038/s42256-023-00639-z; citation_id=CR16",
+          "citation_journal_title=Mach. Learn. Sci. Technol.; citation_title=SELFormer: molecular representation learning via SELFIES language models; citation_author=A Yüksel, E Ulusoy, A Ünlü, T Doğan; citation_volume=4; citation_publication_date=2023; citation_pages=025035; citation_doi=10.1088/2632-2153/acdb30; citation_id=CR17",
+          "van Deursen, R., Ertl, P., Tetko, I. V. & Godin, G. GEN: highly efficient SMILES explorer using autodidactic generative examination networks. J. Cheminform.12, 22 (2020).",
+          "Flam-Shepherd, D., Zhu, K. & Aspuru-Guzik, A. Language models can learn complex molecular distributions. Nat. Commun. 13, 3293 (2022).",
+          "citation_journal_title=Curr. Opin. Struct. Biol.; citation_title=Chemical language models for de novo drug design: challenges and opportunities; citation_author=F Grisoni; citation_volume=79; citation_publication_date=2023; citation_pages=102527; citation_doi=10.1016/j.sbi.2023.102527; citation_id=CR20",
+          "Ramos, M. C., Michtavy, S. S., Porosoff, M. D. & White, A. D. Bayesian optimization of catalysts with in-context learning. Preprint at \n                  https://arxiv.org/abs/2304.05341\n                  \n                 (2023).",
+          "Guo, T. et al. What indeed can GPT models do in chemistry? A comprehensive benchmark on eight tasks. Preprint at \n                  https://arxiv.org/abs/2305.18365\n                  \n                 (2023).",
+          "Howard, J. & Ruder, S. Universal language model fine-tuning for text classification. In Proc. 56th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers) 328–339 (Association for Computational Linguistics, 2018); \n                  https://aclanthology.org/P18-1031\n                  \n                ",
+          "Pei, Z., Yin, J., Hawk, J. A., Alman, D. E. & Gao, M. C. Machine-learning informed prediction of high-entropy solid solution formation: beyond the Hume–Rothery rules. npj Comput. Mater. \n                  https://doi.org/10.1038/s41524-020-0308-7\n                  \n                 (2020).",
+          "Dunn, A., Wang, Q., Ganose, A., Dopp, D. & Jain, A. Benchmarking materials property prediction methods: the Matbench test set and Automatminer reference algorithm. npj Comput. Mater. \n                  https://doi.org/10.1038/s41524-020-00406-3\n                  \n                 (2020).",
+          "Goldblum, M., Finzi, M., Rowan, K. & Wilson, A. The no free lunch theorem, Kolmogorov complexity, and the role of inductive biases in machine learning. ICLR 2024 Conference, OpenReview \n                  https://openreview.net/forum?id=X7nz6ljg9Y\n                  \n                 (2023).",
+          "citation_journal_title=ACS Cent. Sci.; citation_title=Molecular transformer: a model for uncertainty-calibrated chemical reaction prediction; citation_author=P Schwaller; citation_volume=5; citation_publication_date=2019; citation_pages=1572-1583; citation_doi=10.1021/acscentsci.9b00576; citation_id=CR27",
+          "citation_journal_title=Digit. Discov.; citation_title=A smile is all you need: predicting limiting activity coefficients from SMILES with natural language processing; citation_author=B Winter, C Winter, J Schilling, A Bardow; citation_volume=1; citation_publication_date=2022; citation_pages=859-869; citation_doi=10.1039/D2DD00058J; citation_id=CR28",
+          "Dai, D. et al. Why can GPT learn in-context? Language models secretly perform gradient descent as meta-optimizers. Preprint at \n                  https://arxiv.org/abs/2212.10559\n                  \n                 (2022).",
+          "citation_journal_title=J. Chem. Inf. Comput. Sci.; citation_title=SMILES, a chemical language and information system. 1. Introduction to methodology and encoding rules; citation_author=D Weininger; citation_volume=28; citation_publication_date=1988; citation_pages=31-36; citation_doi=10.1021/ci00057a005; citation_id=CR30",
+          "citation_journal_title=Mach. Learn. Sci. Technol.; citation_title=Self-referencing embedded strings (SELFIES): a 100% robust molecular string representation; citation_author=M Krenn, F Häse, A Nigam, P Friederich, A Aspuru-Guzik; citation_volume=1; citation_publication_date=2020; citation_pages=045024; citation_doi=10.1088/2632-2153/aba947; citation_id=CR31",
+          "citation_journal_title=Patterns; citation_title=SELFIES and the future of molecular string representations; citation_author=M Krenn; citation_volume=3; citation_publication_date=2022; citation_pages=100588; citation_doi=10.1016/j.patter.2022.100588; citation_id=CR32",
+          "citation_journal_title=Science; citation_title=Inverse molecular design using machine learning: generative models for matter engineering; citation_author=B Sanchez-Lengeling, A Aspuru-Guzik; citation_volume=361; citation_publication_date=2018; citation_pages=360-365; citation_doi=10.1126/science.aat2663; citation_id=CR33",
+          "citation_journal_title=Nat. Mach. Intell.; citation_title=Inverse design of nanoporous crystalline reticular materials with deep generative models; citation_author=Z Yao; citation_volume=3; citation_publication_date=2021; citation_pages=76-86; citation_doi=10.1038/s42256-020-00271-1; citation_id=CR34",
+          "citation_journal_title=ACS Cent. Sci.; citation_title=Automatic chemical design using a data-driven continuous representation of molecules; citation_author=R Gómez-Bombarelli; citation_volume=4; citation_publication_date=2018; citation_pages=268-276; citation_doi=10.1021/acscentsci.7b00572; citation_id=CR35",
+          "citation_journal_title=Sci. Adv.; citation_title=Inverse design of porous materials using artificial neural networks; citation_author=B Kim, S Lee, J Kim; citation_volume=6; citation_publication_date=2020; citation_pages=eaax9324; citation_doi=10.1126/sciadv.aax9324; citation_id=CR36",
+          "citation_journal_title=J. Mater. Chem. A; citation_title=Predicting performance limits of methane gas storage in zeolites with an artificial neural network; citation_author=S Lee, B Kim, J Kim; citation_volume=7; citation_publication_date=2019; citation_pages=2709-2716; citation_doi=10.1039/C8TA12208C; citation_id=CR37",
+          "Nigam, A., Friederich, P., Krenn, M. & Aspuru-Guzik, A. Augmenting genetic algorithms with deep neural networks for exploring the chemical space. In ICLR (2019).",
+          "Jablonka, K. M., Mcilwaine, F., Garcia, S., Smit, B. & Yoo, B. A reproducibility study of ‘augmenting genetic algorithms with deep neural networks for exploring the chemical space’. Preprint at \n                  https://arxiv.org/abs/2102.00700\n                  \n                 (2021).",
+          "citation_journal_title=Sci. Adv.; citation_title=In silico discovery of metal-organic frameworks for precombustion CO2 capture using a genetic algorithm; citation_author=YG Chung; citation_volume=2; citation_publication_date=2016; citation_pages=e1600909; citation_doi=10.1126/sciadv.1600909; citation_id=CR40",
+          "citation_journal_title=ACS Appl. Mater. Interfaces; citation_title=Computational screening of trillions of metal–organic frameworks for high-performance methane storage; citation_author=S Lee; citation_volume=13; citation_publication_date=2021; citation_pages=23647-23654; citation_doi=10.1021/acsami.1c02471; citation_id=CR41",
+          "Collins, S. P., Daff, T. D., Piotrkowski, S. S. & Woo, T. K. Materials design by evolutionary optimization of functional groups in metal–organic frameworks. Sci. Adv. \n                  https://doi.org/10.1126/sciadv.1600954\n                  \n                 (2016).",
+          "citation_journal_title=Chem. Sci.; citation_title=Data-driven discovery of molecular photoswitches with multioutput Gaussian processes; citation_author=R-R Griffiths; citation_volume=13; citation_publication_date=2022; citation_pages=13541-13551; citation_doi=10.1039/D2SC04306H; citation_id=CR43",
+          "citation_journal_title=J. Cheminform.; citation_title=Estimation of synthetic accessibility score of drug-like molecules based on molecular complexity and fragment contributions; citation_author=P Ertl, A Schuffenhauer; citation_volume=1; citation_publication_date=2009; citation_pages=8; citation_doi=10.1186/1758-2946-1-8; citation_id=CR44",
+          "Jablonka, K. M., Jothiappan, G. M., Wang, S., Smit, B. & Yoo, B. Bias free multiobjective active learning for materials design and discovery. Nat. Commun. \n                  https://doi.org/10.1038/s41467-021-22437-0\n                  \n                 (2021).",
+          "citation_journal_title=J. Chem. Theory Comput.; citation_title=GFN2-xTB—an accurate and broadly parametrized self-consistent tight-binding quantum chemical method with multipole electrostatics and density-dependent dispersion contributions; citation_author=C Bannwarth, S Ehlert, S Grimme; citation_volume=15; citation_publication_date=2019; citation_pages=1652-1671; citation_doi=10.1021/acs.jctc.8b01176; citation_id=CR46",
+          "Isert, C., Atz, K., Jiménez-Luna, J. & Schneider, G. QMugs: quantum mechanical properties of drug-like molecules \n                  https://doi.org/10.3929/ethz-b-000482129\n                  \n                 (2021).",
+          "Isert, C., Atz, K., Jiménez-Luna, J. & Schneider, G. QMugs, quantum mechanical properties of drug-like molecules. Sci. Data 9, 273 (2022).",
+          "Westermayr, J., Gilkes, J., Barrett, R. & Maurer, R. J. High-throughput property-driven generative design of functional organic molecules. Nat. Comput. Sci. 3, 139–148 (2023).",
+          "citation_journal_title=Nat. Chem.; citation_title=Making the collective knowledge of chemistry open and machine actionable; citation_author=KM Jablonka, L Patiny, B Smit; citation_volume=14; citation_publication_date=2022; citation_pages=365-376; citation_doi=10.1038/s41557-022-00910-7; citation_id=CR50",
+          "citation_journal_title=J. Chem. Inf. Model.; citation_title=GuacaMol: benchmarking models for de novo molecular design; citation_author=N Brown, M Fiscato, MH Segler, AC Vaucher; citation_volume=59; citation_publication_date=2019; citation_pages=1096-1108; citation_doi=10.1021/acs.jcim.8b00839; citation_id=CR51",
+          "Wang, B. Mesh-Transformer-JAX: model-parallel implementation of transformer language model with JAX. GitHub \n                  https://github.com/kingoflolz/mesh-transformer-jax\n                  \n                 (2021).",
+          "Wang, B. & Komatsuzaki, A. GPT-J-6B: a 6 billion parameter autoregressive language model. GitHub \n                  https://github.com/kingoflolz/mesh-transformer-jax\n                  \n                 (2021).",
+          "Gao, L. et al. The Pile: an 800BG dataset of diverse text for language modeling. Preprint at \n                  https://arxiv.org/abs/2101.00027\n                  \n                 (2020).",
+          "Dettmers, T., Lewis, M., Belkada, Y. & Zettlemoyer, L. GPT3.int8(): 8-bit matrix multiplication for transformers at scale. Adv. Neural Inf. Process. Syst. 35, 30318–30332 (2022).",
+          "Dettmers, T., Lewis, M., Shleifer, S. & Zettlemoyer, L. 8-bit optimizers via block-wise quantization. in The Tenth International Conference on Learning Representations (2022).",
+          "Hu, E. J. et al. LoRA: low-rank adaptation of large language models. in International Conference On Learning Representations (2021).",
+          "Jablonka, K. M. kjappelbaum/gptchem: initial release. Zenodo \n                  https://doi.org/10.5281/zenodo.7806672\n                  \n                 (2023).",
+          "Jablonka, K. M. chemlift. Zenodo \n                  https://doi.org/10.5281/zenodo.10233422\n                  \n                 (2023).",
+          "citation_journal_title=Mol. Simul.; citation_title=iRASPA: GPU-accelerated visualization software for materials scientists; citation_author=D Dubbeldam, S Calero, TJ Vlugt; citation_volume=44; citation_publication_date=2018; citation_pages=653-676; citation_doi=10.1080/08927022.2018.1426855; citation_id=CR60",
+          "citation_journal_title=Bioinformatics; citation_title=Scaling tree-based automated machine learning to biomedical big data with a feature set selector; citation_author=TT Le, W Fu, JH Moore; citation_volume=36; citation_publication_date=2020; citation_pages=250-256; citation_doi=10.1093/bioinformatics/btz470; citation_id=CR61",
+          "citation_journal_title=npj Comput. Mater.; citation_title=Compositionally restricted attention-based network for materials property predictions; citation_author=AY-T Wang, SK Kauwe, RJ Murdock, TD Sparks; citation_volume=7; citation_publication_date=2021; citation_doi=10.1038/s41524-021-00545-1; citation_id=CR62",
+          "RDKit contributors. RDKit: Open-source Cheminformatics; (2023) \n                  http://www.rdkit.org\n                  \n                ",
+          "citation_journal_title=J. Chem. Inf. Model.; citation_title=Fréchet ChemNet distance: a metric for generative models for molecules in drug discovery; citation_author=K Preuer, P Renz, T Unterthiner, S Hochreiter, G Klambauer; citation_volume=58; citation_publication_date=2018; citation_pages=1736-1741; citation_doi=10.1021/acs.jcim.8b00234; citation_id=CR64",
+          "Probst, D. & Reymond, J.-L. Visualization of very large high-dimensional data sets as minimum spanning trees. J. Cheminform. 12, 12 (2020).",
+          "Probst, D. & Reymond, J.-L. A probabilistic molecular fingerprint for big data settings. J. Cheminform. 10, 66 (2018).",
+          "Ertl, P. & Rohde, B. The Molecule Cloud—compact visualization of large collections of molecules. J. Cheminform. 4, 12 (2012).",
+          "citation_journal_title=Nat. Mach. Intell.; citation_title=Molecular contrastive learning of representations via graph neural networks; citation_author=Y Wang, J Wang, Z Cao, AB Farimani; citation_volume=4; citation_publication_date=2022; citation_pages=279-287; citation_doi=10.1038/s42256-022-00447-x; citation_id=CR68",
+          "citation_journal_title=J. Phys. Condens. Matter; citation_title=Robust model benchmarking and bias-imbalance in data-driven materials science: a case study on MODNet; citation_author=P-PD Breuck, ML Evans, G-M Rignanese; citation_volume=33; citation_publication_date=2021; citation_pages=404002; citation_doi=10.1088/1361-648X/ac1280; citation_id=CR69",
+          "Hollmann, N., Müller, S., Eggensperger, K. & Hutter, F. TabPFN: a transformer that solves small tabular classification problems in a second. Preprint at \n                  https://arxiv.org/abs/2207.01848\n                  \n                 (2022).",
+          "Griffiths, R.-R. et al. Gauche: a library for Gaussian processes in chemistry. in ICML 2022 2nd AI for Science Workshop \n                  https://openreview.net/forum?id=i9MKI7zrWal\n                  \n                 (2022)",
+          "Chen, T. & Guestrin, C. XGBoost: a scalable tree boosting system. in Proc. 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining 785–794 (ACM, 2016).",
+          "Moosavi, S. M. et al. Understanding the diversity of the metal-organic framework ecosystem. Nat. Commun. 11, 4068 (2020).",
+          "Moosavi, S. M. et al. A data-science approach to predict the heat capacity of nanoporous materials. Nat. Mater. 21, 1419–1425 (2022).",
+          "citation_journal_title=Digit. Discov.; citation_title=Reaction classification and yield prediction using the differential reaction fingerprint DRFP; citation_author=D Probst, P Schwaller, J-L Reymond; citation_volume=1; citation_publication_date=2022; citation_pages=91-97; citation_doi=10.1039/D1DD00006C; citation_id=CR75",
+          "citation_journal_title=J. Mach. Learn. Res.; citation_title=Exploring the limits of transfer learning with a unified text-to-text transformer; citation_author=C Raffel; citation_volume=21; citation_publication_date=2020; citation_pages=5485-5551; citation_id=CR76",
+          "Radford, A. et al. Language models are unsupervised multitask learners. OpenAI blog 1, 9 (2019).",
+          "citation_journal_title=J. Comput. Aided Mol. Des.; citation_title=FreeSolv: a database of experimental and calculated hydration free energies, with input files; citation_author=DL Mobley, JP Guthrie; citation_volume=28; citation_publication_date=2014; citation_pages=711-720; citation_doi=10.1007/s10822-014-9747-x; citation_id=CR78",
+          "citation_journal_title=J. Chem. Inf. Comput. Sci.; citation_title=ESOL: estimating aqueous solubility directly from molecular structure; citation_author=JS Delaney; citation_volume=44; citation_publication_date=2004; citation_pages=1000-1005; citation_doi=10.1021/ci034243x; citation_id=CR79",
+          "Mitchell, J. B. O. DLS-100 solubility dataset. University of St Andrews \n                  https://risweb.st-andrews.ac.uk:443/portal/en/datasets/dls100-solubility-dataset(3a3a5abc-8458-4924-8e6c-b804347605e8).html\n                  \n                 (2017).",
+          "Walters, P. Predicting aqueous solubility—it’s harder than it looks. Practical Cheminformatics \n                  https://practicalcheminformatics.blogspot.com/2018/09/predicting-aqueous-solubility-its.html\n                  \n                 (2018).",
+          "citation_journal_title=Nucleic Acids Res.; citation_title=The ChEMBL bioactivity database: an update; citation_author=AP Bento; citation_volume=42; citation_publication_date=2014; citation_pages=D1083-D1090; citation_doi=10.1093/nar/gkt1031; citation_id=CR82",
+          "citation_journal_title=Nucleic Acids Res.; citation_title=ChEMBL: a large-scale bioactivity database for drug discovery; citation_author=A Gaulton; citation_volume=40; citation_publication_date=2012; citation_pages=D1100-D1107; citation_doi=10.1093/nar/gkr777; citation_id=CR83",
+          "citation_journal_title=J. Phys. Chem. Lett.; citation_title=Computer-aided screening of conjugated polymers for organic solar cell: classification by random forest; citation_author=S Nagasawa, E Al-Naamani, A Saeki; citation_volume=9; citation_publication_date=2018; citation_pages=2639-2646; citation_doi=10.1021/acs.jpclett.8b00635; citation_id=CR84",
+          "Kawazoe, Y., Yu, J.-Z., Tsai, A.-P. & Masumoto, T. (eds) Nonequilibrium Phase Diagrams of Ternary Amorphous Alloys Landolt-Börnstein: Numerical Data and Functional Relationships in Science and Technology—New Series (Springer, 2006).",
+          "citation_journal_title=J. Phys. Chem. Lett.; citation_title=Predicting the band gaps of inorganic solids by machine learning; citation_author=Y Zhuo, AM Tehrani, J Brgoch; citation_volume=9; citation_publication_date=2018; citation_pages=1668-1673; citation_doi=10.1021/acs.jpclett.8b00124; citation_id=CR86",
+          "citation_journal_title=Science; citation_title=Predicting reaction performance in C–N cross-coupling using machine learning; citation_author=DT Ahneman, JG Estrada, S Lin, SD Dreher, AG Doyle; citation_volume=360; citation_publication_date=2018; citation_pages=186-190; citation_doi=10.1126/science.aar5169; citation_id=CR87",
+          "citation_journal_title=Science; citation_title=A platform for automated nanomole-scale reaction screening and micromole-scale synthesis in flow; citation_author=D Perera; citation_volume=359; citation_publication_date=2018; citation_pages=429-434; citation_doi=10.1126/science.aap9112; citation_id=CR88"
+        ],
+        "citation_author": [
+          "Jablonka, Kevin Maik",
+          "Schwaller, Philippe",
+          "Ortega-Guerrero, Andres",
+          "Smit, Berend"
+        ],
+        "citation_author_institution": [
+          "Laboratory of Molecular Simulation (LSMO), Institut des Sciences et Ingénierie Chimiques, École Polytechnique Fédérale de Lausanne (EPFL), Sion, Switzerland",
+          "Center for Energy and Environmental Chemistry Jena (CEEC Jena), Friedrich Schiller University Jena, Jena, Germany",
+          "Laboratory of Organic and Macromolecular Chemistry (IOMC), Friedrich Schiller University Jena, Jena, Germany",
+          "Helmholtz Institute for Polymers in Energy Applications, Jena, Germany",
+          "Laboratory of Artificial Chemical Intelligence (LIAC), École Polytechnique Fédérale de Lausanne (EPFL), Lausanne, Switzerland",
+          "Laboratory of Molecular Simulation (LSMO), Institut des Sciences et Ingénierie Chimiques, École Polytechnique Fédérale de Lausanne (EPFL), Sion, Switzerland",
+          "Laboratory of Molecular Simulation (LSMO), Institut des Sciences et Ingénierie Chimiques, École Polytechnique Fédérale de Lausanne (EPFL), Sion, Switzerland"
+        ]
+      },
+      "support_scope": "微调GPT-3以自然语言问题形式开展化学和材料预测；不是所有语言模型均需生成读出。",
+      "verification_level": "primary publisher/arXiv abstract and publisher/structured metadata; not full-text review",
+      "html_sha256": "8e527117d0d768dfa6973cc15eb5f804d78d471fdf35867a60b6f5fbf1769a23"
+    },
+    {
+      "id": "llmprop",
+      "url": "https://www.nature.com/articles/s41524-025-01536-2",
+      "retrieved_date": "2026-11-16",
+      "http_status": 200,
+      "title": "LLM-Prop: predicting the properties of crystalline materials using large language models",
+      "abstract": "Abstract The prediction of crystal properties plays a crucial role in materials science and applications. Current methods for predicting crystal properties focus on modeling crystal structures using graph neural networks (GNNs). However, accurately modeling the complex interactions between atoms and molecules within a crystal remains a challenge. Surprisingly, predicting crystal properties from crystal text descriptions is understudied, despite the rich information and expressiveness that text data offer. In this paper, we develop and make public a benchmark dataset (TextEdge) that contains crystal text descriptions with their properties. We then propose LLM-Prop, a method that leverages the general-purpose learning capabilities of large language models (LLMs) to predict properties of crystals from their text descriptions. LLM-Prop outperforms the current state-of-the-art GNN-based methods by approximately 8% on predicting band gap, 3% on classifying whether the band gap is direct or indirect, and 65% on predicting unit cell volume, and yields comparable performance on predicting formation energy per atom, energy per atom, and energy above hull. LLM-Prop also outperforms the fine-tuned MatBERT, a domain-specific pre-trained BERT model, despite having 3 times fewer parameters. We further fine-tune the LLM-Prop model directly on CIF files and condensed structure information generated by Robocrystallographer and found that LLM-Prop fine-tuned on text descriptions provides a better performance on average. Our empirical results highlight the importance of having a natural language input to LLMs to accurately predict crystal properties and the current inability of GNNs to capture information pertaining to space group symmetry and Wyckoff sites for accurate crystal property prediction.",
+      "metadata": {
+        "title": [
+          "LLM-Prop: predicting the properties of crystalline materials using large language models"
+        ],
+        "author": [
+          {
+            "given": "Andre",
+            "family": "Niyongabo Rubungo",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Craig",
+            "family": "Arnold",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Barry P.",
+            "family": "Rand",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0001-5687-3554",
+            "authenticated-orcid": false,
+            "given": "Adji Bousso",
+            "family": "Dieng",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "npj Computational Materials"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2025,
+              6,
+              18
+            ]
+          ]
+        },
+        "volume": "11",
+        "issue": "1",
+        "page": null,
+        "article-number": "186",
+        "DOI": "10.1038/s41524-025-01536-2"
+      },
+      "publisher_metadata": {
+        "dc.title": [
+          "LLM-Prop: predicting the properties of crystalline materials using large language models"
+        ],
+        "dc.source": [
+          "npj Computational Materials 2025 11:1"
+        ],
+        "dc.format": [
+          "text/html"
+        ],
+        "dc.publisher": [
+          "Nature Publishing Group"
+        ],
+        "dc.date": [
+          "2025-06-18"
+        ],
+        "dc.type": [
+          "OriginalPaper"
+        ],
+        "dc.language": [
+          "En"
+        ],
+        "dc.copyright": [
+          "2025 The Author(s)"
+        ],
+        "dc.rights": [
+          "2025 The Author(s)"
+        ],
+        "dc.rightsAgent": [
+          "journalpermissions@springernature.com"
+        ],
+        "dc.description": [
+          "The prediction of crystal properties plays a crucial role in materials science and applications. Current methods for predicting crystal properties focus on modeling crystal structures using graph neural networks (GNNs). However, accurately modeling the complex interactions between atoms and molecules within a crystal remains a challenge. Surprisingly, predicting crystal properties from crystal text descriptions is understudied, despite the rich information and expressiveness that text data offer. In this paper, we develop and make public a benchmark dataset (TextEdge) that contains crystal text descriptions with their properties. We then propose LLM-Prop, a method that leverages the general-purpose learning capabilities of large language models (LLMs) to predict properties of crystals from their text descriptions. LLM-Prop outperforms the current state-of-the-art GNN-based methods by approximately 8% on predicting band gap, 3% on classifying whether the band gap is direct or indirect, and 65% on predicting unit cell volume, and yields comparable performance on predicting formation energy per atom, energy per atom, and energy above hull. LLM-Prop also outperforms the fine-tuned MatBERT, a domain-specific pre-trained BERT model, despite having 3 times fewer parameters. We further fine-tune the LLM-Prop model directly on CIF files and condensed structure information generated by Robocrystallographer and found that LLM-Prop fine-tuned on text descriptions provides a better performance on average. Our empirical results highlight the importance of having a natural language input to LLMs to accurately predict crystal properties and the current inability of GNNs to capture information pertaining to space group symmetry and Wyckoff sites for accurate crystal property prediction."
+        ],
+        "citation_pdf_url": [
+          "https://www.nature.com/articles/s41524-025-01536-2.pdf"
+        ],
+        "citation_fulltext_html_url": [
+          "https://www.nature.com/articles/s41524-025-01536-2"
+        ],
+        "citation_journal_title": [
+          "npj Computational Materials"
+        ],
+        "citation_journal_abbrev": [
+          "npj Comput Mater"
+        ],
+        "citation_publisher": [
+          "Nature Publishing Group"
+        ],
+        "citation_issn": [
+          "2057-3960"
+        ],
+        "citation_title": [
+          "LLM-Prop: predicting the properties of crystalline materials using large language models"
+        ],
+        "citation_volume": [
+          "11"
+        ],
+        "citation_issue": [
+          "1"
+        ],
+        "citation_online_date": [
+          "2025/06/18"
+        ],
+        "citation_firstpage": [
+          "186"
+        ],
+        "citation_article_type": [
+          "Article"
+        ],
+        "citation_language": [
+          "en"
+        ],
+        "dc.identifier": [
+          "doi:10.1038/s41524-025-01536-2"
+        ],
+        "citation_doi": [
+          "10.1038/s41524-025-01536-2"
+        ],
+        "citation_springer_api_url": [
+          "http://api.springer.com/xmldata/jats?q=doi:10.1038/s41524-025-01536-2&api_key="
+        ],
+        "dc.creator": [
+          "Niyongabo Rubungo, Andre",
+          "Arnold, Craig",
+          "Rand, Barry P.",
+          "Dieng, Adji Bousso"
+        ],
+        "dc.subject": [
+          "Computational methods",
+          "Electronic structure"
+        ],
+        "citation_reference": [
+          "citation_journal_title=npj Comput. Mater.; citation_title=Machine learning for perovskite materials design and discovery; citation_author=Q Tao, P Xu, M Li, W Lu; citation_volume=7; citation_publication_date=2021; citation_pages=1-18; citation_doi=10.1038/s41524-021-00495-8; citation_id=CR1",
+          "citation_journal_title=J. Energy Chem.; citation_title=Is machine learning redefining the perovskite solar cells?; citation_author=N Parikh; citation_volume=66; citation_publication_date=2022; citation_pages=74-90; citation_doi=10.1016/j.jechem.2021.07.020; citation_id=CR2",
+          "citation_journal_title=Phys. Rev. B; citation_title=Combinatorial screening for new materials in unconstrained composition space with machine learning; citation_author=B Meredig; citation_volume=89; citation_publication_date=2014; citation_pages=094104; citation_doi=10.1103/PhysRevB.89.094104; citation_id=CR3",
+          "citation_journal_title=Chem. Mater.; citation_title=High-throughput machine-learning-driven synthesis of full-heusler compounds; citation_author=AO Oliynyk; citation_volume=28; citation_publication_date=2016; citation_pages=7324-7331; citation_doi=10.1021/acs.chemmater.6b02724; citation_id=CR4",
+          "citation_journal_title=Nature; citation_title=Machine-learning-assisted materials discovery using failed experiments; citation_author=P Raccuglia; citation_volume=533; citation_publication_date=2016; citation_pages=73-76; citation_doi=10.1038/nature17439; citation_id=CR5",
+          "citation_journal_title=npj Comput. Mater.; citation_title=A general-purpose machine learning framework for predicting properties of inorganic materials; citation_author=L Ward, A Agrawal, A Choudhary, C Wolverton; citation_volume=2; citation_publication_date=2016; citation_pages=1-7; citation_doi=10.1038/npjcompumats.2016.28; citation_id=CR6",
+          "citation_journal_title=Chem. Mater.; citation_title=Graph networks as a universal machine learning framework for molecules and crystals; citation_author=C Chen, W Ye, Y Zuo, C Zheng, SP Ong; citation_volume=31; citation_publication_date=2019; citation_pages=3564-3572; citation_doi=10.1021/acs.chemmater.9b01294; citation_id=CR7",
+          "citation_journal_title=npj Comput. Mater.; citation_title=Atomistic line graph neural network for improved materials property predictions; citation_author=K Choudhary, B DeCost; citation_volume=7; citation_publication_date=2021; citation_pages=1-8; citation_doi=10.1038/s41524-021-00650-1; citation_id=CR8",
+          "citation_journal_title=Nat. Comput. Sci.; citation_title=A universal graph deep learning interatomic potential for the periodic table; citation_author=C Chen, SP Ong; citation_volume=2; citation_publication_date=2022; citation_pages=718-728; citation_doi=10.1038/s43588-022-00349-3; citation_id=CR9",
+          "Ioannidis, V. N., Marques, A. G. & Giannakis, G. B. Graph neural networks for predicting protein functions. In: 2019 IEEE 8th International Workshop on Computational Advances in Multi-Sensor Adaptive Processing (CAMSAP) 221–225 (IEEE, 2019).",
+          "citation_journal_title=Cell Syst.; citation_title=Fast and flexible protein design using deep graph neural networks; citation_author=A Strokach, D Becerra, C Corbi-Verge, A Perez-Riba, PM Kim; citation_volume=11; citation_publication_date=2020; citation_pages=402-411; citation_doi=10.1016/j.cels.2020.08.016; citation_id=CR11",
+          "citation_journal_title=RSC Adv.; citation_title=Drug–target affinity prediction using graph neural network and contact maps; citation_author=M Jiang; citation_volume=10; citation_publication_date=2020; citation_pages=20701-20712; citation_doi=10.1039/D0RA02297G; citation_id=CR12",
+          "citation_journal_title=Brief. Bioinform.; citation_title=Npi-gnn: predicting ncrna–protein interactions with deep graph neural networks; citation_author=Z-A Shen, T Luo, Y-K Zhou, H Yu, P-F Du; citation_volume=22; citation_publication_date=2021; citation_pages=bbab051; citation_doi=10.1093/bib/bbab051; citation_id=CR13",
+          "citation_journal_title=Bioinformatics; citation_title=Advanced graph and sequence neural networks for molecular property prediction and drug discovery; citation_author=Z Wang; citation_volume=38; citation_publication_date=2022; citation_pages=2579-2586; citation_doi=10.1093/bioinformatics/btac112; citation_id=CR14",
+          "citation_journal_title=Sci. Rep.; citation_title=Prediction of protein–protein interaction using graph neural networks; citation_author=K Jha, S Saha, H Singh; citation_volume=12; citation_publication_date=2022; citation_doi=10.1038/s41598-022-12201-9; citation_id=CR15",
+          "citation_journal_title=Bioinformatics; citation_title=Deeprank-gnn: a graph neural network framework to learn patterns in protein–protein interfaces; citation_author=M R´eau, N Renaud, LC Xue, AM Bonvin; citation_volume=39; citation_publication_date=2023; citation_pages=btac759; citation_doi=10.1093/bioinformatics/btac759; citation_id=CR16",
+          "Schu¨tt, K. et al. Schnet: A continuous-filter convolutional neural network for modeling quantum interactions. Adv. Neural Inform. Process. Syst. 30 (2017).",
+          "citation_journal_title=Phys. Rev. Lett.; citation_title=Crystal graph convolutional neural networks for an accurate and interpretable prediction of material properties; citation_author=T Xie, JC Grossman; citation_volume=120; citation_publication_date=2018; citation_pages=145301; citation_doi=10.1103/PhysRevLett.120.145301; citation_id=CR18",
+          "citation_journal_title=Comput. Mater. Sci.; citation_title=A high-throughput infrastructure for density functional theory calculations; citation_author=A Jain; citation_volume=50; citation_publication_date=2011; citation_pages=2295-2310; citation_doi=10.1016/j.commatsci.2011.02.023; citation_id=CR19",
+          "citation_journal_title=Sci. Data; citation_title=Charting the complete elastic properties of inorganic crystalline compounds; citation_author=M Jong; citation_volume=2; citation_publication_date=2015; citation_pages=1-13; citation_id=CR20",
+          "citation_journal_title=npj Comput. Mater.; citation_title=The open quantum materials database (oqmd): assessing the accuracy of dft formation energies; citation_author=S Kirklin; citation_volume=1; citation_publication_date=2015; citation_pages=1-15; citation_doi=10.1038/npjcompumats.2015.10; citation_id=CR21",
+          "citation_journal_title=Adv. Neural Inf. Process. Syst.; citation_title=Periodic graph transformers for crystal material property prediction; citation_author=K Yan, Y Liu, Y Lin, S Ji; citation_volume=35; citation_publication_date=2022; citation_pages=15066-15080; citation_id=CR22",
+          "citation_journal_title=Adv. Neural Inf. Process. Syst.; citation_title=Equivariant networks for crystal structures; citation_author=O Kaba, S Ravanbakhsh; citation_volume=35; citation_publication_date=2022; citation_pages=4150-4164; citation_id=CR23",
+          "Beltagy, I., Lo, K. & Cohan, A. Scibert: A pretrained language model for scientific text. In: Proc. 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP) 3615–3620 (2019).",
+          "Walker, N. et al. The impact of domain-specific pre-training on named entity recognition tasks in materials science. Available at SSRN 3950755 (2021).",
+          "citation_journal_title=J. Chem. Inf. Modeling; citation_title=Batterybert: a pretrained language model for battery database enhancement; citation_author=S Huang, JM Cole; citation_volume=62; citation_publication_date=2022; citation_pages=6365-6377; citation_doi=10.1021/acs.jcim.2c00035; citation_id=CR26",
+          "citation_journal_title=npj Comput. Mater.; citation_title=Matscibert: a materials domain language model for text mining and information extraction; citation_author=T Gupta, M Zaki, NA Krishnan; citation_volume=8; citation_publication_date=2022; citation_doi=10.1038/s41524-022-00784-w; citation_id=CR27",
+          "Korolev, V. & Protsenko, P. Accurate, interpretable predictions of materials properties within transformer language models. Patterns 4 (2023).",
+          "Qu, J., Xie, Y.R., Ciesielski, K.M. et al. Leveraging language representation for materials exploration and discovery. npj Comput. Mater. 10, 58 (2024).",
+          "Song, Y., Miret, S. & Liu, B. Matsci-nlp: Evaluating scientific language models on materials science language tasks using text-to-schema modeling. In: Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (eds Rogers, A., Boyd-Graber, J. & Okazaki, N) (Volume 1: Long Papers) 3621–3639 (Association for Computational Linguistics, 2023).",
+          "citation_journal_title=J. Mach. Learn. Res.; citation_title=Exploring the limits of transfer learning with a unified text-to-text transformer; citation_author=C Raffel; citation_volume=21; citation_publication_date=2020; citation_pages=5485-5551; citation_id=CR31",
+          "Devlin, J., Chang, M., Lee, K. & Toutanova, K. BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding. In Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Volume 1 (Long and Short Papers), pages 4171–4186, Minneapolis, Minnesota. Association for Computational Linguistics (2019).",
+          "citation_journal_title=Trans. Assoc. computational Linguist.; citation_title=Spanbert: Improving pre-training by representing and predicting spans; citation_author=M Joshi; citation_volume=8; citation_publication_date=2020; citation_pages=64-77; citation_doi=10.1162/tacl_a_00300; citation_id=CR33",
+          "citation_journal_title=Trans. Assoc. Computational Linguist.; citation_title=Topic modeling in embedding spaces; citation_author=AB Dieng, FJ Ruiz, DM Blei; citation_volume=8; citation_publication_date=2020; citation_pages=439-453; citation_doi=10.1162/tacl_a_00325; citation_id=CR34",
+          "Niyongabo, R. A., Hong, Q., Kreutzer, J. & Huang, L. Kinnews and kirnews: Benchmarking cross-lingual text classification for kinyarwanda and kirundi. In: Proceedings of the 28th International Conference on Computational Linguistics (eds Scott, D., Bel, N. & Zong, C) 5507–5521 (International Committee on Computational Linguistics, 2020).",
+          "Wallace, E., Wang, Y., Li, S., Singh, S. & Gardner, M. Do nlp models know numbers? probing numeracy in embeddings. In: Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (eds Inui, K., Jiang, J., Ng, V. & Xiaojun Wan) (EMNLP-IJCNLP) 5307–5315 (Association for Computational Linguistics, 2019).",
+          "Zhang, X., Ramachandran, D., Tenney, I., Elazar, Y. & Roth, D. Do language embeddings capture scales? 4889–4896 (2020).",
+          "Geva, M., Gupta, A. & Berant, J. Injecting Numerical Reasoning Skills into Language Models. In Proc. 58th Annual Meeting of the Association for Computational Linguistics, 946–958, Online. (Association for Computational Linguistics, 2020).",
+          "Thawani, A., Pujara, J., Ilievski, F. & Szekely, P. Representing Numbers in NLP: a Survey and a Vision. In Proceedings of the 2021 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, pages 644–656, Online. Association for Computational Linguistics (2021).",
+          "Jain, A. et al. Commentary: The materials project: a materials genome approach to accelerating materials innovation. APL Mater. 1 (2013).",
+          "citation_journal_title=MRS Commun.; citation_title=Robocrystallographer: automated crystal structure text descriptions and analysis; citation_author=AM Ganose, A Jain; citation_volume=9; citation_publication_date=2019; citation_pages=874-881; citation_doi=10.1557/mrc.2019.94; citation_id=CR41",
+          "Golkar, S. et al. xval: a continuous number encoding for large language models. In: NeurIPS 2023 AI for Science Workshop (2023).",
+          "Chen, T. & Guestrin, C. XGBoost: A Scalable Tree Boosting System. In Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD '16). Association for Computing Machinery, New York, NY, USA, 785–794. \n                  https://doi.org/10.1145/2939672.2939785\n                  \n                 (2016).",
+          "citation_journal_title=Mach. Learn.; citation_title=Random forests; citation_author=L Breiman; citation_volume=45; citation_publication_date=2001; citation_pages=5-32; citation_doi=10.1023/A:1010933404324; citation_id=CR44",
+          "Omee, S. S. et al. Scalable deeper graph neural networks for high-performance materials property prediction. Patterns 3 (2022).",
+          "Smith, Leslie N., & Topin, N. \"Super-convergence: Very fast training of neural networks using large learning rates.\" Artificial intelligence and machine learning for multi-domain operations applications. Vol. 11006. (SPIE, 2019).",
+          "Vaswani, A. et al. Attention is all you need. Adv. Neural Inform. Process. Syst. 30 (2017)."
+        ],
+        "citation_author": [
+          "Niyongabo Rubungo, Andre",
+          "Arnold, Craig",
+          "Rand, Barry P.",
+          "Dieng, Adji Bousso"
+        ],
+        "citation_author_institution": [
+          "Vertaix, Department of Computer Science, Princeton University, Princeton, USA",
+          "Department of Mechanical and Aerospace Engineering, Princeton University, Princeton, USA",
+          "Department of Electrical and Computer Engineering and Andlinger Center for Energy and the Environment, Princeton University, Princeton, USA",
+          "Vertaix, Department of Computer Science, Princeton University, Princeton, USA"
+        ]
+      },
+      "support_scope": "以晶体文本描述和T5编码器开展直接性质预测；直接预测头已有前例。",
+      "verification_level": "primary publisher/arXiv abstract and publisher/structured metadata; not full-text review",
+      "html_sha256": "ccfc9db6541909b2cd91513bed299b1e1decb8ee496230c618da4e719809eea2",
+      "additional_primary_section_checked": "Publisher Results / LLM-Prop framework; 2026-11-16",
+      "additional_primary_section_paraphrase": "该节明确写明使用T5的小模型编码器，对晶体文本描述学习表征，再以预测层进行回归或分类。"
+    },
+    {
+      "id": "matterchat",
+      "url": "https://www.nature.com/articles/s42256-026-01214-y",
+      "retrieved_date": "2026-11-16",
+      "http_status": 200,
+      "title": "A multimodal large language model for materials science",
+      "abstract": "Abstract Understanding and predicting the properties of inorganic materials is crucial for accelerating advancements in materials science and driving applications in energy, electronics and beyond. Integrating material structure data with language-based information through multimodal large language models (LLMs) offers great potential to support these efforts by enhancing human–artificial intelligence interaction. However, a key challenge lies in integrating atomic structures at full resolution into LLMs. In this work, we introduce MatterChat, a versatile structure-aware multimodal LLM that unifies material structural data and textual inputs into a single cohesive model. MatterChat uses a bridging module to effectively align a pretrained universal machine learning interatomic potential with a pretrained LLM, reducing training costs and enhancing flexibility. Our results demonstrate that MatterChat greatly improves performance in material property prediction and human–artificial intelligence interaction, surpassing general-purpose LLMs such as GPT-4. We also demonstrate its usefulness in applications such as more advanced scientific reasoning and step-by-step material synthesis.",
+      "metadata": {
+        "title": [
+          "A multimodal large language model for materials science"
+        ],
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0009-0001-5362-2546",
+            "authenticated-orcid": false,
+            "given": "Yingheng",
+            "family": "Tang",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0009-0002-5709-0142",
+            "authenticated-orcid": false,
+            "given": "Wenbin",
+            "family": "Xu",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0001-8268-954X",
+            "authenticated-orcid": false,
+            "given": "Jie",
+            "family": "Cao",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0003-3139-034X",
+            "authenticated-orcid": false,
+            "given": "Weilu",
+            "family": "Gao",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Steven",
+            "family": "Farrell",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0003-0667-3516",
+            "authenticated-orcid": false,
+            "given": "Benjamin",
+            "family": "Erichson",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Michael W.",
+            "family": "Mahoney",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Andy",
+            "family": "Nonaka",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0001-5863-8275",
+            "authenticated-orcid": false,
+            "given": "Zhi Jackie",
+            "family": "Yao",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Nature Machine Intelligence"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              4,
+              24
+            ]
+          ]
+        },
+        "volume": "8",
+        "issue": "4",
+        "page": "588-601",
+        "article-number": null,
+        "DOI": "10.1038/s42256-026-01214-y"
+      },
+      "publisher_metadata": {
+        "dc.title": [
+          "A multimodal large language model for materials science"
+        ],
+        "dc.source": [
+          "Nature Machine Intelligence 2026 8:4"
+        ],
+        "dc.format": [
+          "text/html"
+        ],
+        "dc.publisher": [
+          "Nature Publishing Group"
+        ],
+        "dc.date": [
+          "2026-04-24"
+        ],
+        "dc.type": [
+          "OriginalPaper"
+        ],
+        "dc.language": [
+          "En"
+        ],
+        "dc.copyright": [
+          "2026 The Author(s)"
+        ],
+        "dc.rights": [
+          "2026 The Author(s)"
+        ],
+        "dc.rightsAgent": [
+          "journalpermissions@springernature.com"
+        ],
+        "dc.description": [
+          "Understanding and predicting the properties of inorganic materials is crucial for accelerating advancements in materials science and driving applications in energy, electronics and beyond. Integrating material structure data with language-based information through multimodal large language models (LLMs) offers great potential to support these efforts by enhancing human–artificial intelligence interaction. However, a key challenge lies in integrating atomic structures at full resolution into LLMs. In this work, we introduce MatterChat, a versatile structure-aware multimodal LLM that unifies material structural data and textual inputs into a single cohesive model. MatterChat uses a bridging module to effectively align a pretrained universal machine learning interatomic potential with a pretrained LLM, reducing training costs and enhancing flexibility. Our results demonstrate that MatterChat greatly improves performance in material property prediction and human–artificial intelligence interaction, surpassing general-purpose LLMs such as GPT-4. We also demonstrate its usefulness in applications such as more advanced scientific reasoning and step-by-step material synthesis. Tang et al. introduce MatterChat, a multimodal framework effectively integrating material structural data with large language models. It achieves high-precision property predictions and provides interpretable reasoning to accelerate materials discovery."
+        ],
+        "citation_pdf_url": [
+          "https://www.nature.com/articles/s42256-026-01214-y.pdf"
+        ],
+        "citation_fulltext_html_url": [
+          "https://www.nature.com/articles/s42256-026-01214-y"
+        ],
+        "citation_journal_title": [
+          "Nature Machine Intelligence"
+        ],
+        "citation_journal_abbrev": [
+          "Nat Mach Intell"
+        ],
+        "citation_publisher": [
+          "Nature Publishing Group"
+        ],
+        "citation_issn": [
+          "2522-5839"
+        ],
+        "citation_title": [
+          "A multimodal large language model for materials science"
+        ],
+        "citation_volume": [
+          "8"
+        ],
+        "citation_issue": [
+          "4"
+        ],
+        "citation_publication_date": [
+          "2026/04"
+        ],
+        "citation_online_date": [
+          "2026/04/24"
+        ],
+        "citation_firstpage": [
+          "588"
+        ],
+        "citation_lastpage": [
+          "601"
+        ],
+        "citation_article_type": [
+          "Article"
+        ],
+        "citation_language": [
+          "en"
+        ],
+        "dc.identifier": [
+          "doi:10.1038/s42256-026-01214-y"
+        ],
+        "citation_doi": [
+          "10.1038/s42256-026-01214-y"
+        ],
+        "citation_springer_api_url": [
+          "http://api.springer.com/xmldata/jats?q=doi:10.1038/s42256-026-01214-y&api_key="
+        ],
+        "dc.creator": [
+          "Tang, Yingheng",
+          "Xu, Wenbin",
+          "Cao, Jie",
+          "Gao, Weilu",
+          "Farrell, Steven",
+          "Erichson, Benjamin",
+          "Mahoney, Michael W.",
+          "Nonaka, Andy",
+          "Yao, Zhi Jackie"
+        ],
+        "dc.subject": [
+          "Materials science",
+          "Computational science"
+        ],
+        "citation_reference": [
+          "citation_journal_title=J. Phys. Chem.; citation_title=Density functional theory of electronic structure; citation_author=W Kohn, AD Becke, RG Parr; citation_volume=100; citation_publication_date=1996; citation_pages=12974-12980; citation_doi=10.1021/jp960669l; citation_id=CR1",
+          "Marx, D. & Hutter, J. Ab Initio Molecular Dynamics: Basic Theory and Advanced Methods (Cambridge Univ. Press, 2009).",
+          "citation_journal_title=Nat. Mater.; citation_title=Emergent phenomena at oxide interfaces; citation_author=HY Hwang; citation_volume=11; citation_publication_date=2012; citation_pages=103-113; citation_doi=10.1038/nmat3223; citation_id=CR3",
+          "citation_journal_title=Nature; citation_title=Superconductivity in an infinite-layer nickelate; citation_author=D Li; citation_volume=572; citation_publication_date=2019; citation_pages=624-627; citation_doi=10.1038/s41586-019-1496-5; citation_id=CR4",
+          "citation_journal_title=Nat. Phys.; citation_title=The physics of quantum materials; citation_author=B Keimer, JE Moore; citation_volume=13; citation_publication_date=2017; citation_pages=1045-1055; citation_doi=10.1038/nphys4302; citation_id=CR5",
+          "citation_journal_title=Nature; citation_title=Unconventional superconductivity in magic-angle graphene superlattices; citation_author=Y Cao; citation_volume=556; citation_publication_date=2018; citation_pages=43-50; citation_doi=10.1038/nature26160; citation_id=CR6",
+          "citation_journal_title=Phys. Rev. Lett.; citation_title=Crystal graph convolutional neural networks for an accurate and interpretable prediction of material properties; citation_author=T Xie, JC Grossman; citation_volume=120; citation_publication_date=2018; citation_pages=145301; citation_doi=10.1103/PhysRevLett.120.145301; citation_id=CR7",
+          "citation_journal_title=Nat. Comput. Sci.; citation_title=Predicting binding motifs of complex adsorbates using machine learning with a physics-inspired graph representation; citation_author=W Xu, K Reuter, M Andersen; citation_volume=2; citation_publication_date=2022; citation_pages=443-450; citation_doi=10.1038/s43588-022-00280-7; citation_id=CR8",
+          "citation_journal_title=Nat. Commun.; citation_title=E(3)-equivariant graph neural networks for data-efficient and accurate interatomic potentials; citation_author=S Batzner; citation_volume=13; citation_publication_date=2022; citation_doi=10.1038/s41467-022-29939-5; citation_id=CR9",
+          "Gasteiger, J., Becker, F. & Günnemann, S. GemNet: universal directional graph neural networks for molecules. In 35th Conference on Neural Information Processing Systems 6790–6802 (NeurIPS, 2021).",
+          "citation_journal_title=J. Chem. Phys.; citation_title=A foundation model for atomistic materials chemistry; citation_author=I Batatia; citation_volume=163; citation_publication_date=2025; citation_pages=184110; citation_doi=10.1063/5.0297006; citation_id=CR11",
+          "Qiao, Z., Welborn, M., Anandkumar, A., Manby, F. R. & Miller, T. F. OrbNet: deep learning for quantum chemistry using symmetry-adapted atomic-orbital features. J. Chem. Phys. 153, 124111 (2020).",
+          "Yang, H. et al. MatterSim: a deep learning atomistic model across elements, temperatures and pressures. Preprint at \n                  https://arxiv.org/abs/2405.04967\n                  \n                 (2024).",
+          "citation_journal_title=Nature; citation_title=A generative model for inorganic materials design; citation_author=C Zeni; citation_volume=639; citation_publication_date=2025; citation_pages=624-632; citation_doi=10.1038/s41586-025-08628-5; citation_id=CR14",
+          "Xie, T., Fu, X., Ganea, O.-E., Barzilay, R. & Jaakkola, T. Crystal diffusion variational autoencoder for periodic material generation. Preprint at \n                  https://arxiv.org/abs/2110.06197\n                  \n                 (2021).",
+          "Ling, C. A review of the recent progress in battery informatics. npj Comput. Mater. 8, 33 (2022).",
+          "citation_journal_title=Chip; citation_title=Machine learning for semiconductors; citation_author=D-Y Liu; citation_volume=1; citation_publication_date=2022; citation_pages=100033; citation_doi=10.1016/j.chip.2022.100033; citation_id=CR17",
+          "citation_journal_title=ACS Omega; citation_title=Machine learning in catalysis, from proposal to practicing; citation_author=W Yang, TT Fidelis, W-H Sun; citation_volume=5; citation_publication_date=2020; citation_pages=83-88; citation_doi=10.1021/acsomega.9b03673; citation_id=CR18",
+          "citation_journal_title=Cell Genom.; citation_title=Opportunities for basic, clinical, and bioethics research at the intersection of machine learning and genomics; citation_author=SK Sen; citation_volume=4; citation_publication_date=2024; citation_pages=100466; citation_doi=10.1016/j.xgen.2023.100466; citation_id=CR19",
+          "citation_journal_title=Nat. Rev. Phys.; citation_title=Science in the age of large language models; citation_author=A Birhane, A Kasirzadeh, D Leslie, S Wachter; citation_volume=5; citation_publication_date=2023; citation_pages=277-280; citation_doi=10.1038/s42254-023-00581-4; citation_id=CR20",
+          "Devlin, J., Chang, M. W., Lee, K. & Toutanova, K. BERT: pre-training of deep bidirectional transformers for language understanding. In Proc. 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Volume 1 (Long and Short Papers) 4171–4186 (ACL, 2019).",
+          "citation_journal_title=Adv. Neural Inf. Process. Syst.; citation_title=Language models are few-shot learners; citation_author=T Brown; citation_volume=33; citation_publication_date=2020; citation_pages=1877-1901; citation_id=CR22",
+          "Jiang, A. Q. et al. Mistral 7B. Preprint at \n                  https://arxiv.org/abs/2310.06825\n                  \n                 (2023).",
+          "Touvron, H. et al. LLaMA: open and efficient foundation language models. Preprint at \n                  https://arxiv.org/abs/2302.13971\n                  \n                 (2023).",
+          "Guo, D. et al. DeepSeek-R1: incentivizing reasoning capability in LLMs via reinforcement learning. Preprint at \n                  https://arxiv.org/abs/2501.12948\n                  \n                 (2025).",
+          "Lu, P. et al. Learn to explain: multimodal reasoning via thought chains for science question answering. In 36th Conference on Neural Information Processing Systems (eds Oh, A. H. et al.) 2507–2521 (NeurIPS, 2022).",
+          "Dunn, A. et al. Structured information extraction from complex scientific text with fine-tuned large language models. Preprint at \n                  https://arxiv.org/abs/2212.05238\n                  \n                 (2022).",
+          "citation_journal_title=J. Am. Chem. Soc.; citation_title=Large language models for inorganic synthesis predictions; citation_author=S Kim, Y Jung, J Schrier; citation_volume=146; citation_publication_date=2024; citation_pages=19654-19659; citation_doi=10.1021/jacs.4c05840; citation_id=CR28",
+          "Cavanagh, J. M. et al. SMILEyLLaMA: modifying large language models for directed chemical space exploration. Preprint at \n                  https://arxiv.org/abs/2409.02231\n                  \n                 (2024).",
+          "Song, Y., Miret, S. & Liu, B. MatSci-NLP: evaluating scientific language models on materials science language tasks using text-to-schema modeling. In Proc. 61st Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers) 3621–3639 (ACL, 2023).",
+          "citation_journal_title=Digit. Discov.; citation_title=MASCQA: investigating materials science knowledge of large language models; citation_author=M Zaki; citation_volume=3; citation_publication_date=2024; citation_pages=313-327; citation_doi=10.1039/D3DD00188A; citation_id=CR31",
+          "Song, Y., Miret, S., Zhang, H. & Liu, B. HoneyBee: progressive instruction finetuning of large language models for materials science. In Findings of the Association for Computational Linguistics: EMNLP 2023 5724–5739 (ACL, 2023).",
+          "Mirza, A. et al. A framework for evaluating the chemical knowledge and reasoning abilities of large language models against the expertise of chemists. Nat. Chem. 17, 1027–1034 (2025).",
+          "Alampara, N., Miret, S. & Jablonka, K. M. MatText: do language models need more than text & scale for materials modeling? Preprint at \n                  https://arxiv.org/pdf/2406.17295v1\n                  \n                 (2024).",
+          "Mishra, V. et al. Foundational large language models for materials research. Preprint at \n                  https://arxiv.org/abs/2412.09560\n                  \n                 (2024).",
+          "Miret, S. & Krishnan, N. A. Are LLMs ready for real-world materials discovery? Preprint at \n                  https://arxiv.org/abs/2402.05200\n                  \n                 (2024).",
+          "Ramos, M. C., Collison, C. J. & White, A. D. A review of large language models and autonomous agents in chemistry. Chem. Sci. 16, 2514–2572 (2025).",
+          "citation_journal_title=J. Chem. Inf. Comput. Sci.; citation_title=SMILES, a chemical language and information system. 1. Introduction to methodology and encoding rules; citation_author=D Weininger; citation_volume=18; citation_publication_date=1988; citation_pages=31-36; citation_doi=10.1021/ci00057a005; citation_id=CR38",
+          "citation_journal_title=Nat. Commun.; citation_title=Crystal structure generation with autoregressive large language modeling; citation_author=LM Antunes, KT Butler, R Grau-Crespo; citation_volume=15; citation_publication_date=2024; citation_pages=10570; citation_doi=10.1038/s41467-024-54639-7; citation_id=CR39",
+          "citation_journal_title=ACS Catal.; citation_title=Catalyst energy prediction with CatBERTa: unveiling feature exploration strategies through large language models; citation_author=J Ock, C Guntuboina, A Barati Farimani; citation_volume=13; citation_publication_date=2023; citation_pages=16032-16044; citation_doi=10.1021/acscatal.3c04956; citation_id=CR40",
+          "citation_journal_title=Nat. Mach. Intell.; citation_title=CHGNet as a pretrained universal neural network potential for charge-informed atomistic modelling; citation_author=B Deng; citation_volume=5; citation_publication_date=2023; citation_pages=1031-1041; citation_doi=10.1038/s42256-023-00716-3; citation_id=CR41",
+          "Li, J., Li, D., Savarese, S. & Hoi, S. BLIP-2: bootstrapping language-image pre-training with frozen image encoders and large language models. In Proc. 40th International Conference on Machine Learning 19730–19742 (ICML, 2023).",
+          "Jain, A. et al. Commentary: The Materials Project: a materials genome approach to accelerating materials innovation. APL Mater. 1, 011002 (2013).",
+          "citation_journal_title=Nature; citation_title=Scaling deep learning for materials discovery; citation_author=A Merchant; citation_volume=624; citation_publication_date=2023; citation_pages=80-85; citation_doi=10.1038/s41586-023-06735-9; citation_id=CR44",
+          "Gemini Team Google. Gemini: a family of highly capable multimodal models. Preprint at \n                  https://arxiv.org/abs/2312.11805\n                  \n                 (2023).",
+          "Hurst, A. et al. GPT-4o system card. Preprint at \n                  https://arxiv.org/abs/2410.21276\n                  \n                 (2024).",
+          "Wang, S., Wei, Z., Choi, Y. & Ren, X. Symbolic working memory enhances language models for complex rule application. In Proc. 2024 Conference on Empirical Methods in Natural Language Processing 17583–17604 (ACL, 2024).",
+          "citation_journal_title=Jpn. J. Appl. Phys.; citation_title=GaN growth using GaN buff er layer; citation_author=SN Nakamura; citation_volume=30; citation_publication_date=1991; citation_pages=1705; citation_doi=10.1143/JJAP.30.L1705; citation_id=CR48",
+          "citation_journal_title=J. Cryst. Growth; citation_title=Epitaxial growth of III–V nitride semiconductors by metalorganic chemical vapor deposition; citation_author=R Dupuis; citation_volume=178; citation_publication_date=1997; citation_pages=56-73; citation_doi=10.1016/S0022-0248(97)00079-1; citation_id=CR49",
+          "citation_journal_title=AIP Adv.; citation_title=Synthesis and characterization of yttrium iron garnet (YIG) nanoparticles—microwave material; citation_author=V Sharma, J Saha, S Patnaik, BK Kuanr; citation_volume=7; citation_publication_date=2016; citation_pages=056405; citation_doi=10.1063/1.4973199; citation_id=CR50",
+          "McInnes, L., Healy, J. & Melville, J. UMAP: uniform manifold approximation and projection for dimension reduction. Preprint at \n                  https://arxiv.org/abs/1802.03426\n                  \n                 (2018).",
+          "Deng, B. Materials project trajectory (MPtrj) dataset. figshare \n                  https://doi.org/10.6084/m9.figshare.23713842.v2\n                  \n                 (2023).",
+          "citation_journal_title=Comput. Phys. Commun.; citation_title=DScribe: library of descriptors for machine learning in materials science; citation_author=L Himanen; citation_volume=247; citation_publication_date=2020; citation_pages=106949; citation_doi=10.1016/j.cpc.2019.106949; citation_id=CR53",
+          "The Vicuna Team. Vicuna: an open-source chatbot impressing GPT-4 with 90%* ChatGPT quality. LMSYS \n                  http://lmsys.org/blog/2023-03-30-vicuna/\n                  \n                 (2023).",
+          "Schütt, K. et al. SchNet: a continuous-filter convolutional neural network for modeling quantum interactions. In Proc. 31st International Conference on Neural Information Processing Systems 992–1002 (NeurIPS, 2017).",
+          "Feng, G. et al. How numerical precision affects arithmetical reasoning capabilities of LLMs. In Findings of the Association for Computational Linguistics: ACL 2025 46–85 (ACL, 2025).",
+          "Hu, E. J. et al. LoRA: low-rank adaptation of large language models. Preprint at \n                  https://arxiv.org/abs/2106.09685\n                  \n                 (2022).",
+          "Liu, H., Li, C., Wu, Q. & Lee, Y. J. Visual instruction tuning. In Proc. 37th International Conference on Neural Information Processing System 34892–34916 (NeurIPS, 2023).",
+          "Shu, D. et al. Large vision-language model alignment and misalignment: a survey through the lens of explainability. In Findings of the Association for Computational Linguistics: EMNLP 2025 1713–1735 (ACL, 2025).",
+          "Gemma Team. Gemma 3 technical report. Preprint at \n                  https://arxiv.org/abs/2503.19786\n                  \n                 (2025).",
+          "Zhang, Y. et al. Meta-Transformer: a unified framework for multimodal learning. Preprint at \n                  https://arxiv.org/abs/2307.10802\n                  \n                 (2023).",
+          "citation_journal_title=Adv. Neural Inf. Process. Syst.; citation_title=Connecting multi-modal contrastive representations; citation_author=Z Wang; citation_volume=36; citation_publication_date=2023; citation_pages=22099-22114; citation_id=CR62",
+          "Zhang, Z. et al. Multimodal chain-of-thought reasoning in language models. Preprint at \n                  https://arxiv.org/abs/2302.00923\n                  \n                 (2023).",
+          "Li, Y. et al. Beyond single-turn: a survey on multi-turn interactions with large language models. Preprint at \n                  https://arxiv.org/abs/2504.04717\n                  \n                 (2025).",
+          "Huang, M. et al. DialogGen: multi-modal interactive dialogue system with multi-turn text-image generation. In Findings of the Association for Computational Linguistics: NAACL 2025 411–426 (ACL, 2025).",
+          "Guan, C. et al. Multi-stage LLM fine-tuning with a continual learning setting. In Findings of the Association for Computational Linguistics: NAACL 2025 5499–5513 (ACL, 2025).",
+          "Xu, C. et al. WizardLM: empowering large pre-trained language models to follow complex instructions. In 12th International Conference on Learning Representations (ICLR, 2024).",
+          "Pang, W., Zhou, C., Zhou, X.-H. & Wang, X. Phased instruction fine-tuning for large language models. In Findings of the Association for Computational Linguistics: ACL 2024 5735–5748 (ACL, 2024).",
+          "Zhou, D. et al. Least-to-most prompting enables complex reasoning in large language models. Preprint at \n                  https://arxiv.org/abs/2205.10625\n                  \n                 (2022).",
+          "Fu, Y., Xie, R., Sun, X., Kang, Z. & Li, X. Mitigating hallucination in multimodal large language model via hallucination-targeted direct preference optimization. In Findings of the Association for Computational Linguistics: ACL 2025 16563–16577 (ACL, 2025).",
+          "Bai, Z. et al. Hallucination of multimodal large language models: a survey. Preprint at \n                  https://arxiv.org/abs/2404.18930\n                  \n                 (2024).",
+          "Tonmoy, S. et al. A comprehensive survey of hallucination mitigation techniques in large language models. Preprint at \n                  https://arxiv.org/abs/2401.01313\n                  \n                 (2024).",
+          "Li, J., Yuan, Y. & Zhang, Z. Enhancing LLM factual accuracy with RAG to counter hallucinations: a case study on domain-specific queries in private knowledge-bases. Preprint at \n                  https://arxiv.org/abs/2403.10446\n                  \n                 (2024).",
+          "Tong, S. et al. Eyes wide shut? Exploring the visual shortcomings of multimodal LLMs. In 2024 IEEE/CVF Conference on Computer Vision and Pattern Recognition 9568–9578 (CVPR, 2024).",
+          "Grayson, M., Patterson, C., Goldstein, B., Ivanov, S. & Davidson, M. Mitigating hallucinations in large language models using a channel-aware domain-adaptive generative adversarial network (CADAGAN). Preprint at \n                  https://doi.org/10.21203/rs.3.rs-5164079/v1\n                  \n                 (2024).",
+          "Valentino, M., Kim, G., Dalal, D., Zhao, Z. & Freitas, A. Mitigating content effects on reasoning in language models through fine-grained activation steering. In Proc. AAAI Conference on Artificial Intelligence 33314–33322 (AAAI, 2026).",
+          "Sun, Z. et al. Aligning large multimodal models with factually augmented RLHF. In Findings of the Association for Computational Linguistics: ACL 2024 13088–13110 (ACL, 2024).",
+          "Zhao, Z. et al. Beyond multimodal hallucinations: enhancing LVLMs through hallucination-aware direct preference optimization. In 2025 IEEE International Conference on Multimedia and Expo (ICME) 1–6 (IEEE, 2025).",
+          "Ranaldi, L., Valentino, M. & Freitas, A. Improving chain-of-thought reasoning via quasi-symbolic abstractions. In Proc. 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers) 17222–17240 (ACL, 2025).",
+          "Zhou, Y. et al. Analyzing and mitigating object hallucination in large vision-language models. Preprint at \n                  https://arxiv.org/abs/2310.00754\n                  \n                 (2023).",
+          "Lee, S., Park, S. H., Jo, Y. & Seo, M. Volcano: mitigating multimodal hallucination through self-feedback guided revision. In Proc. the 2024 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers) 391–404 (ACL, 2024).",
+          "citation_journal_title=Phys. Rev. B; citation_title=On representing chemical environments; citation_author=AP Bartók, R Kondor, G Csányi; citation_volume=87; citation_publication_date=2013; citation_pages=184115; citation_doi=10.1103/PhysRevB.87.184115; citation_id=CR82",
+          "citation_journal_title=Phys. Chem. Chem. Phys.; citation_title=Comparing molecules and solids across structural and alchemical space; citation_author=S De, AP Bartók, G Csányi, M Ceriotti; citation_volume=18; citation_publication_date=2016; citation_pages=13754-13769; citation_doi=10.1039/C6CP00415F; citation_id=CR83",
+          "citation_journal_title=Chem. Sci.; citation_title=Machine learning for the structure–energy–property landscapes of molecular crystals; citation_author=F Musil; citation_volume=9; citation_publication_date=2018; citation_pages=1289-1300; citation_doi=10.1039/C7SC04665K; citation_id=CR84",
+          "Douze, M. et al. The Faiss library. Preprint at \n                  https://arxiv.org/abs/2401.08281\n                  \n                 (2024).",
+          "Tang, Y. Dataset for MatterChat. Zenodo \n                  https://doi.org/10.5281/zenodo.18735961\n                  \n                 (2026).",
+          "Tang, Y. Code for MatterChat. Zenodo \n                  https://doi.org/10.5281/zenodo.18735881\n                  \n                 (2026)."
+        ],
+        "citation_author": [
+          "Tang, Yingheng",
+          "Xu, Wenbin",
+          "Cao, Jie",
+          "Gao, Weilu",
+          "Farrell, Steven",
+          "Erichson, Benjamin",
+          "Mahoney, Michael W.",
+          "Nonaka, Andy",
+          "Yao, Zhi Jackie"
+        ],
+        "citation_author_institution": [
+          "Applied Mathematics and Computational Research Division, Lawrence Berkeley National Laboratory, Berkeley, USA",
+          "National Energy Research Scientific Computing Center, Lawrence Berkeley National Laboratory, Berkeley, USA",
+          "NSF National AI Institute for Student-AI Teaming, University of Colorado at Boulder, Boulder, USA",
+          "Department of Electrical and Computer Engineering, The University of Utah, Salt Lake City, USA",
+          "National Energy Research Scientific Computing Center, Lawrence Berkeley National Laboratory, Berkeley, USA",
+          "Scientific Data Division, Lawrence Berkeley National Laboratory, Berkeley, USA",
+          "International Computer Science Institute, Berkeley, USA",
+          "Scientific Data Division, Lawrence Berkeley National Laboratory, Berkeley, USA",
+          "International Computer Science Institute, Berkeley, USA",
+          "Department of Statistics, University of California at Berkeley, Berkeley, USA",
+          "Applied Mathematics and Computational Research Division, Lawrence Berkeley National Laboratory, Berkeley, USA",
+          "Applied Mathematics and Computational Research Division, Lawrence Berkeley National Laboratory, Berkeley, USA"
+        ]
+      },
+      "support_scope": "桥接预训练通用原子间势与LLM，结合结构和文本；不粗略等同本项目GNN特征融合。",
+      "verification_level": "primary publisher/arXiv abstract and publisher/structured metadata; not full-text review",
+      "html_sha256": "8220f71a5ee0b3797869c20768bf0e5daaafab59d98f493b30c3f1d8966498f2"
+    },
+    {
+      "id": "thisthat",
+      "url": "https://arxiv.org/abs/2609.23886",
+      "retrieved_date": "2026-11-16",
+      "http_status": 200,
+      "title": "this-that-model-1.0: A typed decision model that decides in 30 ms, for a millionth of a cent",
+      "abstract": "Abstract: Software delegates more of its branches to models every year: which queue a ticket enters, whether a command is safe to run, whether a claim clears without a person. What the program needs back is not prose. It is one of n declared options and a number it can threshold. Today that costs a round trip to a frontier model -- hundreds of milliseconds, a per-token bill, and a parser -- for a question that is usually a conjunction of three clauses. this-that-model-1.0 is a 2B-parameter typed decision model. Its answer is read directly from the hidden state at a designated position and restricted to the option set the caller declared, so no text is generated, nothing can be malformed, and every question in a request is answered in the same forward pass. It decides in 30.9 ms on one laptop GPU and generates zero output tokens doing it, where a frontier API call costs 8758 ms and the hosted systems that answer these questions well spend between 21 and 212 generated tokens per question thinking first, billed for every one. It sustains 32 decisions per second on one consumer GPU and never lets the state leave the machine. On a third party's recorded cohort of 68 decision questions, on their inputs and their wording, it scores 0.941 with a Brier score of 0.042, against 0.765 and 0.133 for the hosted service Jev on the same items. One pass of our 42-family internal suite takes 32 seconds and 0.000217 USD of electricity; the most accurate hosted model we measured needs 155.2 minutes and 10.636 USD. We also report where it loses. On multi-step arithmetic, which a single forward pass cannot carry intermediate results through, it scores 0.560 against their 0.98 to 1.00, and a targeted second training round improved the five task families it was written for and transferred to none of the other 13. The model is open-sourced in this https URL",
+      "metadata": {},
+      "publisher_metadata": {
+        "citation_title": [
+          "this-that-model-1.0: A typed decision model that decides in 30 ms, for a millionth of a cent"
+        ],
+        "citation_author": [
+          "Cheng, Zehua",
+          "Dai, Wei",
+          "Sun, Jiahao"
+        ],
+        "citation_date": [
+          "2026/09/20"
+        ],
+        "citation_online_date": [
+          "2026/09/20"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2609.23886"
+        ],
+        "citation_arxiv_id": [
+          "2609.23886"
+        ],
+        "citation_abstract": [
+          "Software delegates more of its branches to models every year: which queue a ticket enters, whether a command is safe to run, whether a claim clears without a person. What the program needs back is not prose. It is one of n declared options and a number it can threshold. Today that costs a round trip to a frontier model -- hundreds of milliseconds, a per-token bill, and a parser -- for a question that is usually a conjunction of three clauses. this-that-model-1.0 is a 2B-parameter typed decision model. Its answer is read directly from the hidden state at a designated position and restricted to the option set the caller declared, so no text is generated, nothing can be malformed, and every question in a request is answered in the same forward pass. It decides in 30.9 ms on one laptop GPU and generates zero output tokens doing it, where a frontier API call costs 8758 ms and the hosted systems that answer these questions well spend between 21 and 212 generated tokens per question thinking first, billed for every one. It sustains 32 decisions per second on one consumer GPU and never lets the state leave the machine. On a third party's recorded cohort of 68 decision questions, on their inputs and their wording, it scores 0.941 with a Brier score of 0.042, against 0.765 and 0.133 for the hosted service Jev on the same items. One pass of our 42-family internal suite takes 32 seconds and 0.000217 USD of electricity; the most accurate hosted model we measured needs 155.2 minutes and 10.636 USD. We also report where it loses. On multi-step arithmetic, which a single forward pass cannot carry intermediate results through, it scores 0.560 against their 0.98 to 1.00, and a targeted second training round improved the five task families it was written for and transferred to none of the other 13. The model is open-sourced in https://huggingface.co/flock-io/this-that-model-1.0"
+        ]
+      },
+      "support_scope": "typed decision model从指定隐藏位置读取候选选项，不生成文本；原生任务速度不外推材料。",
+      "verification_level": "primary publisher/arXiv abstract and publisher/structured metadata; not full-text review",
+      "html_sha256": "db730935f2eebf1af6e776bfb4c473c6e33f4242b397b9bf233a31377a6dd361",
+      "ordered_authors": [
+        {
+          "family": "Cheng",
+          "given": "Zehua"
+        },
+        {
+          "family": "Dai",
+          "given": "Wei"
+        },
+        {
+          "family": "Sun",
+          "given": "Jiahao"
+        }
+      ]
+    },
+    {
+      "id": "calibration",
+      "url": "https://proceedings.mlr.press/v70/guo17a.html",
+      "retrieved_date": "2026-11-16",
+      "http_status": 200,
+      "title": "On Calibration of Modern Neural Networks",
+      "abstract": "Confidence calibration – the problem of predicting probability estimates representative of the true correctness likelihood – is important for classification models in many applications. We discover that modern neural networks, unlike those from a decade ago, are poorly calibrated. Through extensive experiments, we observe that depth, width, weight decay, and Batch Normalization are important factors influencing calibration. We evaluate the performance of various post-processing calibration methods on state-of-the-art architectures with image and document classification datasets. Our analysis and experiments not only offer insights into neural network learning, but also provide a simple and straightforward recipe for practical settings: on most datasets, temperature scaling – a single-parameter variant of Platt Scaling – is surprisingly effective at calibrating predictions.",
+      "metadata": {},
+      "publisher_metadata": {
+        "citation_publisher": [
+          "PMLR"
+        ],
+        "citation_title": [
+          "On Calibration of Modern Neural Networks"
+        ],
+        "citation_language": [
+          "en"
+        ],
+        "citation_abstract_html_url": [
+          "https://proceedings.mlr.press/v70/guo17a.html"
+        ],
+        "citation_pdf_url": [
+          "http://proceedings.mlr.press/v70/guo17a/guo17a.pdf"
+        ],
+        "citation_firstpage": [
+          "1321"
+        ],
+        "citation_lastpage": [
+          "1330"
+        ],
+        "citation_author": [
+          "Chuan Guo",
+          "Geoff Pleiss",
+          "Yu Sun",
+          "Kilian Q. Weinberger"
+        ],
+        "citation_publication_date": [
+          "2017/07/17"
+        ],
+        "citation_inbook_title": [
+          "International Conference on Machine Learning"
+        ],
+        "citation_conference_title": [
+          "International Conference on Machine Learning"
+        ],
+        "citation_issn": [
+          "2640-3498"
+        ]
+      },
+      "support_scope": "分类概率校准使置信度与正确率相符；单次概率不等于不确定性分解或风险保证。",
+      "verification_level": "primary publisher/arXiv abstract and publisher/structured metadata; not full-text review",
+      "html_sha256": "3b4d7ca0ab60cd88e263f0fe342e033947aed43c68988e91485f2a5318a30cf9",
+      "ordered_authors": [
+        {
+          "family": "Guo",
+          "given": "Chuan"
+        },
+        {
+          "family": "Pleiss",
+          "given": "Geoff"
+        },
+        {
+          "family": "Sun",
+          "given": "Yu"
+        },
+        {
+          "family": "Weinberger",
+          "given": "Kilian Q."
+        }
+      ]
+    }
+  ]
+}

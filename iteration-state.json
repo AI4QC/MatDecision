@@ -1,11 +1,11 @@
 {
   "stage": "Paper Outline",
   "batch_size": 5,
-  "batch_start_version": 1,
-  "current_version": "paper-outline-v001",
+  "batch_start_version": 2,
+  "current_version": "paper-outline-v002",
   "completed_versions": 1,
-  "baseline": "AI4QC/Matdicision main dd980b401cc118c2735a9c34d07ebfbae8d007aa; prior chat outline is non-versioned input",
-  "source_scope": "sources/source-index.json; existing published results and completed P0, no new training or literature-priority proof",
+  "baseline": "4a5bc737532cad72a98984beddb4f64bf6681f12",
+  "source_scope": "v001 frozen sources plus six original literature abstracts/metadata in sources/literature-verification-v002.json",
   "artifact_root": "/home/sshusers/ting-hiuyu/jev/artifacts/paper-outline-20261116",
   "branch": "writing-paper",
   "status": "awaiting_author_review",
@@ -14,13 +14,15 @@
   "production_submissions": 0,
   "orchestration_metadata_not_manuscript": true,
   "review_verdict": "PASS",
-  "stop_reason": "early_convergence_no_substantive_revision_required",
+  "stop_reason": "early_convergence_user_format_request_satisfied",
   "agents": {
     "builder": "finished_no_background_work",
     "reviewer": "finished_no_background_work"
   },
+  "author_feedback": "Paper format; only Introduction prose; Abstract and all other sections concise bullets; remove planning apparatus from manuscript",
+  "total_completed_versions": 2,
   "history_recommit": {
-    "original_reviewed_commit": "4a5bc737532cad72a98984beddb4f64bf6681f12",
+    "original_reviewed_commit": "81def02e6749f3b19fb7185ae21d60fb41a8848a",
     "original_history_branch": "archive/paper-outline-before-recommit-20261117",
     "scope": "Local five-version history rebuild requested by author; reviewed artifacts and source snapshots unchanged."
   }

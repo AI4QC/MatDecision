@@ -1,0 +1,112 @@
+{
+  "version": "paper-outline-v002",
+  "stage": "Paper Outline with Introduction prose, as explicitly requested",
+  "baseline": "4a5bc737532cad72a98984beddb4f64bf6681f12",
+  "artifact_files": [
+    {
+      "path": "current/paper-outline.md",
+      "bytes": 11314,
+      "sha256": "4d7083cb003bbd84ac66ad0a4a52c934c32e8f4f43bf2cc8650c213a10e06681"
+    }
+  ],
+  "source_files": [
+    {
+      "path": "sources/writing-plan.md",
+      "bytes": 24823,
+      "sha256": "ea3bc04c6c85559935cb105fdd9d6717a06bd245fe032c713c7b3a86d41e06fb"
+    },
+    {
+      "path": "sources/novelty-search-record.md",
+      "bytes": 2961,
+      "sha256": "889a2a4728495f65e09fbd8dea715ef829cef20a71a2fac60044e66f82aacd31"
+    },
+    {
+      "path": "sources/published-three-objective-summary.csv",
+      "bytes": 7072,
+      "sha256": "8ac91e965826b9574990c697c28fb1decfaeb82883d9e8b1f12dc913d8393bd4"
+    },
+    {
+      "path": "sources/published-fusion-joint-gains.csv",
+      "bytes": 4287,
+      "sha256": "b6da5f5a3cee5672418a55e0d6ff3334af4643721976df2bbe11172495292e9a"
+    },
+    {
+      "path": "sources/phase2-performance.csv",
+      "bytes": 22697,
+      "sha256": "ce91aeb59f188a4738d71e4c906defa89982d270d54062b5d170cc9f887693cf"
+    },
+    {
+      "path": "sources/phase3-main-model-summary.csv",
+      "bytes": 11929,
+      "sha256": "3ac080e62da93ea677958e698243d6a3c7dd7e86294ae933b218260b4acd5398"
+    },
+    {
+      "path": "sources/phase3-information-summary.csv",
+      "bytes": 2252,
+      "sha256": "a0012d16ae57ff7d954617f1196e28c5c068ce04e110371438b588eda79f28d0"
+    },
+    {
+      "path": "sources/phase3-lowdata-summary.csv",
+      "bytes": 13223,
+      "sha256": "393c586335bbc4d28323edfc29a10e779fa491381037b5144e6ebd9e7a369c1f"
+    },
+    {
+      "path": "sources/phase3-synthetic-summary.csv",
+      "bytes": 11342,
+      "sha256": "97e2c59cfe12db2f0d0802b12819afa9b2f75ec2767b6a274ff1711d4b12d4ca"
+    },
+    {
+      "path": "sources/phase3-mechanism-summary.csv",
+      "bytes": 1046,
+      "sha256": "9d8caed538ad4bbecb1608113dd5c396582ef99b68bf9cda79927f7fcd9280d4"
+    },
+    {
+      "path": "sources/phase3-mechanism-results.csv",
+      "bytes": 27873,
+      "sha256": "9f3d87eca8fbe563a2d0328d12f4a1c25795486755a4ba4f9979458fe3d6f5ef"
+    },
+    {
+      "path": "sources/phase3-report-readme.md",
+      "bytes": 2452,
+      "sha256": "d7c605ae3b9c222df2be99eb06a8a0165480fc67077f0190be7b5911675936ea"
+    },
+    {
+      "path": "sources/p0-README.md",
+      "bytes": 2130,
+      "sha256": "f3e7bbf5d4317a6179e4176bea0ec1097354f6323fc421448a727fc66a597def"
+    },
+    {
+      "path": "sources/p0-fusion_interval_summary.csv",
+      "bytes": 7105,
+      "sha256": "5aa60538df2b4003232682855e190e0d16f52fcdffef56373227bea22499940d"
+    },
+    {
+      "path": "sources/p0-information_interval_summary.csv",
+      "bytes": 7610,
+      "sha256": "55f4a8407eaae47b65b98b11134eba68c7209b5bcee2576adb084cbcddf87c17"
+    },
+    {
+      "path": "sources/source-index.json",
+      "bytes": 4947,
+      "sha256": "59091f4b45a60ed11004fc1105b1054816ea19db6c9e84aca1d4e2bef5daf981"
+    },
+    {
+      "path": "sources/literature-verification-v002.json",
+      "bytes": 122059,
+      "sha256": "dce43744e78f4287b9fd533c31e4c4ef6f60cd9f059884a6507c71947f614ae0"
+    }
+  ],
+  "review_scope": "Entire current manuscript; entire six-source literature verification; unchanged v001 evidence sources previously read fully and hashes rechecked. Only Introduction prose, all other content sections concise bullets, normal numbered References. No full manuscript drafting or data rerun.",
+  "excluded_orchestration": [
+    "README.md",
+    "iteration-state.json",
+    "reviews/",
+    "decisions/",
+    "scratch/",
+    ".gitignore"
+  ],
+  "unchanged_support_documents": [
+    "current/claim-evidence.md",
+    "current/evidence-notes.md"
+  ]
+}

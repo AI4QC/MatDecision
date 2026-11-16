@@ -1,14 +1,7 @@
-# Paper Outline 审阅包
+# 论文稿
 
-当前阶段：Paper Outline。正文主线：精度、效率和预测不确定性。
+[主稿](current/paper-outline.md)：Introduction为完整中文正文；Abstract、Results、Discussion、Methods和SI为bullet points，附正常参考文献。
 
-- `current/paper-outline.md`：可直接填写的完整大纲。
-- `current/claim-evidence.md`：论点、定位证据、反例和待补项。
-- `current/evidence-notes.md`：证据口径与核对范围。
-- `sources/`：固定来源快照和 `source-index.json`。
-- `manifests/`：每版纳入文件与 SHA-256。
-- `reviews/`：完整独立审阅。
-- `decisions/`：主代理对审阅意见的处理。
-- `iteration-state.json`：批次编排状态，不是论文成果。
+当前版本、完整审阅与冻结清单见 `iteration-state.json`、`reviews/` 和 `manifests/`。`sources/`保存证据与原始文献核对记录；`decisions/`保存意见处理。两份v001证据支撑文件保留作历史记录，不属于本轮清洁主稿。
 
-本目录是独立 Git 成果仓库，分支 `writing-paper`。查看各版使用 `git log --oneline` 与 `git show <commit>:current/paper-outline.md`。README 和状态文件仅作导航与编排；审阅的论文范围以各版 manifest 为准。最多五个完成版本，提前收敛则停止，最终等待作者审阅。本批不推送、不增加训练、不进入下一阶段。
+独立Git仓库分支 `writing-paper`，历史版本可用 `git log --oneline` 和 `git show <commit>:current/paper-outline.md` 查看。每批最多5个完整审阅并提交的版本，提前收敛则停止等待作者反馈。
