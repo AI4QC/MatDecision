@@ -29,7 +29,7 @@
 - 可靠性：`reliability_plot_source.csv`288行，含raw/calibrated；按各run非空bin样本数加权汇总，不是先平均概率再评价。
 - 风险：`risk_plot_source.csv`1728行、只含calibrated；请求覆盖网格0.05至1，步长0.01，每run取首个实际覆盖达到请求的完整置信度块，再平均种子。平均risk不等于集成risk。
 - 全体概率指标：`reliability_metrics.csv`506行＝253运行×raw/calibrated；主图只能按18个固定配置的run_names筛选，不误混低数据量、历史输入或合成运行。
-- 严格结构对：`same_atom_pair_summary.csv`190行；旧`pair_ranking_plot_source.csv`由`opposite_label_pair_summary.csv`生成，不直接以旧图标题替换证明严格定义。新紧凑提取保留严格unit。
+- 严格结构对：`same_atom_pair_summary.csv`190行；保存R脚本读取宽松表，但现存`pair_ranking_plot_source.csv`的18行rank/sd/pairs与严格提取一致，实际生成链及旧SVG/PNG定义未核。新图继续使用已核严格源与unit。
 - 供体覆盖：`same_composition_coverage.csv`8行，列`task,partition,n,any_donor,same_atom_donor,same_atom_coverage`；测试严格覆盖MBJ951/3639、Spillage361/2287。资格分析不是对照已训练。
 - 训练曲线：2416行，原始run/epoch/representation；曲线不证明最优收敛。token摘要120行，443115条预算检查零超限；输入审计不代表新视图预测完成。
 - 原机制30项的自身参考ΔACC与P0相对已存F1的参照定义不可混用；baseline漂移与独立配对诊断标记不能因显示同平均ACC就抹去。

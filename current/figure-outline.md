@@ -83,7 +83,7 @@
 - **FS5c｜训练/验证轨迹。** `P0/training_curves.csv`按`run,epoch`配对C1/C2，原始运行名从信息配对记录匹配，`train_loss,val_loss`作纵轴，不把两个任务原始损失值相互排名。状态：曲线已有/待重绘，不能据此证明最优收敛。对应SI S5。
 - **FS6a｜合成任务。** 三个实际alpha（0、0.5、1）×六系统，来源`S/phase3-synthetic-summary.csv`，AUROC与ACC分面，种子SD；三个离散观测点不绘成已完成密集扫描或普适几何能力。生成定义/改编来源以原方案和相关文献分开说明。状态：三点已有/待绘。
 - **FS6b｜30项机制。** `S/phase3-mechanism-results.csv`按`name`展示`accuracy_difference`（干预减其自身记录参考，乘100为百分点），标`protocol`；MBJ seed17漂移、seed42独立诊断专用标记。若加区间须转用P0对应明确参照定义，不把两个参考体系混在一轴。状态：逐项源和探索性配对源均已有/待重绘。
-- **FS6c｜严格同组成同原子数结构对。** `X/main-strict-same-atom-pairs.csv`的`pair_ranking_mean,pair_ranking_seed_sd,n_pairs_per_seed,n_groups_with_opposite_labels`，同任务九配置。来源是`P0/same_atom_pair_summary.csv`，不是旧宽松配对图；误差为种子SD，对可重叠，不能按pair数算独立CI。状态：紧凑提取已有/待绘。
+- **FS6c｜严格同组成同原子数结构对。** `X/main-strict-same-atom-pairs.csv`的`pair_ranking_mean,pair_ranking_seed_sd,n_pairs_per_seed,n_groups_with_opposite_labels`，同任务九配置。来源是已核`P0/same_atom_pair_summary.csv`；保存脚本读取宽松表，现存plot CSV的18行rank/sd/pairs与严格提取一致，但实际生成链及旧SVG/PNG定义未核；误差为种子SD，对可重叠，不能按pair数算独立CI。状态：紧凑提取已有/待绘。
 - **FS6d｜供体覆盖。** `P0/same_composition_coverage.csv`，键`task,partition`列`n,any_donor,same_atom_donor,same_atom_coverage`；区分任意同组成与严格同原子数覆盖。状态：覆盖分析已有；不暗示严格错配图正式训练已做。对应SI S6。
 - **TS7｜可复核性索引。** 原数据、输入划分、预测、统计源、图源表和代码版本路径；现存私有共享路径与公开存档状态分开。状态：本轮来源索引已有，公共DOI和派生权重许可不得预填完成。对应SI S7。
 

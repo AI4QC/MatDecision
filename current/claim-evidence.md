@@ -93,7 +93,7 @@
 
 - 状态：部分已完成后处理、部分事实待整理；SI S5–S7。
 - 来源：`P0/token_budget_summary.csv`、`token_independent_crosscheck.json`、`training_curves.csv`、`same_atom_pair_summary.csv`、`same_composition_coverage.csv`；字段/哈希见新source-map。
-- 边界：零超预算不证明理解坐标，训练曲线不证明最优收敛；结构对可重叠、供体覆盖不等于新对照训练完成。旧`pair_ranking_plot_source`来自宽松配对，严格同原子数需新紧凑提取。
+- 边界：零超预算不证明理解坐标，训练曲线不证明最优收敛；结构对可重叠、供体覆盖不等于新对照训练完成。保存脚本读取宽松表，但现存`pair_ranking_plot_source`的18行rank/sd/pairs与严格提取一致；实际生成链及旧SVG/PNG定义未核，新图仍用已核严格源。
 - 可用性：共享原始路径在README及索引；公共DOI、派生权重再分发和所有新图源数据尚不能从PR草稿直接宣称完成。
 
 ## 结果、解释与未完成项的分工

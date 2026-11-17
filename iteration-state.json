@@ -2,27 +2,27 @@
   "stage": "Paper Outline",
   "batch_size": 5,
   "batch_start_version": 4,
-  "current_version": "paper-outline-v004",
-  "completed_versions": 1,
+  "current_version": "paper-outline-v005",
+  "completed_versions": 2,
   "baseline": "d43c0c421c6975f99fd116dfd97e74b3987e8dba",
   "source_scope": "v003 evidence plus PR5 pinned head, completed P0 source map, APS PRX Intelligence official guidance and primary reference catalogue (~60 unique scholarly works)",
   "artifact_root": "/home/sshusers/ting-hiuyu/jev/artifacts/paper-outline-20261116",
   "branch": "writing-paper",
-  "status": "v004_reviewed_prepare_v005",
+  "status": "awaiting_author_review",
   "stop_condition": "at most 5 successfully reviewed and committed versions; stop earlier at PASS convergence, unavailable evidence, or author decision",
   "author_approval": "pending",
   "production_submissions": 0,
   "orchestration_metadata_not_manuscript": true,
-  "review_verdict": "REVISE",
-  "stop_reason": null,
+  "review_verdict": "PASS",
+  "stop_reason": "v005 passed independent full review; batch converged after 2 of at most 5 versions; user review requested",
   "agents": {
-    "builder": "revision_requested",
-    "reviewer": "finished_v004_no_background_work"
+    "builder": "finished_no_background_work",
+    "reviewer": "finished_no_background_work"
   },
   "author_feedback": "Enrich each paragraph bullet outline and needed figures, follow PRX Intelligence examples, approximately 60 references, assess PR5 for useful SI; author writes prose",
-  "total_completed_versions": 4,
+  "total_completed_versions": 5,
   "history_recommit": {
-    "original_reviewed_commit": "1ac1b5578004f8b6957ccada46126a1d6d8e195a",
+    "original_reviewed_commit": "946c8e761f15c88626010a146d9212e818493181",
     "original_history_branch": "archive/paper-outline-before-recommit-20261117",
     "scope": "Local five-version history rebuild requested by author; reviewed artifacts and source snapshots unchanged."
   }

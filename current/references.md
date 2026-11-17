@@ -8,7 +8,7 @@
 ## R01 — 材料ML背景
 
 - Keith T. Butler; Daniel W. Davies; Hugh Cartwright et al.. Machine learning for molecular and materials science. Nature (2018) 559, 547-555. [原始条目](https://doi.org/10.1038/s41586-018-0337-2)。
-- 建议段落：`paper-outline.md:I1; si-outline.md:S7-P2`；用途：背景综述：性质预测与材料发现的联系，不替代本文实测结果。
+- 建议段落：`paper-outline.md:I1`；用途：背景综述：性质预测与材料发现的联系，不替代本文实测结果。
 - 阅读范围：Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.
 
 ## R02 — 材料ML背景
@@ -362,6 +362,6 @@
 ## R60 — 泛化边界
 
 - Kangming Li; Brian DeCost; Kamal Choudhary et al.. A critical examination of robustness and generalizability of machine learning prediction of materials properties. npj Computational Materials (2023) 9, 55. [原始条目](https://doi.org/10.1038/s41524-023-01012-9)。
-- 建议段落：`paper-outline.md:D4; si-outline.md:S7-P2`；用途：benchmark分数不等于鲁棒性/泛化。
+- 建议段落：`paper-outline.md:D4`；用途：benchmark分数不等于鲁棒性/泛化。
 - 阅读范围：Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.
 

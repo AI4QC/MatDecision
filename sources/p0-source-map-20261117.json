@@ -587,7 +587,7 @@
         "/home/sshusers/ting-hiuyu/jev/artifacts/phase3-p0-20261110/p0/figures/same_composition_pairs.svg",
         "/home/sshusers/ting-hiuyu/jev/artifacts/phase3-p0-20261110/p0/figures/same_composition_pairs.png"
       ],
-      "scientific_limits": "R source lines31-32 derives this from opposite_label_pair_summary.csv, not same_atom_pair_summary.csv; do not relabel old figure as strict matched-atom without verifying/rebuilding."
+      "scientific_limits": "Saved R source lines31-32 reads the broader opposite_label_pair_summary.csv, but all 18 existing plot CSV rows match the strict same_atom extraction in rank/sd/pairs (absolute tolerance 1e-12). The actual generation chain remains unverified, as do the pair definition and lineage of the old SVG/PNG. New figures continue to use the explicitly verified strict source and unit."
     },
     {
       "id": "same_composition_coverage",
