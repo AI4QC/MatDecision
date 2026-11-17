@@ -1,0 +1,93 @@
+General Learning of the Electric Response of Inorganic Materials
+https://journals.aps.org/prxintelligence/abstract/10.1103/b116-xy8k
+DOI 10.1103/b116-xy8k
+License CC-BY-4.0; all original authors listed in published-samples.json
+Selected verbatim text extraction only; no images reproduced.
+
+Original pdftotext -layout lines 45–60
+
+    Controlling how condensed matter responds to electric                  ern optical and nonlinear-optical phenomena, including bulk
+fields is central to chemistry, condensed-matter physics, and              and ferroelectric photovoltaic effects in noncentrosymmet-
+electronic engineering. It underpins technologies ranging                  ric crystals and hybrid perovskites [9–13], and they shape
+from gate oxides and interconnect dielectrics in micro-                    field effects in catalysis and electrochemistry via screening
+electronics to capacitors for power conversion, and to                     and interfacial polarization [14–18]. A general and trans-
+piezoelectrics and electro-optic crystals for sensing, imaging,            ferable way to predict P, Z ∗ , and α across chemistries
+and telecommunications [1–4]. Across these settings, per-                  and structures would therefore enable data-driven screening,
+formance is ultimately set by how a material redistributes                 finite-temperature simulations, and targeted optimization of
+charge and polarization under an applied field. Microscop-                 functional materials.
+ically, this response is encoded in the electric polarization                  Achieving this goal is especially challenging in insulat-
+P, Born effective charges Z ∗ , and polarizability tensors α,              ing crystals, where polarization is a geometric (Berry) phase
+which connect local bonding to macroscopic observables                     and is multivalued on a lattice of polarization quanta [5,6].
+such as dielectric permittivity, piezoelectric coefficients, and           Only differences in polarization are gauge invariant, so both
+ferroelectric response [5–8]. The same quantities also gov-                dataset construction and learning objectives must contend
+                                                                           with branch choice.
+
+Original pdftotext -layout lines 664–680
+material manifolds and (2) as the basis for our finite-field
+MLMD validations (Sec. IV). Specifically, for BaTiO3 we
+reproduce polarization hysteresis at 0 K, extracting coercive
+fields and remanent P; for α-SiO2 , we run long 300 K tra-
+jectories (∼200 ps) and compute infrared absorption from
+the Ṗ-Ṗ autocorrelation and Raman intensities from the α-α
+autocorrelation, assembling the complex dielectric function
+ε(ω) from time-domain response.
+
+                         IV. RESULTS
+    We organize our results in three parts. First, we show that
+fine-tuning a MACE foundation model on the MP-Dielectric
+and MP-Ferroelectric datasets yields a field-aware foundation,
+MACE-Field-MH-0, that preserves its original energy/force
+accuracy while acquiring transferable predictions of Berry             FIG. 3. OMAT-PBE replay-set parity for MACE-Field-MH-0.
+polarization, Born effective charges, polarizabilities, and de-     Parities on the 10 000-structure OMAT-PBE replay subset used for
+rived refractive indices across chemistry. Second, we use           multihead fine-tuning. Color bars show the log number of data
+
+Original pdftotext -layout lines 982–995
+                                                                            with DFPT and the Allegro-pol reference. The OMAT-
+“Expt.” are representative quartz dielectric benchmarks compiled by
+                                                                            based foundation model still produces a credible intrinsic
+He et al. [65] (experiment at 298 K). Peak positions are estimated
+                                                                            BaTiO3 hysteresis loop and a realistic quartz IR/dielectric
+from the plotted spectra with an uncertainty of ±10–20 cm−1 . The
+directly trained MACE-Field remains close to the Allegro-pol
+                                                                            response. Still, the mode-resolved Raman analysis indicates
+and DFPT references. At the same time, the foundation model is              that its Raman-activity distribution is not yet quantita-
+still somewhat softer and more polarizable, especially in the static        tively reliable. From a computational-science perspective,
+dielectric response.                                                        the framework is therefore not only a property regressor
+                                                                            but also a stable dynamical engine for comparative finite-
+Quantity     Allegro-pol Direct MFMH-0 DFPT (PBE) Expt.                     field simulations, with the Raman case providing a concrete
+                                                                            example of where targeted response supervision remains
+
+Original pdftotext -layout lines 307–320
+
+
+
+                                                                                                                             (t )
+    FIG. 1. MACE-field architecture. At message-passing layer t, MACE produces learned equivariant node features hα,kLM           , where L denotes the
+O(3) irrep order and k indexes channels. We occasionally refer to these latent tensors as “multipoles” only heuristically, because they transform
+like spherical tensors; they are not literal charge-density multipoles. A uniform external field E (irrep l = 1) couples to these features via a
+                                                                                  (t )
+fully connected tensor product (Clebsch-Gordan contraction) to form hα,kLM               ; an irrep-wise linear map W (t ) and a residual update yield
+field-aware features h̃α,kLM . Scalar components (L = 0) are read out at each layer and summed to give a rotationally invariant electric enthalpy
+                        (t )
+
+F . All dielectric observables are obtained as exact derivatives of this single scalar: polarization P = −−1 ∂F /∂E, Born effective charges
+  ∗
+
+Original pdftotext -layout lines 597–601
+
+                                                                   013006-8
+
+GENERAL LEARNING OF THE ELECTRIC RESPONSE OF …                                                        PRX INTELLIGENCE 1, 013006 (2026)
+
+
+Original pdftotext -layout lines 1240–1249
+MARTIN, GANOSE, KAPIL, LI, AND BUTLER                                                              PRX INTELLIGENCE 1, 013006 (2026)
+
+[41] M. A. Thomas, M. Brehm, R. Fligg, P. Vöhringer, and B.             [54] A. Jain, S. Ong, G. Hautier, W. Chen, W. Richards, S. Dacek,
+     Kirchner, Computing vibrational spectra from ab initio molec-           S. Cholia, D. Gunter, D. Skinner, G. Ceder, et al., Com-
+     ular dynamics, Phys. Chem. Chem. Phys. 15, 6608 (2013).                 mentary: The Materials Project: A materials genome approach
+[42] S. Luber, M. Iannuzzi, and J. Hutter, Raman spectra from                to accelerating materials innovation, APL Mater. 1, 011002
+     ab initio molecular dynamics and its application to liquid S-           (2013).
+     methyloxirane, J. Chem. Phys. 141, 094503 (2014).                  [55] P. Huck, A. Jain, D. Gunter, D. Winston, and K. A. Persson, in
+[43] Different quadrupole conventions exist (traced versus traceless         IEEE International Conference on e-Science (IEEE, Piscataway,
+     tensors, differing numerical factors). Our use of the multipole         NJ, 2015), pp. 535–541.

@@ -1,28 +1,103 @@
-# Claim–Evidence：Paper Outline v001
+# Claim–Evidence
 
-状态定义：**观测**＝本批读取的表/记录所报结果；**解释**＝对观测的有限推论；**假设**＝尚未验证的解释；**缺失**＝本批无法支撑。表中“观测”不代表本批重跑原始数据。
-定位约定：路径相对本批成果根；CSV 以完整筛选键＋列名定位，均值与区间不互换。来源 URL、字节数及 SHA-256 见 `sources/source-index.json`。
+## 来源与状态
 
-| ID / 论点及范围 | 精确来源与字段 | 状态、反例和支持边界 | 正文/SI及缺口 |
-|---|---|---|---|
-| C01 特定通用语义决策模型的材料域评测具有研究价值；有限“首次”是候选 | `sources/writing-plan.md:32–36,60–68`；`sources/novelty-search-record.md:3–15,19–25` | 解释＋历史检索记录；2026-11-10 检索未发现直接同类系统评测，不是不存在的证明。Jev 科学/材料语义案例、LLM 直接预测头、表格基础模型及图文融合已有先例 | I2/I3/I5；三模型定义依原始来源补核。“首次”投稿前刷新，不能声称本批完成实时文献核验 |
-| C02 纯决策模型表现依赖任务，D7 并非普遍领先 | `sources/phase2-performance.csv`，键 `task=expt_is_metal/glass, model=D0/D7/D8`，列 `raw_roc_auc_mean,raw_accuracy_mean,*_sd,seeds,folds`；传统基线取 `sources/published-three-objective-summary.csv`，键 `panel=composition_phase2,task=expt_is_metal/glass,model=Roost/LightGBM`，列 `auroc,accuracy` | 观测：金属性 D7 0.961376，Roost 0.956640，LightGBM 0.958136；Glass D7 0.886500，Roost 0.901179，LightGBM 0.930580。只支持本表探索性均值比较，不支持显著性或所有任务优胜 | R1/图1/表1；Phase 2 fold 0 模型选择必须说明。传统基线并非直接来自 phase2-performance.csv |
-| C03 结构任务中 THIS-THAT 与普通 LLM 的相对表现依读出和任务变化 | `sources/phase3-main-model-summary.csv`，键 `dataset=jarvis_mbj/jarvis_spillage, model=THIS-THAT C1/Qwen classifier C1/Qwen generation C1`，列 `raw_roc_auc_mean,raw_accuracy_mean,*_sd,run_names` | 观测：MBJ AUROC 0.961500/0.942644/0.961565；Spillage 0.829647/0.825007/0.813676。Qwen 分类头与标签生成是两个对照；MBJ 标签生成均值略高于 THIS-THAT，不是全面胜出或等效证明 | R1；生成概率的具体归一化/读出实现本批未核，Methods 留占位 |
-| C04 六组结构任务—骨干配置中融合平均 AUROC 高于两组成模型 | `sources/published-fusion-joint-gains.csv`，全部六行，键 `dataset=jarvis_mbj/jarvis_spillage,gnn=CGTNet/AtomNet/ALIGNN`，列 `raw_roc_auc_fusion/text/graph,raw_roc_auc_delta_text/graph,raw_accuracy_*`；交叉来源 `sources/phase3-main-model-summary.csv` | 观测：六组 ΔAUROC 对两基线全为正；MBJ＋AtomNet 0.969771、ACC 0.913163；Spillage＋ALIGNN 0.855080、ACC 0.785017。表内是三种子均值，不包含独立核实“18/18”的逐种子原数 | R2/图2/表1；18/18 只见计划叙述，本阶段改用六组均值主张；不要求新增训练 |
-| C05 配对区间支持不同强度的融合增量，不能全称显著 | `sources/p0-fusion_interval_summary.csv`，键 `dataset=jarvis_mbj/jarvis_spillage, family=fusion_vs_text/fusion_vs_graph, contrast=对应融合减基线, seed=pooled`，列 `delta_auc,delta_auc_lo/hi,delta_accuracy,delta_accuracy_lo/hi,n,n_groups,analysis_status`；`sources/p0-README.md:6,11–19` | 观测：12 个真实任务配对中，Spillage＋CGTNet 减文本 ΔAUROC 0.005877，区间 [-0.000562,0.011691] 跨零；其余 AUROC 区间下界为正。固定已有种子与划分，2000 次组 bootstrap，54 对照未作确认性多重校正 | R2/SI S2；区间是探索性条件区间，不证明新种子/新划分稳定性，不能把不跨零当确认性全域结论 |
-| C06 D8 提供较低记录开销，同时有精度代价 | `sources/published-three-objective-summary.csv`，键 `panel=composition_phase2,task=expt_is_metal/glass,model=THIS-THAT 1.0/JevEmbed 0.6B`，列 `auroc,p50_ms,training_gpu_hours`；训练开销口径 `sources/writing-plan.md:137–146` | 观测/派生：p50 下降 37.7606%/37.6385%；GPU·h 下降 27.3677%/38.0112%；AUROC 下降 0.009838/0.026755。GPU·h 是单次运行均值。D8 不是全基线最快：Roost 约14 ms | R3/图3；设备/训练预算/测量范围由已有日志补核；表中 LightGBM 开销空缺不能填零 |
-| C07 融合开销与收益共同评价；独立 GNN 可更快 | `sources/phase3-main-model-summary.csv`，键 `dataset=jarvis_mbj,model=THIS-THAT C1/THIS-THAT + AtomNet/AtomNet`，列 `bench_p50_ms_mean,benchmark_gpu_by_seed`；`sources/phase3-report-readme.md:11` | 观测/派生：91.9860→99.9327 ms，增8.6390%，独立 AtomNet 8.9450 ms。CGTNet 单模态 seed17 为4090、其他4090 D，整体主表非严格同硬件榜。该代表对均记4090 D仍不证明所有软件/输入计时条件一致 | R3/图3；不与 MatterChat 文献条件算速度比，不把 p50 直接称完整部署端到端开销 |
-| C08 融合改善平均总体概率评分，但不保证所有校准指标改善 | `sources/published-fusion-joint-gains.csv` 全部六行，列 `cal_nll_fusion/text/graph,cal_brier_fusion/text/graph,cal_ece_*,cal_nll_relative_reduction_vs_text_percent,cal_brier_relative_reduction_vs_text_percent`；Phase 2 原始/校准及筛选列见 `sources/phase2-performance.csv` 的 `raw_*/cal_*`；曲线存在记录 `sources/p0-README.md:7` | 观测：六组融合校准后平均NLL/Brier均低于两基线；MBJ＋AtomNet对文本降11.9871%/12.9812%。反例：Spillage＋CGTNet ECE 0.022133，高于文本0.021117及图0.020034；＋AtomNet也有ECE反例。NLL/Brier不是纯校准指标，无其配对区间；不称统计显著或OOD可靠 | R4/图4/SI S4；本批未包含Phase 3原始评分、具体可靠性/风险曲线表，正式定量筛选结论待核已有产物；不能假定集成收益 |
-| C09 两阶段的验证与汇总协议不同 | `sources/writing-plan.md:94–101,105,224–228`；`sources/phase3-main-model-summary.csv` 的 `n_seeds,seeds,test_n,train_n,split_hash,rows_sha256,benchmark_gpu_by_seed`；`sources/phase3-report-readme.md:11,22`；`sources/p0-README.md:6,19` | 观测/记录：Phase 2 三种子，每种子先五折等权平均；fold0曾参与模型选择。Phase3组成分组固定测试集，三种子17/42/2026；MBJ测试3639、Spillage2287，组数2824/1951。种子SD不是总体CI；三种子不能当三份独立测试样本 | Methods及各结果必要脚注；不跨阶段合并时延或样本，输入副本相同行内容/划分哈希不自动等于字节相同 |
-| C10 C0/C1/C2体现表示依赖，不能证明几何无用或等效 | `sources/phase3-information-summary.csv` 键 `dataset,family,contrast`，列 `auc_delta_mean,accuracy_delta_mean`；`sources/p0-information_interval_summary.csv` 同键（family增加 `information_` 前缀），列 `delta_auc,delta_auc_lo/hi,acc_a/b` | 观测：D0 MBJ C1−C0 Δ0.009688 [0.006152,0.013394]，C2−C1 −0.003558 [-0.006315,-0.000763]；Spillage两对照区间跨零。普通分类头MBJ C2−C1为正，不能概括所有文本模型坐标均无效。匹配批次基线ACC与主表可不同 | SI S6/D4；只解释已测表示与训练条件，因果机制是未验证假设，先核匹配运行再拼图 |
-| C11 低数据量的融合优势并不普遍 | `sources/phase3-lowdata-summary.csv` 全20行；键 `training_percent=1/10,dataset,model=d0/f1/gnn/qwen_classifier/qwen_generation`，列 `train_n,test_n,raw_roc_auc_mean,raw_accuracy_mean,cal_nll_mean`；测试ID说明 `sources/p0-README.md:9` | 观测：1% MBJ融合AUROC0.794287低于文本0.796668，Spillage融合0.544088低于文本0.623880；10%两任务融合更高。训练数MBJ108/1077、Spillage69/681。ACC与AUROC可能给出不同印象，不能只选有利指标 | SI S5，支撑D3适用条件；3种子未证明普适样本效率，原始同测试ID核验是历史记录，本批未再读取逐样本 |
-| C12 合成任务给出方法能力边界，不能替代真实材料证据 | `sources/phase3-synthetic-summary.csv` 全18行，键 `dataset=alpha_0/alpha_0p5/alpha_1,model`，列 `raw_accuracy_mean,raw_roc_auc_mean,cal_*`；`sources/p0-fusion_interval_summary.csv` 的三条alpha对照 | 观测：alpha_0 D0 C2 AUROC0.502919，CGTNet0.993604，融合0.994515；alpha_1 多模型接近满分。alpha_0/0p5融合ACC可低于图。alpha定义与生成机制本批未纳入，不能补造其物理意义 | SI S6；需要引用已有生成定义后解释；不能声称分布外泛化或真实材料结构理解 |
-| C13 30项机制对照是混合证据等级的补充诊断 | `sources/phase3-mechanism-results.csv` 全30行，键 `name`，列 `protocol,samples,accuracy,reference_accuracy,accuracy_difference,shared_summary_path,shared_predictions_path`；`sources/phase3-mechanism-summary.csv` 全10行 `dataset,intervention,protocols`；`sources/phase3-report-readme.md:11`；`sources/p0-README.md:19` | 观测：29条strict_original_baseline标签，1条MBJ seed42 zero_graph_embedding为独立配对诊断；README另记MBJ seed17漂移，故strict标签不能消除漂移警告。Spillage seed17干预可略升ACC；alpha1全部不变。不能称全部实验同一等级或所有干预均降精度 | SI S7/D4；留存全部30项及路径，不能将干预敏感性等同几何因果归因，不因弱化正文而抹掉限制 |
-| C14 文献、复现方法与公开数据可用性仍有本批边界 | `sources/writing-plan.md:260–270` 给出参考文献/结果线索；`sources/phase3-report-readme.md:13–22` 和 `sources/p0-README.md:21–23` 给出共享路径 | 缺失/待核：本批未重读原论文、模型配置/许可证、标签阈值、完整计时和公开存储安排；已有文献线索不等于原论文核验。私有共享原始路径是定位信息，不保证外部访问 | 引言、Methods、Availability占位；使用已有记录补写，不要求新增训练，不伪造文献或公共链接 |
+- 科研结果来源：本成果`sources/`内既有固定摘要，以及`p0-source-map-20261117.json`所固定的现有P0曲线/指标表；不是本轮重新运行模型。
+- 外部文献来源：`sources/references-20261117.json`的R01–R60，记录元数据、原始摘要/局部来源的阅读层级与简明支持转述；不等于60篇全文已读。
+- PR5来源：`sources/pr5-20261117/source-index.json`所列全部11改动文件和PR元数据；计划、方法与结果分别对待。
+- 观测＝已读源表或完成记录；解释＝在限定条件下的推论；假设＝尚未验证；缺失＝不能据现有材料作为结果。Paper/Figure/SI纲的图号是规划编号。
 
-## 结论强度规则
+## 主要论点与证据定位
 
-- 正文可以写六组配置的均值方向、代表性效应和探索性配对区间；不能把这些拼成统一确认性显著性结论。
-- 不把不同模型最优的精度、速度和概率分数合成一个不存在的“最优系统”。
-- 不显著不等于等效；类别概率不等于认知不确定性分解；既有分类结果不等于回归、OOD或实验发现验证。
-- 任何待补项都可通过补查已有记录、缩小/删除结论解决；本阶段没有授权新增昂贵计算。
+### C01｜研究对象与贡献范围
+
+- 状态：研究定位/有限解释；主文P1–P3、I4、I6。
+- 来源：`sources/writing-plan.md:32–36,60–84,209–228`；THIS-THAT定义R31、科学语义Jev背景R32。
+- 边界：系统评估特定模型类别，不声称首次全部材料AI、分类头或图文融合。历史新颖性检索不是实时优先权证明。
+
+### C02｜纯决策模型具有任务依赖性
+
+- 状态：观测；主文R1-P1/P2、图2a。
+- 来源：`sources/phase2-performance.csv`键`task=expt_is_metal/glass,model=D0/D7/D8`列`raw_roc_auc_mean/sd,raw_accuracy_mean/sd`；传统基线取`published-three-objective-summary.csv`的`panel=composition_phase2,task,model`及`auroc,accuracy`。
+- 反例：Glass中D7均值低于Roost/LightGBM；金属性D7更高均值不能自动称显著，Phase2 fold0选择具有探索性。
+
+### C03｜普通LLM对照必须按读出和任务区分
+
+- 状态：观测；主文R1-P3、图2b。
+- 来源：`sources/phase3-main-model-summary.csv`键`dataset,model=THIS-THAT C1/Qwen classifier C1/Qwen generation C1`，`raw_roc_auc_mean/sd,raw_accuracy_mean/sd`。
+- 反例：MBJ标签生成AUROC均值略高于THIS-THAT，不能声称决策模型全面超越普通LLM；接近均值不证明等效。
+
+### C04｜六组结构配置的融合均值增量
+
+- 状态：观测；主文R2-P1/P2、图3a、表1。
+- 来源：`sources/published-fusion-joint-gains.csv`全部六行，键`dataset,gnn`列`raw_roc_auc_fusion/text/graph,raw_accuracy_*`；与主表按模型精确对应。
+- 边界：均值表不独立支持18个逐种子对照全部改善；不把AUROC增量直接命名为原子几何的信息贡献。
+
+### C05｜配对效应的统计支持依配置变化
+
+- 状态：观测/条件推断；主文R2-P2/P3、图3b–c、SI S2。
+- 来源：`sources/p0-fusion_interval_summary.csv`键`dataset=jarvis_mbj/jarvis_spillage,family=fusion_vs_text/fusion_vs_graph,seed=pooled,contrast`，`delta_auc,delta_auc_lo/hi,n,n_groups`；完整源`P0/paired_intervals.csv`。
+- 反例/边界：Spillage＋CGTNet减文本区间跨零；2000次组bootstrap条件于已有种子和划分，未作确认性多重比较校正。McNemar未调组相关，TOST/等效/DeLong/BH均非现有实施结论。[R52–R55]
+
+### C06｜轻量模型开销下降伴随精度代价
+
+- 状态：观测/均值派生；主文R3-P2、图4a/c。
+- 来源：`sources/published-three-objective-summary.csv`键`panel=composition_phase2,task,model=THIS-THAT 1.0/JevEmbed 0.6B`列`auroc,p50_ms,training_gpu_hours`；单次开销口径见写作计划137–146行。
+- 边界：p50下降约38%同时AUROC下降；不是所有模型最快，GPU·h是单次运行均值，LightGBM缺记录不填0。
+
+### C07｜融合提供预测收益但需额外开销
+
+- 状态：观测/均值派生；主文R3-P1/P3/P4、图4b。
+- 来源：`sources/phase3-main-model-summary.csv`键`dataset,model`列`bench_p50_ms_mean/sd,benchmark_gpu_by_seed`；硬件限制`phase3-report-readme.md:11`。
+- 反例/边界：独立GNN记录更短时延不代表经过统计检验；CGTNet含4090/4090D，整体不是严格同硬件速度榜，不与外部论文计算跨条件加速比。
+
+### C08｜总体概率评分改善不等于所有校准指标改善
+
+- 状态：观测；主文R4-P1/P2、图5a–c。
+- 来源：`sources/published-fusion-joint-gains.csv`的`cal_nll_*,cal_brier_*,cal_ece_*`；`sources/pr5-20261117/p0-extracts/main-probability-summary.csv`按`dataset,model,phase`给原始/校准均值与种子SD。
+- 反例：Spillage＋CGTNet和＋AtomNet的ECE可高于两单模态；六组均值NLL/Brier改善无对应配对区间，不称全部统计显著。
+- 定义：NLL/Brier为总体概率评分，ECE为特定分箱校准误差；Brier历史R42与公式/评分含义R43分工，不能据R42有限阅读冒称已读1950全文。
+
+### C09｜可靠性与筛选已有真实源表，仍需按口径作有限解释
+
+- 状态：已完成后处理/待按新图纲重绘；主文R4-P2/P3、图5c–d、SI S3。
+- 来源：`P0/reliability_plot_source.csv`键`dataset,model,phase,bin`列`confidence,accuracy`；`P0/risk_plot_source.csv`键`dataset,model,requested`列`coverage,risk`；`P0/reliability_metrics.csv`列`ece15,nll,brier,tie_aware_aurc,risk80,risk80_actual_coverage`。
+- 聚合：可靠性按bin样本数加权种子合并；风险在每run取首个达到请求覆盖的完整置信度块后平均种子，calibrated源不冒充raw源。均非种子概率集成。
+- 边界：现有表可以画图，不因此宣称所有覆盖率融合获胜；单次概率和校准不提供认知不确定性、OOD或覆盖保证。[R41, R44–R51]
+
+### C10｜输入变化呈模型与任务依赖
+
+- 状态：观测/有限解释；SI S5、FS5a。
+- 来源：`sources/phase3-information-summary.csv`及`p0-information_interval_summary.csv`，键`dataset,family,contrast`，列`auc_delta_mean/delta_auc,delta_auc_lo/hi`。
+- 反例/边界：Qwen分类头有C2正向差值；不显著不等效，C1新增多量；匹配批次ACC与主表可不同，不能按模型名嫁接。R27只作相关背景。
+
+### C11｜低数据量优势并不普遍
+
+- 状态：观测；SI S4、FS4。
+- 来源：`sources/phase3-lowdata-summary.csv`全部20行，键`training_percent,dataset,model`，`train_n,test_n,raw_roc_auc_mean/sd,raw_accuracy_mean/sd`；100%来自主表，测试ID一致性为P0既有记录。
+- 反例：1%两任务融合AUROC均低于文本；10%结果不能代表全部数据比例。历史Phase2家族/F2结果与主协议分图。
+
+### C12｜合成任务是能力诊断而非真实材料几何因果证明
+
+- 状态：观测/有限解释；SI S6-P1、FS6a。
+- 来源：`sources/phase3-synthetic-summary.csv`键`dataset=alpha_0/alpha_0p5/alpha_1,model`，`raw_roc_auc_mean/sd,raw_accuracy_mean/sd,cal_nll_mean`。
+- 反例/边界：仅三个alpha观测，融合ACC可不及图；完整alpha扫描未正式完成。改编/生成细节需按已有定义，R27背景不能替代本稿标签机制。
+
+### C13｜机制诊断与基线限制必须保留
+
+- 状态：观测/混合证据等级；SI S6-P2/P4、FS6b。
+- 来源：`sources/phase3-mechanism-results.csv`全部30行，`name,protocol,accuracy,reference_accuracy,accuracy_difference,shared_*`；`P0/paired_intervals.csv`的机制族及诊断标记；`sources/phase3-report-readme.md:11`漂移警告。
+- 边界：29条strict标签、1条独立配对诊断；MBJ seed17漂移不因精度门槛而消除。图错配可改变组成，概率/精度差不能唯一归因几何；R35仅为相近重复性背景。
+
+### C14｜补充输入审计、结构对与公开定位的边界
+
+- 状态：部分已完成后处理、部分事实待整理；SI S5–S7。
+- 来源：`P0/token_budget_summary.csv`、`token_independent_crosscheck.json`、`training_curves.csv`、`same_atom_pair_summary.csv`、`same_composition_coverage.csv`；字段/哈希见新source-map。
+- 边界：零超预算不证明理解坐标，训练曲线不证明最优收敛；结构对可重叠、供体覆盖不等于新对照训练完成。旧`pair_ranking_plot_source`来自宽松配对，严格同原子数需新紧凑提取。
+- 可用性：共享原始路径在README及索引；公共DOI、派生权重再分发和所有新图源数据尚不能从PR草稿直接宣称完成。
+
+## 结果、解释与未完成项的分工
+
+- P0已完成：既有模型后处理的概率/曲线、输入审计、配对统计和结构对摘要；这些状态已更新，不沿用v001“曲线未纳入”的缺口。
+- 尚非正式科研结果：新视图预测、完整alpha扫描、新划分、严格三骨干反事实重训、容量头/集成及确认性登记；准备与smoke均不当结果。
+- 详细PR5逐项采用/拒绝依据见`pr5-si-assessment.md`；目标期刊样例只用于论证与图表组织，不提供本文科学结果支持。

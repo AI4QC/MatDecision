@@ -1,0 +1,293 @@
+[
+  {
+    "name": "electric-response",
+    "doi": "10.1103/b116-xy8k",
+    "url": "https://harvest.aps.org/v2/journals/articles/10.1103/b116-xy8k/fulltext",
+    "article_url": "https://journals.aps.org/prxintelligence/abstract/10.1103/b116-xy8k",
+    "retrieved_date": "2026-11-17",
+    "http_status": 200,
+    "pdf_bytes": 3357310,
+    "pdf_sha256": "2f2e8a688e58a745a61efa9d5ba680e16c37a328ac7f0d9ac705f825cd3f5259",
+    "text_sha256": "f6ee17495863ed8dca63f0d6e0ab17913c64f202d3fafe6e5e966f9c5b63847b",
+    "scratch_pdf": "/tmp/matdecision-prx-style-20261117/electric-response.pdf",
+    "scratch_text": "/tmp/matdecision-prx-style-20261117/electric-response.txt",
+    "official_metadata": {
+      "id": "10.1103/b116-xy8k",
+      "title": {
+        "value": "General Learning of the Electric Response of Inorganic Materials",
+        "format": "html"
+      },
+      "articleType": "article",
+      "journal": {
+        "id": "PRXINTELLIGENCE",
+        "abbreviatedName": "PRX Intelligence",
+        "name": "PRX Intelligence"
+      },
+      "volume": {
+        "number": "1"
+      },
+      "issue": {
+        "number": "1"
+      },
+      "identifiers": {
+        "doi": "10.1103/b116-xy8k"
+      },
+      "date": "2026-07-28",
+      "rights": {
+        "rightsStatement": "Published by the American Physical Society",
+        "copyrightYear": 2026,
+        "copyrightHolders": [],
+        "creativeCommons": true,
+        "licenses": [
+          {
+            "url": "https://creativecommons.org/licenses/by/4.0/",
+            "licenseStatement": "Published by the American Physical Society under the terms of the <a href=\"https://creativecommons.org/licenses/by/4.0/\">Creative Commons Attribution 4.0 International</a> license. Further distribution of this work must maintain attribution to the author(s) and the published article's title, journal citation, and DOI."
+          }
+        ]
+      },
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Bradley A. A. Martin",
+          "firstname": "Bradley A. A.",
+          "surname": "Martin",
+          "affiliationIds": [
+            "a1"
+          ]
+        },
+        {
+          "type": "Person",
+          "name": "Alex M. Ganose",
+          "firstname": "Alex M.",
+          "surname": "Ganose",
+          "affiliationIds": [
+            "a2"
+          ]
+        },
+        {
+          "type": "Person",
+          "name": "Venkat Kapil",
+          "firstname": "Venkat",
+          "surname": "Kapil",
+          "affiliationIds": [
+            "a3"
+          ]
+        },
+        {
+          "type": "Person",
+          "name": "Tingwei Li",
+          "firstname": "Tingwei",
+          "surname": "Li",
+          "affiliationIds": [
+            "a4"
+          ]
+        },
+        {
+          "type": "Person",
+          "name": "Keith T. Butler",
+          "firstname": "Keith T.",
+          "surname": "Butler",
+          "affiliationIds": [
+            "a1"
+          ]
+        }
+      ],
+      "pageStart": "013006",
+      "numPages": 20
+    },
+    "metadata_sha256": "945040b7b6911d458f7a88f103c40a810ee52a4ea1dc4078ecfdecbd40ff50e5",
+    "metadata_url": "https://harvest.aps.org/v2/journals/articles/10.1103/b116-xy8k",
+    "retained_extract": "electric-response-selected-extract.txt",
+    "retained_extract_sha256": "65cd3d46e9972ca2e8f07ed7039c68d773326153761831797ebed78d994cf027",
+    "actual_reading_scope": [
+      "PDF pp.1–3 unnumbered Introduction (text 1–146)",
+      "Complete Results IV and Discussion V (text 650–1150; truncated portion 955–990 reread)",
+      "All Fig.1–12 captions; Fig.1 text307–320 and Fig.2 text597–601 additionally read",
+      "Supplemental citation [46] scope text1240–1249; SI PDF itself not read"
+    ],
+    "not_read": "Full theory/method derivations outside listed ranges, entire reference bibliography, separate supplemental files; no reproduction/validation of scientific results."
+  },
+  {
+    "name": "probabilistic-denoising",
+    "doi": "10.1103/yh1d-64cc",
+    "url": "https://harvest.aps.org/v2/journals/articles/10.1103/yh1d-64cc/fulltext",
+    "article_url": "https://journals.aps.org/prxintelligence/abstract/10.1103/yh1d-64cc",
+    "retrieved_date": "2026-11-17",
+    "http_status": 200,
+    "pdf_bytes": 1167744,
+    "pdf_sha256": "7cdb5f83e33710924378a3c14c702aaffa883902cb913b6439c6296ce3136122",
+    "text_sha256": "c1947f65f5d43ddb00956222e3010d1e85c88eb01a20c9c0226058df2d00f3d8",
+    "scratch_pdf": "/tmp/matdecision-prx-style-20261117/probabilistic-denoising.pdf",
+    "scratch_text": "/tmp/matdecision-prx-style-20261117/probabilistic-denoising.txt",
+    "official_metadata": {
+      "id": "10.1103/yh1d-64cc",
+      "title": {
+        "value": "Probabilistic Denoising for Reliable Signal Extraction in Spectroscopy",
+        "format": "html"
+      },
+      "articleType": "article",
+      "journal": {
+        "id": "PRXINTELLIGENCE",
+        "abbreviatedName": "PRX Intelligence",
+        "name": "PRX Intelligence"
+      },
+      "volume": {
+        "number": "1"
+      },
+      "issue": {
+        "number": "2"
+      },
+      "identifiers": {
+        "doi": "10.1103/yh1d-64cc",
+        "arxiv": "arXiv:2605.07819"
+      },
+      "date": "2026-10-20",
+      "rights": {
+        "rightsStatement": "Published by the American Physical Society",
+        "copyrightYear": 2026,
+        "copyrightHolders": [],
+        "creativeCommons": true,
+        "licenses": [
+          {
+            "url": "https://creativecommons.org/licenses/by/4.0/",
+            "licenseStatement": "Published by the American Physical Society under the terms of the <a href=\"https://creativecommons.org/licenses/by/4.0/\">Creative Commons Attribution 4.0 International</a> license. Further distribution of this work must maintain attribution to the author(s) and the published article's title, journal citation, and DOI."
+          }
+        ]
+      },
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Younsik Kim",
+          "firstname": "Younsik",
+          "surname": "Kim",
+          "affiliationIds": [
+            "a1"
+          ]
+        },
+        {
+          "type": "Person",
+          "name": "Changyoung Kim",
+          "firstname": "Changyoung",
+          "surname": "Kim",
+          "affiliationIds": [
+            "a1"
+          ]
+        }
+      ],
+      "pageStart": "023005",
+      "numPages": 8
+    },
+    "metadata_sha256": "97549b736c863ceea5710e7fdebd0c7e8c0162ef71f84ecf0dbf27b6d2933394",
+    "metadata_url": "https://harvest.aps.org/v2/journals/articles/10.1103/yh1d-64cc",
+    "retained_extract": "probabilistic-denoising-selected-extract.txt",
+    "retained_extract_sha256": "fb89c76b3078265743c8361f09428e5cd1333965354b4bbd9119842b4fb13a7e",
+    "actual_reading_scope": [
+      "PDF pp.1–7 text1–355: complete unnumbered Introduction, Results I, Discussion II; Methods also read",
+      "All Fig.1–5 captions",
+      "Supplemental citation [12] scope text375–385; SI PDF itself not read"
+    ],
+    "not_read": "Full theory/method derivations outside listed ranges, entire reference bibliography, separate supplemental files; no reproduction/validation of scientific results."
+  },
+  {
+    "name": "particle-flow",
+    "doi": "10.1103/v5n3-d3tn",
+    "url": "https://harvest.aps.org/v2/journals/articles/10.1103/v5n3-d3tn/fulltext",
+    "article_url": "https://journals.aps.org/prxintelligence/abstract/10.1103/v5n3-d3tn",
+    "retrieved_date": "2026-11-17",
+    "http_status": 200,
+    "pdf_bytes": 2138088,
+    "pdf_sha256": "d864c10ebb3502e59cb96758a0d44fdb831451f3fde93edef35d27e239d30fee",
+    "text_sha256": "2880ebc8a1f7cc75af03d3041e530b50c5ee5486b5c9324ad5ea8bb45aa7fc73",
+    "scratch_pdf": "/tmp/matdecision-prx-style-20261117/particle-flow.pdf",
+    "scratch_text": "/tmp/matdecision-prx-style-20261117/particle-flow.txt",
+    "official_metadata": {
+      "id": "10.1103/v5n3-d3tn",
+      "title": {
+        "value": "Machine-Learned Particle Flow as a Foundation Model for Collider Physics",
+        "format": "html"
+      },
+      "articleType": "article",
+      "journal": {
+        "id": "PRXINTELLIGENCE",
+        "abbreviatedName": "PRX Intelligence",
+        "name": "PRX Intelligence"
+      },
+      "volume": {
+        "number": "1"
+      },
+      "issue": {
+        "number": "2"
+      },
+      "identifiers": {
+        "doi": "10.1103/v5n3-d3tn",
+        "arxiv": "arXiv:2606.14373"
+      },
+      "date": "2026-11-04",
+      "rights": {
+        "rightsStatement": "Published by the American Physical Society",
+        "copyrightYear": 2026,
+        "copyrightHolders": [],
+        "creativeCommons": true,
+        "licenses": [
+          {
+            "url": "https://creativecommons.org/licenses/by/4.0/",
+            "licenseStatement": "Published by the American Physical Society under the terms of the <a href=\"https://creativecommons.org/licenses/by/4.0/\">Creative Commons Attribution 4.0 International</a> license. Further distribution of this work must maintain attribution to the author(s) and the published article's title, journal citation, and DOI."
+          }
+        ]
+      },
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Farouk Mokhtar",
+          "firstname": "Farouk",
+          "surname": "Mokhtar",
+          "affiliationIds": [
+            "a1",
+            "a2"
+          ]
+        },
+        {
+          "type": "Person",
+          "name": "Joosep Pata",
+          "firstname": "Joosep",
+          "surname": "Pata",
+          "affiliationIds": [
+            "a3"
+          ]
+        },
+        {
+          "type": "Person",
+          "name": "Michael Kagan",
+          "firstname": "Michael",
+          "surname": "Kagan",
+          "affiliationIds": [
+            "a4"
+          ]
+        },
+        {
+          "type": "Person",
+          "name": "Javier Duarte",
+          "firstname": "Javier",
+          "surname": "Duarte",
+          "affiliationIds": [
+            "a1"
+          ]
+        }
+      ],
+      "pageStart": "023012",
+      "numPages": 15
+    },
+    "metadata_sha256": "25462b7bdaca2f704787c93739c98a2b049b9ad2622ffca80e30b9a3a08aa662",
+    "metadata_url": "https://harvest.aps.org/v2/journals/articles/10.1103/v5n3-d3tn",
+    "retained_extract": "particle-flow-selected-extract.txt",
+    "retained_extract_sha256": "5e2504150b3e671354c0c41a70656b3c4f4a81d270bd45a11ec035d7954041e8",
+    "actual_reading_scope": [
+      "Complete Introduction I (text1–140)",
+      "Complete Results for tasks IV E, V C, VI E (text350–422,435–503,560–735)",
+      "Complete Discussion VII and Conclusion VIII (text616–733)",
+      "All main Fig.1–8 captions, Fig.2 additionally read text177–190",
+      "Appendix A/B with Fig.9–14 read text735–885; evaluation design text204–286"
+    ],
+    "not_read": "Full theory/method derivations outside listed ranges, entire reference bibliography, separate supplemental files; no reproduction/validation of scientific results."
+  }
+]

@@ -1,0 +1,650 @@
+{
+  "snapshot_date": "2026-11-17",
+  "scope": "Existing P0 scientific source tables read in full; paths and SHA freeze source identity. No new model evaluation/training; compact extracts only aggregate existing per-run metrics. Raw risk_coverage.csv not copied.",
+  "records": [
+    {
+      "id": "paired_intervals",
+      "path": "/home/sshusers/ting-hiuyu/jev/artifacts/phase3-p0-20261110/p0/paired_intervals.csv",
+      "sha256": "da6f1078028c72c307d6caa163c3af19e0f85d23085f89b1928825741766b328",
+      "bytes": 88104,
+      "data_rows": 216,
+      "columns": [
+        "dataset",
+        "family",
+        "contrast",
+        "seed",
+        "n",
+        "n_groups",
+        "acc_a",
+        "acc_b",
+        "a_only_correct",
+        "b_only_correct",
+        "mcnemar_p",
+        "mean_tv",
+        "delta_accuracy",
+        "delta_auc",
+        "delta_p_true",
+        "delta_accuracy_lo",
+        "delta_auc_lo",
+        "delta_p_true_lo",
+        "delta_accuracy_hi",
+        "delta_auc_hi",
+        "delta_p_true_hi",
+        "seed_sd_accuracy",
+        "seeds_negative",
+        "mechanism_protocol",
+        "reference_matches_saved_run",
+        "analysis_status",
+        "mcnemar_scope",
+        "contains_independent_diagnostic",
+        "all_reference_accuracy_matches_saved"
+      ],
+      "coverage": {
+        "dataset": [
+          "alpha_0",
+          "alpha_0p5",
+          "alpha_1",
+          "jarvis_mbj",
+          "jarvis_spillage"
+        ],
+        "family": [
+          "c2_vs_c0",
+          "fusion_vs_graph",
+          "fusion_vs_text",
+          "information_d0",
+          "information_qwen_classifier",
+          "information_qwen_generation",
+          "mechanism_mismatched_vs_zero",
+          "mechanism_vs_reference",
+          "text_vs_graph"
+        ]
+      },
+      "existing_figures": [
+        "/home/sshusers/ting-hiuyu/jev/artifacts/phase3-p0-20261110/p0/figures/fusion_intervals.svg",
+        "/home/sshusers/ting-hiuyu/jev/artifacts/phase3-p0-20261110/p0/figures/fusion_intervals.png",
+        "/home/sshusers/ting-hiuyu/jev/artifacts/phase3-p0-20261110/p0/figures/information_intervals.svg",
+        "/home/sshusers/ting-hiuyu/jev/artifacts/phase3-p0-20261110/p0/figures/information_intervals.png"
+      ],
+      "scientific_limits": "Exploratory group bootstrap given saved seeds and split; no confirmatory multiplicity correction. McNemar not group-adjusted. Not NLL/Brier intervals."
+    },
+    {
+      "id": "fusion_interval_summary",
+      "path": "/home/sshusers/ting-hiuyu/jev/artifacts/phase3-p0-20261110/p0/fusion_interval_summary.csv",
+      "sha256": "5aa60538df2b4003232682855e190e0d16f52fcdffef56373227bea22499940d",
+      "bytes": 7105,
+      "data_rows": 15,
+      "columns": [
+        "dataset",
+        "family",
+        "contrast",
+        "seed",
+        "n",
+        "n_groups",
+        "acc_a",
+        "acc_b",
+        "a_only_correct",
+        "b_only_correct",
+        "mcnemar_p",
+        "mean_tv",
+        "delta_accuracy",
+        "delta_auc",
+        "delta_p_true",
+        "delta_accuracy_lo",
+        "delta_auc_lo",
+        "delta_p_true_lo",
+        "delta_accuracy_hi",
+        "delta_auc_hi",
+        "delta_p_true_hi",
+        "seed_sd_accuracy",
+        "seeds_negative",
+        "mechanism_protocol",
+        "reference_matches_saved_run",
+        "analysis_status",
+        "mcnemar_scope",
+        "contains_independent_diagnostic",
+        "all_reference_accuracy_matches_saved",
+        "label"
+      ],
+      "coverage": {
+        "dataset": [
+          "alpha_0",
+          "alpha_0p5",
+          "alpha_1",
+          "jarvis_mbj",
+          "jarvis_spillage"
+        ],
+        "family": [
+          "fusion_vs_graph",
+          "fusion_vs_text"
+        ]
+      },
+      "existing_figures": [
+        "/home/sshusers/ting-hiuyu/jev/artifacts/phase3-p0-20261110/p0/figures/fusion_intervals.svg",
+        "/home/sshusers/ting-hiuyu/jev/artifacts/phase3-p0-20261110/p0/figures/fusion_intervals.png"
+      ],
+      "scientific_limits": "Use exact keys and matching report protocol; file presence is not a new raw data audit."
+    },
+    {
+      "id": "information_interval_summary",
+      "path": "/home/sshusers/ting-hiuyu/jev/artifacts/phase3-p0-20261110/p0/information_interval_summary.csv",
+      "sha256": "55f4a8407eaae47b65b98b11134eba68c7209b5bcee2576adb084cbcddf87c17",
+      "bytes": 7610,
+      "data_rows": 18,
+      "columns": [
+        "dataset",
+        "family",
+        "contrast",
+        "seed",
+        "n",
+        "n_groups",
+        "acc_a",
+        "acc_b",
+        "a_only_correct",
+        "b_only_correct",
+        "mcnemar_p",
+        "mean_tv",
+        "delta_accuracy",
+        "delta_auc",
+        "delta_p_true",
+        "delta_accuracy_lo",
+        "delta_auc_lo",
+        "delta_p_true_lo",
+        "delta_accuracy_hi",
+        "delta_auc_hi",
+        "delta_p_true_hi",
+        "seed_sd_accuracy",
+        "seeds_negative",
+        "mechanism_protocol",
+        "reference_matches_saved_run",
+        "analysis_status",
+        "mcnemar_scope",
+        "contains_independent_diagnostic",
+        "all_reference_accuracy_matches_saved"
+      ],
+      "coverage": {
+        "dataset": [
+          "jarvis_mbj",
+          "jarvis_spillage"
+        ],
+        "family": [
+          "information_d0",
+          "information_qwen_classifier",
+          "information_qwen_generation"
+        ]
+      },
+      "existing_figures": [
+        "/home/sshusers/ting-hiuyu/jev/artifacts/phase3-p0-20261110/p0/figures/information_intervals.svg",
+        "/home/sshusers/ting-hiuyu/jev/artifacts/phase3-p0-20261110/p0/figures/information_intervals.png"
+      ],
+      "scientific_limits": "Use exact keys and matching report protocol; file presence is not a new raw data audit."
+    },
+    {
+      "id": "reliability_metrics",
+      "path": "/home/sshusers/ting-hiuyu/jev/artifacts/phase3-p0-20261110/p0/reliability_metrics.csv",
+      "sha256": "a714ec97fe499d34d4ab13dc20282a9220e1df5031f6b21441b5c5c9e315b50f",
+      "bytes": 101132,
+      "data_rows": 506,
+      "columns": [
+        "run",
+        "task",
+        "seed",
+        "phase",
+        "n",
+        "accuracy",
+        "ece15",
+        "nll",
+        "brier",
+        "tie_aware_aurc",
+        "risk80",
+        "risk80_actual_coverage"
+      ],
+      "coverage": {
+        "task": [
+          "geometry_probe_alpha_0",
+          "geometry_probe_alpha_0p5",
+          "geometry_probe_alpha_1",
+          "phase2_jarvis_mbj",
+          "phase2_jarvis_spillage"
+        ],
+        "phase": [
+          "calibrated",
+          "raw"
+        ],
+        "matched_main_models": [
+          "ALIGNN",
+          "AtomNet",
+          "CGTNet",
+          "Qwen classifier C1",
+          "Qwen generation C1",
+          "THIS-THAT + ALIGNN",
+          "THIS-THAT + AtomNet",
+          "THIS-THAT + CGTNet",
+          "THIS-THAT C1"
+        ],
+        "matched_main_datasets": [
+          "jarvis_mbj",
+          "jarvis_spillage"
+        ],
+        "matched_main_runs": 54
+      },
+      "existing_figures": [
+        "/home/sshusers/ting-hiuyu/jev/artifacts/phase3-p0-20261110/p0/figures/reliability.svg",
+        "/home/sshusers/ting-hiuyu/jev/artifacts/phase3-p0-20261110/p0/figures/reliability.png",
+        "/home/sshusers/ting-hiuyu/jev/artifacts/phase3-p0-20261110/p0/figures/risk_coverage.svg",
+        "/home/sshusers/ting-hiuyu/jev/artifacts/phase3-p0-20261110/p0/figures/risk_coverage.png"
+      ],
+      "scientific_limits": "Per-run raw/calibrated metrics, not a seed-probability ensemble; filter main run_names for main comparisons; ece15 differs from NLL/Brier in meaning."
+    },
+    {
+      "id": "reliability_plot_source",
+      "path": "/home/sshusers/ting-hiuyu/jev/artifacts/phase3-p0-20261110/p0/reliability_plot_source.csv",
+      "sha256": "eab3b927ae980cd08adf4f9453e8e70905561c90755befaa74e4ddc53406b972",
+      "bytes": 21325,
+      "data_rows": 288,
+      "columns": [
+        "dataset",
+        "model",
+        "phase",
+        "bin",
+        "confidence",
+        "accuracy"
+      ],
+      "coverage": {
+        "dataset": [
+          "jarvis_mbj",
+          "jarvis_spillage"
+        ],
+        "model": [
+          "ALIGNN",
+          "AtomNet",
+          "CGTNet",
+          "Qwen classifier C1",
+          "Qwen generation C1",
+          "THIS-THAT + ALIGNN",
+          "THIS-THAT + AtomNet",
+          "THIS-THAT + CGTNet",
+          "THIS-THAT C1"
+        ],
+        "phase": [
+          "calibrated",
+          "raw"
+        ]
+      },
+      "existing_figures": [
+        "/home/sshusers/ting-hiuyu/jev/artifacts/phase3-p0-20261110/p0/figures/reliability.svg",
+        "/home/sshusers/ting-hiuyu/jev/artifacts/phase3-p0-20261110/p0/figures/reliability.png"
+      ],
+      "scientific_limits": "R source lines16-17: counts-weighted aggregation of nonempty per-seed calibration bins; raw/calibrated phases explicit. Bin counts absent in compact CSV, retained in original reliability_bins.csv."
+    },
+    {
+      "id": "risk_plot_source",
+      "path": "/home/sshusers/ting-hiuyu/jev/artifacts/phase3-p0-20261110/p0/risk_plot_source.csv",
+      "sha256": "647a30ade0d54b30d8f265118f38b4301ded227c2b9ffff11cb2140568bfad3d",
+      "bytes": 119439,
+      "data_rows": 1728,
+      "columns": [
+        "dataset",
+        "model",
+        "requested",
+        "coverage",
+        "risk"
+      ],
+      "coverage": {
+        "dataset": [
+          "jarvis_mbj",
+          "jarvis_spillage"
+        ],
+        "model": [
+          "ALIGNN",
+          "AtomNet",
+          "CGTNet",
+          "Qwen classifier C1",
+          "Qwen generation C1",
+          "THIS-THAT + ALIGNN",
+          "THIS-THAT + AtomNet",
+          "THIS-THAT + CGTNet",
+          "THIS-THAT C1"
+        ]
+      },
+      "existing_figures": [
+        "/home/sshusers/ting-hiuyu/jev/artifacts/phase3-p0-20261110/p0/figures/risk_coverage.svg",
+        "/home/sshusers/ting-hiuyu/jev/artifacts/phase3-p0-20261110/p0/figures/risk_coverage.png"
+      ],
+      "scientific_limits": "R source lines20-24: calibrated phase only; per run choose first actual coverage >= requested on .05:.01:1 grid, then arithmetic mean over seeds. Means of risks, not risk of ensemble probabilities; ties included together."
+    },
+    {
+      "id": "training_curves",
+      "path": "/home/sshusers/ting-hiuyu/jev/artifacts/phase3-p0-20261110/p0/training_curves.csv",
+      "sha256": "8a3af648b572b922bc9105d350b1b70dd214884787ef96d2518a713510eabb08",
+      "bytes": 426578,
+      "data_rows": 2416,
+      "columns": [
+        "run",
+        "task",
+        "seed",
+        "family",
+        "representation",
+        "mode",
+        "best_val_epoch",
+        "epoch",
+        "train_loss",
+        "val_loss",
+        "optimizer_steps",
+        "train_nll",
+        "val_nll"
+      ],
+      "coverage": {
+        "task": [
+          "geometry_probe_alpha_0",
+          "geometry_probe_alpha_0p5",
+          "geometry_probe_alpha_1",
+          "phase2_jarvis_mbj",
+          "phase2_jarvis_spillage"
+        ],
+        "mode": [
+          "f1",
+          "gnn",
+          "pure"
+        ],
+        "family": [
+          "qwen35_classifier",
+          "qwen35_generation",
+          "this_that"
+        ],
+        "representation": [
+          "compact",
+          "geometry_c0_v1",
+          "geometry_c1_v1",
+          "geometry_c2_v1"
+        ],
+        "matched_main_models": [
+          "ALIGNN",
+          "AtomNet",
+          "CGTNet",
+          "Qwen classifier C1",
+          "Qwen generation C1",
+          "THIS-THAT + ALIGNN",
+          "THIS-THAT + AtomNet",
+          "THIS-THAT + CGTNet",
+          "THIS-THAT C1"
+        ],
+        "matched_main_datasets": [
+          "jarvis_mbj",
+          "jarvis_spillage"
+        ],
+        "matched_main_runs": 54
+      },
+      "existing_figures": [
+        "/home/sshusers/ting-hiuyu/jev/artifacts/phase3-p0-20261110/p0/figures/convergence.svg",
+        "/home/sshusers/ting-hiuyu/jev/artifacts/phase3-p0-20261110/p0/figures/convergence.png",
+        "/home/sshusers/ting-hiuyu/jev/artifacts/phase3-p0-20261110/p0/figures/train_loss.svg",
+        "/home/sshusers/ting-hiuyu/jev/artifacts/phase3-p0-20261110/p0/figures/train_loss.png"
+      ],
+      "scientific_limits": "Saved histories only; validation loss curve does not certify optimal convergence. Pair C1/C2 using information_paired_seeds run_high/run_low."
+    },
+    {
+      "id": "p0_coverage",
+      "path": "/home/sshusers/ting-hiuyu/jev/artifacts/phase3-p0-20261110/p0/p0_coverage.csv",
+      "sha256": "11aa096704ec14827ac21fad5bc8cfde8466e6eaca9d73cd1c6bed437eb3a3e0",
+      "bytes": 17000,
+      "data_rows": 253,
+      "columns": [
+        "run",
+        "n_predictions",
+        "accuracy_gate",
+        "history_epochs",
+        "best_val_epoch",
+        "last_epoch_best",
+        "max_tokens",
+        "n_groups"
+      ],
+      "coverage": {
+        "matched_main_models": [
+          "ALIGNN",
+          "AtomNet",
+          "CGTNet",
+          "Qwen classifier C1",
+          "Qwen generation C1",
+          "THIS-THAT + ALIGNN",
+          "THIS-THAT + AtomNet",
+          "THIS-THAT + CGTNet",
+          "THIS-THAT C1"
+        ],
+        "matched_main_datasets": [
+          "jarvis_mbj",
+          "jarvis_spillage"
+        ],
+        "matched_main_runs": 54
+      },
+      "existing_figures": [],
+      "scientific_limits": "Use exact keys and matching report protocol; file presence is not a new raw data audit."
+    },
+    {
+      "id": "token_budget_summary",
+      "path": "/home/sshusers/ting-hiuyu/jev/artifacts/phase3-p0-20261110/p0/token_budget_summary.csv",
+      "sha256": "c84c86527713778bf75cf73dddd10696b5f4077d2ee24e5b5f485378df0e379f",
+      "bytes": 7757,
+      "data_rows": 120,
+      "columns": [
+        "dataset",
+        "family",
+        "view",
+        "partition",
+        "n",
+        "min_tokens",
+        "median_tokens",
+        "max_tokens",
+        "over_budget"
+      ],
+      "coverage": {
+        "dataset": [
+          "phase2_jarvis_mbj",
+          "phase2_jarvis_spillage"
+        ],
+        "family": [
+          "qwen35_classifier",
+          "qwen35_generation",
+          "this_that"
+        ],
+        "partition": [
+          "cal",
+          "test",
+          "train",
+          "val"
+        ]
+      },
+      "existing_figures": [
+        "/home/sshusers/ting-hiuyu/jev/artifacts/phase3-p0-20261110/p0/figures/input_budget.svg",
+        "/home/sshusers/ting-hiuyu/jev/artifacts/phase3-p0-20261110/p0/figures/input_budget.png"
+      ],
+      "scientific_limits": "120 row summary across views/families/tasks/partitions; zero overflow does not prove geometric understanding or that derived views have trained models."
+    },
+    {
+      "id": "opposite_label_pair_summary",
+      "path": "/home/sshusers/ting-hiuyu/jev/artifacts/phase3-p0-20261110/p0/opposite_label_pair_summary.csv",
+      "sha256": "448abfb2a5e68cd40243c5ae8c7367db80e1cf9f33249c8d8f55a4395421f7dc",
+      "bytes": 35675,
+      "data_rows": 253,
+      "columns": [
+        "run",
+        "task",
+        "seed",
+        "n_pairs",
+        "n_groups_with_opposite_labels",
+        "mean_pair_ranking",
+        "both_correct_rate",
+        "unit"
+      ],
+      "coverage": {
+        "task": [
+          "geometry_probe_alpha_0",
+          "geometry_probe_alpha_0p5",
+          "geometry_probe_alpha_1",
+          "phase2_jarvis_mbj",
+          "phase2_jarvis_spillage"
+        ],
+        "unit": [
+          "overlapping_pairs_descriptive_not_independent"
+        ],
+        "matched_main_models": [
+          "ALIGNN",
+          "AtomNet",
+          "CGTNet",
+          "Qwen classifier C1",
+          "Qwen generation C1",
+          "THIS-THAT + ALIGNN",
+          "THIS-THAT + AtomNet",
+          "THIS-THAT + CGTNet",
+          "THIS-THAT C1"
+        ],
+        "matched_main_datasets": [
+          "jarvis_mbj",
+          "jarvis_spillage"
+        ],
+        "matched_main_runs": 54
+      },
+      "existing_figures": [
+        "/home/sshusers/ting-hiuyu/jev/artifacts/phase3-p0-20261110/p0/figures/same_composition_pairs.svg",
+        "/home/sshusers/ting-hiuyu/jev/artifacts/phase3-p0-20261110/p0/figures/same_composition_pairs.png"
+      ],
+      "scientific_limits": "Broader same-composition opposite-label pairing; not by itself guaranteed same-atom-count."
+    },
+    {
+      "id": "same_atom_pair_summary",
+      "path": "/home/sshusers/ting-hiuyu/jev/artifacts/phase3-p0-20261110/p0/same_atom_pair_summary.csv",
+      "sha256": "2cd421002bbd883f2a55dac47a1edb65efcac214391d5f801815807a6069ebe0",
+      "bytes": 31649,
+      "data_rows": 190,
+      "columns": [
+        "run",
+        "task",
+        "seed",
+        "n_pairs",
+        "n_groups_with_opposite_labels",
+        "mean_pair_ranking",
+        "both_correct_rate",
+        "unit"
+      ],
+      "coverage": {
+        "task": [
+          "phase2_jarvis_mbj",
+          "phase2_jarvis_spillage"
+        ],
+        "unit": [
+          "overlapping_pairs_same_composition_and_same_atom_count_descriptive"
+        ],
+        "matched_main_models": [
+          "ALIGNN",
+          "AtomNet",
+          "CGTNet",
+          "Qwen classifier C1",
+          "Qwen generation C1",
+          "THIS-THAT + ALIGNN",
+          "THIS-THAT + AtomNet",
+          "THIS-THAT + CGTNet",
+          "THIS-THAT C1"
+        ],
+        "matched_main_datasets": [
+          "jarvis_mbj",
+          "jarvis_spillage"
+        ],
+        "matched_main_runs": 54
+      },
+      "existing_figures": [],
+      "scientific_limits": "Strict same-composition and same-atom-count, opposite-label pairs; pairs overlap and are descriptive, not independent observations."
+    },
+    {
+      "id": "pair_ranking_plot_source",
+      "path": "/home/sshusers/ting-hiuyu/jev/artifacts/phase3-p0-20261110/p0/pair_ranking_plot_source.csv",
+      "sha256": "94601961e6d13fdf90afd9c1056f45086e9aff2dc6e466b5956f8cf4aab161f4",
+      "bytes": 1227,
+      "data_rows": 18,
+      "columns": [
+        "dataset",
+        "model",
+        "rank",
+        "sd",
+        "pairs"
+      ],
+      "coverage": {
+        "dataset": [
+          "jarvis_mbj",
+          "jarvis_spillage"
+        ],
+        "model": [
+          "ALIGNN",
+          "AtomNet",
+          "CGTNet",
+          "Qwen classifier C1",
+          "Qwen generation C1",
+          "THIS-THAT + ALIGNN",
+          "THIS-THAT + AtomNet",
+          "THIS-THAT + CGTNet",
+          "THIS-THAT C1"
+        ]
+      },
+      "existing_figures": [
+        "/home/sshusers/ting-hiuyu/jev/artifacts/phase3-p0-20261110/p0/figures/same_composition_pairs.svg",
+        "/home/sshusers/ting-hiuyu/jev/artifacts/phase3-p0-20261110/p0/figures/same_composition_pairs.png"
+      ],
+      "scientific_limits": "R source lines31-32 derives this from opposite_label_pair_summary.csv, not same_atom_pair_summary.csv; do not relabel old figure as strict matched-atom without verifying/rebuilding."
+    },
+    {
+      "id": "same_composition_coverage",
+      "path": "/home/sshusers/ting-hiuyu/jev/artifacts/phase3-p0-20261110/p0/same_composition_coverage.csv",
+      "sha256": "99d1ae9f1c3aa8c1c8fd95f0018b11701358ffcceacbf4e9ef5d808dfd51091c",
+      "bytes": 485,
+      "data_rows": 8,
+      "columns": [
+        "task",
+        "partition",
+        "n",
+        "any_donor",
+        "same_atom_donor",
+        "same_atom_coverage"
+      ],
+      "coverage": {
+        "task": [
+          "jarvis_mbj",
+          "jarvis_spillage"
+        ],
+        "partition": [
+          "cal",
+          "test",
+          "train",
+          "val"
+        ]
+      },
+      "existing_figures": [],
+      "scientific_limits": "Donors restricted by composition and atom count, selected without test labels. Coverage is eligibility, not completion of retraining/control experiments."
+    }
+  ],
+  "generation_code": {
+    "path": "/home/sshusers/ting-hiuyu/jev/artifacts/paper-outline-20261116/sources/pr5-20261117/p0-phase3_p0_plots.R",
+    "original": "/home/sshusers/ting-hiuyu/jev/artifacts/phase3-p0-20261110/code/scripts/analysis/phase3_p0_plots.R",
+    "sha256": "2f78835d024a8d40aad6d82cde865d970bebfab5510e1d6fce1c0e2b57eeccc0"
+  },
+  "compact_extracts": [
+    {
+      "file": "/home/sshusers/ting-hiuyu/jev/artifacts/paper-outline-20261116/sources/pr5-20261117/p0-extracts/main-probability-summary.csv",
+      "sha256": "ad3ffaabb45d3c60af5f40263ee05f031fecd37f9110084d31a3b435ac4c9f53",
+      "data_rows": 36
+    },
+    {
+      "file": "/home/sshusers/ting-hiuyu/jev/artifacts/paper-outline-20261116/sources/pr5-20261117/p0-extracts/main-risk80.csv",
+      "sha256": "28a3e0a02be2e12cdaf2ee66448739854b677466cd448032ae288e1a2cf6fe6d",
+      "data_rows": 18
+    },
+    {
+      "file": "/home/sshusers/ting-hiuyu/jev/artifacts/paper-outline-20261116/sources/pr5-20261117/p0-extracts/main-strict-same-atom-pairs.csv",
+      "sha256": "4c1c753b2a55a36685a49cf0a724269d710dde2555b0263844f90e634098b229",
+      "data_rows": 18
+    }
+  ],
+  "global_limits": [
+    "Science-source inventory is not a fresh raw prediction audit or live cluster check.",
+    "Main-model extracts join on the exact run_names from frozen phase3-main-model-summary.csv.",
+    "3 seeds share test materials; seed SD is not a population or cross-split confidence interval.",
+    "PR5 planned new interventions and historical preparation/smoke tests do not create formal training results."
+  ]
+}

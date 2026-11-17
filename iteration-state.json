@@ -1,28 +1,28 @@
 {
   "stage": "Paper Outline",
   "batch_size": 5,
-  "batch_start_version": 3,
-  "current_version": "paper-outline-v003",
+  "batch_start_version": 4,
+  "current_version": "paper-outline-v004",
   "completed_versions": 1,
-  "baseline": "81def02e6749f3b19fb7185ae21d60fb41a8848a",
-  "source_scope": "Unchanged v002 evidence plus derived meeting-guidance-v003.json; original confidential attachments remain external",
+  "baseline": "d43c0c421c6975f99fd116dfd97e74b3987e8dba",
+  "source_scope": "v003 evidence plus PR5 pinned head, completed P0 source map, APS PRX Intelligence official guidance and primary reference catalogue (~60 unique scholarly works)",
   "artifact_root": "/home/sshusers/ting-hiuyu/jev/artifacts/paper-outline-20261116",
   "branch": "writing-paper",
-  "status": "awaiting_author_review",
+  "status": "v004_reviewed_prepare_v005",
   "stop_condition": "at most 5 successfully reviewed and committed versions; stop earlier at PASS convergence, unavailable evidence, or author decision",
   "author_approval": "pending",
   "production_submissions": 0,
   "orchestration_metadata_not_manuscript": true,
-  "review_verdict": "PASS",
-  "stop_reason": "early_convergence_bullet_only_writing_order_satisfied",
+  "review_verdict": "REVISE",
+  "stop_reason": null,
   "agents": {
-    "builder": "finished_no_background_work",
-    "reviewer": "finished_no_background_work"
+    "builder": "revision_requested",
+    "reviewer": "finished_v004_no_background_work"
   },
-  "author_feedback": "删除已写的引言正文；按讨论的写作顺序，只提供供作者扩写的bullet points。",
-  "total_completed_versions": 3,
+  "author_feedback": "Enrich each paragraph bullet outline and needed figures, follow PRX Intelligence examples, approximately 60 references, assess PR5 for useful SI; author writes prose",
+  "total_completed_versions": 4,
   "history_recommit": {
-    "original_reviewed_commit": "d43c0c421c6975f99fd116dfd97e74b3987e8dba",
+    "original_reviewed_commit": "1ac1b5578004f8b6957ccada46126a1d6d8e195a",
     "original_history_branch": "archive/paper-outline-before-recommit-20261117",
     "scope": "Local five-version history rebuild requested by author; reviewed artifacts and source snapshots unchanged."
   }

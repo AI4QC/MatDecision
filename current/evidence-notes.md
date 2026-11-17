@@ -1,79 +1,52 @@
-# 证据阅读与口径记录：Paper Outline v001
+# Evidence Notes
 
-## 材料范围
+## 本轮读取与新增证据范围
 
-固定基线为 main `dd980b401cc118c2735a9c34d07ebfbae8d007aa`；快照日期 2026-11-16。
-构建者完整读取三份 Markdown 来源及写作计划，并用 Python `csv.DictReader` 完整解析全部 CSV 的行、字段；科学投影覆盖全部行。来源由 `sources/source-index.json` 固定。
-本轮是已有汇总证据的论文规划，没有重跑训练/推理，没有重新审计原始模型、预测或数据，没有实时刷新文献检索。
+- 主稿仍为作者扩写的bullet大纲，没有重新写引言正文；增加段落ID、对应图表和文献用途，保持定位→安排→Methods→Results→Discussion→Introduction→Abstract顺序。
+- 既有15项科研来源仍按原`source-index.json`固定；新来源包括60篇核验目录、PRX官方及三篇Research Article样例的有界阅读记录、PR5全11改动文件，以及P0源表定位。
+- 构建者完整读取PR5的11文件、PR正文、P0新列出的13张小型汇总/曲线表；阅读60篇核验目录的有限摘要证据与支持范围，最终目录保留中文简明转述及原始定位，不声称独立重读60篇全文。
+- PRX来源使用独立审阅者真实阅读后的notes、官方有限转述和出版metadata；不把三个样例的科学结论或图数强套本稿。
+- 没有新训练、原始预测重算、图表生成、推送或投稿；图纲中的“已有源/待重绘”与“已完成新图”不同。
 
-| 来源文件 | 完整读取量 | 在本阶段的作用 |
-|---|---:|---|
-| writing-plan.md | 270行 | 最新主线、四节Results、正文/SI分配和停止扩训练原则 |
-| novelty-search-record.md | 29行 | 历史检索范围、相邻前作和有限首次主张 |
-| published-three-objective-summary.csv | 28行数据，16列 | 10个组成任务配置＋18个结构任务配置；训练成本/传统基线 |
-| published-fusion-joint-gains.csv | 6行数据，32列 | 两任务×三骨干的均值差值和概率质量派生值 |
-| phase2-performance.csv | 22行数据，54列 | 6个组成纯模型配置＋16个历史结构配置；raw/cal与筛选指标 |
-| phase3-main-model-summary.csv | 18行数据，24列 | 最新两结构任务×九系统，三种子均值、SD、硬件及运行名 |
-| phase3-information-summary.csv | 18行数据，8列 | 两任务×三文本家族×三输入对照 |
-| phase3-lowdata-summary.csv | 20行数据，25列 | 1%/10%×两任务×五系统 |
-| phase3-synthetic-summary.csv | 18行数据，24列 | 三合成设定×六系统 |
-| phase3-mechanism-summary.csv | 10行数据，6列 | 五设定×两干预，含混合协议提示 |
-| phase3-mechanism-results.csv | 30行数据，14列 | 逐项结果、协议、原始/共享路径和哈希 |
-| phase3-report-readme.md | 22行 | 固定划分、硬件异质性、漂移/配对诊断和共享路径 |
-| p0-README.md | 23行 | 已有后处理的统计方法和边界记录 |
-| p0-fusion_interval_summary.csv | 15行数据，30列 | 12个真实任务配对＋3个合成配对的pooled区间 |
-| p0-information_interval_summary.csv | 18行数据，29列 | 信息对照pooled区间，匹配批次统计 |
+## 来源及结果状态
 
-列数以本轮读取实际 CSV 表头为准；引用主稿前需要按文件确认，不能凭表名推断指标。
+- `sources/pr5-20261117/source-index.json`：PR URL、open状态、固定head `3a0772125c7af92103749e55ea99d0e83ae9b687`、11文件哈希及必要小型metadata/提取。
+- `sources/p0-source-map-20261117.json`：P0表绝对路径、SHA-256、数据行/列、任务/模型/phase覆盖、现有图路径与科学限制；未复制大型逐样本risk数据。
+- `sources/pr5-20261117/p0-extracts/main-probability-summary.csv`：主表18配置×raw/cal共36行；精确join固定`run_names`，每指标对三个run算术平均与种子SD，不是概率集成。
+- 同目录`main-risk80.csv`：18行现有calibrated曲线的请求80%点，保留实际coverage和既有聚合口径。
+- 同目录`main-strict-same-atom-pairs.csv`：18配置严格同组成同原子数结构对排名的种子均值/SD、pair/组数量；不按pair数建立独立CI。
+- `sources/pr5-20261117/p0-phase3_p0_plots.R`：现有图源聚合脚本快照，解释可靠性bin加权、calibrated风险网格和旧结构对图的源；不是本轮新绘图脚本。
 
-## 统计和模型口径
+## 轻量一致性核对
 
-1. Phase 2：每个种子先对五个测试折等权平均，再汇总三个种子；三种子SD不等于15次独立测试的CI。fold0曾用于模型选择，结果标探索性。历史结构结果不可替换最新Phase3主表。
-2. Phase 3：三种子17、42、2026使用相同组成分组测试划分；MBJ训练10767/测试3639，Spillage训练6807/测试2287。主表每任务九系统，不是三决策家族×全部任务的完整交叉设计。
-3. 决策模型与普通LLM不是“所有直接分类模型”和“所有生成模型”的泛指；本项目Qwen classifier与Qwen generation必须分开，生成概率处理细节仍需核已有实现。
-4. P0区间：2000次组成/结构组bootstrap，pooled行条件于三个已训练种子；同一组内样本依赖由组重采样处理。MBJ有2824组，Spillage1951组。不能把固定种子扩成独立测试样本或新划分外推。
-5. 54项配对未作确认性多重比较校正；本批仅纳入其中15条融合、18条信息对照pooled摘要，未纳入完整216行及代码。McNemar是未调整组内相关的补充描述，不作为核心证据。
-6. NLL与二类求和Brier衡量总体概率质量；ECE是特定分箱口径下的校准误差。不同评价方向不能互换，三者下降也不自动提供OOD或前瞻筛选保证。
-7. Phase3主表只有校准后NLL/Brier/ECE，没有原始评分和AURC列；README说明P0已有曲线，但本批未读取曲线源表或PDF，不能声称核实其定量排序。
+- 18个主配置的紧凑calibrated提取与已发布主表核对：NLL和Brier均值最大绝对差0，ECE最大绝对差约3.47×10^-18；这只核对既有表间派生关系，不替代逐样本重算。
+- 先前固定口径继续有效：D8相对D0两个组成任务的记录p50约低37.8%/37.6%，AUROC同时低0.00984/0.02676；MBJ＋AtomNet记录p50约增8.6%。
+- 六组融合的AUROC均值和校准NLL/Brier方向仍按固定joint-gains表；Spillage＋CGTNet和＋AtomNet的ECE反例必须保留。
+- P0已有54对照、216行、2000次组bootstrap；三种子同划分，pooled不把同一材料重复当独立样本，未实施确认性多重校正。
 
-## 核心派生数字复算
+## 图源口径与限制
 
-计算均使用现存CSV均值，非逐样本重算。
-相对降低＝`100*(1-new/old)`；相对增加＝`100*(new/old-1)`；AUROC差值保持0–1单位，ACC百分点＝差值×100。
+- 可靠性：`reliability_plot_source.csv`288行，含raw/calibrated；按各run非空bin样本数加权汇总，不是先平均概率再评价。
+- 风险：`risk_plot_source.csv`1728行、只含calibrated；请求覆盖网格0.05至1，步长0.01，每run取首个实际覆盖达到请求的完整置信度块，再平均种子。平均risk不等于集成risk。
+- 全体概率指标：`reliability_metrics.csv`506行＝253运行×raw/calibrated；主图只能按18个固定配置的run_names筛选，不误混低数据量、历史输入或合成运行。
+- 严格结构对：`same_atom_pair_summary.csv`190行；旧`pair_ranking_plot_source.csv`由`opposite_label_pair_summary.csv`生成，不直接以旧图标题替换证明严格定义。新紧凑提取保留严格unit。
+- 供体覆盖：`same_composition_coverage.csv`8行，列`task,partition,n,any_donor,same_atom_donor,same_atom_coverage`；测试严格覆盖MBJ951/3639、Spillage361/2287。资格分析不是对照已训练。
+- 训练曲线：2416行，原始run/epoch/representation；曲线不证明最优收敛。token摘要120行，443115条预算检查零超限；输入审计不代表新视图预测完成。
+- 原机制30项的自身参考ΔACC与P0相对已存F1的参照定义不可混用；baseline漂移与独立配对诊断标记不能因显示同平均ACC就抹去。
 
-| 比较 | 原值→新值 | 本批复算 | 解释范围 |
-|---|---|---|---|
-| 金属性 D0→D8 p50 | 144.095288→89.684062 ms | −37.7606% | 记录开销比较；同时AUROC低0.00983779 |
-| Glass D0→D8 p50 | 144.309366→89.993505 ms | −37.6385% | 同时AUROC低0.02675538 |
-| 金属性 D0→D8训练GPU·h | 0.071401666→0.051860648 | −27.3677% | 单次运行均值，不是所有折/种子总成本 |
-| Glass D0→D8训练GPU·h | 0.203133892→0.125920201 | −38.0112% | 不证明相同训练预算或收敛程度 |
-| MBJ文本→AtomNet融合p50 | 91.986027→99.932697 ms | ＋8.6390% | 同时独立AtomNet为8.944971ms |
-| MBJ文本→AtomNet融合ACC | 0.900247321→0.913162957 | ＋1.29156个百分点 | 不是相对增加1.29% |
-| MBJ文本→AtomNet融合NLL | 0.252085844→0.221867966 | −11.9871% | 校准后平均分数，无对应配对区间 |
-| MBJ文本→AtomNet融合Brier | 0.150382506→0.130861091 | −12.9812% | 二类求和Brier口径 |
-| Spillage文本→ALIGNN融合AUROC | 0.829646836→0.855080247 | ＋0.025433411 | P0探索性区间[0.0164972,0.0347735] |
+## 文献与期刊适配的边界
 
-完整六组融合CSV的AUROC对两基线差值均为正，校准NLL/Brier对两基线差值均为负；这是均值方向核对，不是显著性检验。
-P0十二个真实任务AUROC区间中十一条不跨零；跨零项为Spillage＋CGTNet减文本。并不因此写成十一项确认性显著结果。
+- R01–R60是约60篇用户目标下的候选学术目录，不是APS要求；每篇按实际保留论述引用，Methods/SI分担引文，不全塞引言。
+- R20是2026晶体AtomNet，R21 Matformer为arXiv:2209.11807，R30为MatBERT领域NER研究，R35为Hybrid-LLM-GNN确定性分析，R49为arXiv:1903.02050；不沿用初始误配。
+- R42只有历史原文引言/定义段扫描的有限阅读，Brier公式和proper scoring的支持主要来自R43 Sec.3.1；没有声称读完1950原文。
+- R55为Benjamini–Hochberg FDR背景，不是Holm；本稿既有54项区间没有实施两者的确认性校正。R54为配对AUROC方法背景，没有实施DeLong。
+- R26原始作者摘要与Crossref短概述不一致，采用原始作者来源，不转引25%准确率；R27与MatText为同一谱系，不重复计篇。
+- R34 Qwen3报告不能替代实际Qwen3.5 revision；R37–R40方法背景不能证明本稿每个配置都实施LoRA、某优化器或FlashAttention；R46–R51不提供本稿OOD、Bayesian或共形已完成保证。
+- PRX官方强调跨学科可理解、主文自足、图注与支持关系、参考标题和DAS；五张主图是本稿论证选择，不是期刊固定要求。
 
-## 冲突、反例与未验证事项
+## 剩余缺口的处理
 
-- **“18/18”与六组均值：** writing-plan.md:131声明18个种子配对都改善，但本批六行joint-gains与主表只有均值/SD；未独立读取18条逐种子比较。主稿改写为六组均值，不重复未经本批复核的18/18。
-- **概率评分与ECE：** Spillage＋CGTNet和＋AtomNet的校准后NLL/Brier下降，但ECE可高于文本与图。主稿需保留至少一个具体反例，避免“校准全面改善”。
-- **普通LLM反例：** MBJ Qwen标签生成AUROC0.961565略高于THIS-THAT0.961500，不从微小均值差推等效，也不写决策模型全面优于普通LLM。
-- **低数据量反例：** 1%下融合AUROC在两任务都低于文本；Spillage融合ACC高于文本但AUROC低，不能只选ACC声称低数据优势。
-- **输入对照基线差异：** p0-information的MBJ D0 `acc_a(C1−C0)=0.900430521`，主表THIS-THAT C1为0.900247321；Spillage对应0.766652092与主表0.771753389亦不同。源README注明信息对照是匹配批次，不能无说明把配对ACC直接嫁接到主表；差异原因本批未追溯逐运行，不猜测为舍入。融合区间的两侧ACC与主表相符。
-- **机制协议：** CSV有29条strict_original_baseline、1条独立配对诊断；README仍警示MBJ seed17基线漂移。协议标签不等于漂移已消除，不能混合解释为统一因果证据。
-- **合成任务：** alpha_0文本近随机而图/融合很高，但alpha的生成含义不在本批来源中；不能自定alpha为某种物理量或因果比例。融合在alpha_0和alpha_0p5的ACC也可低于图。
-- **效率异质性：** CGTNet seed17在4090，其余4090 D；Phase2/3不同协议不能统一排行。48GB单卡定位来自计划，不能外推成所有任务、所有配置的已核硬件事实。吞吐量不是p50简单取倒数。
-- **文献细节：** MatterChat训练成本等仅见计划引用，原论文未在本批重读；大纲不使用其具体数字作比较。新颖性记录是11月10日历史证据，不是11月16日检索。
-- **方法缺口：** 标签阈值/排除过程、完整数据版本、模型权重和图骨干代码提交、训练/早停、温度拟合分区、计时软件与输入范围均需已有配置/日志补核。本阶段可完整规划，不能称这些方法事实已确认。
-- **原始数据：** README称253运行精度重算和若干输入核验通过，是既有后处理记录，不是本次重新校验。旧data_dir失效副本仅有rows_sha256/split_hash相同，不写字节完全一致。
-
-## 原始材料的定位与阶段边界
-
-- 共享训练/预测/模型和测试源数据：香港 `/HOME/shared/matdicision/phase3/report-20261109/raw-data/`。
-- 已有P0曲线/源表：香港 `/HOME/shared/matdicision/phase3/report-20261109/p0_20261110/`。
-- 更细运行与输入映射需查共享报告中的 `model_runs.csv`；30项机制逐项路径已在本批 `phase3-mechanism-results.csv` 的 `shared_*` 列。
-- 本批未连接集群检查路径存活或访问权限，以上是固定来源给出的定位，不伪称本批在线验证。
-- 用户本轮要求大纲与版本审阅。Paper Outline完成后等待审阅，不推进Figure/Super Outline、论文正文、批量训练、推送或投稿。
+- 任务阈值、全部模型/骨干revision、具体冻结/训练与计时边界，依现有配置/日志完善；主题式Methods不凭文献补造实施事实。
+- 新图均未绘；raw完整风险曲线、完整逐种子点、某些样本分布/超参数表仍需从已有源整理，图纲逐panel给状态，不自动重训练。
+- PR5的几何恢复中心论点、AUROC信息量分解、等效结论与未完成新对照不采纳为事实；主要结果继续围绕精度、效率和概率质量。
+- 公共DOI、代码/权重许可、公开时间与AI使用声明属于正式发表材料，尚未实际完成者不从旧草稿直接填写成功。

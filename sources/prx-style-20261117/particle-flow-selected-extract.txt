@@ -1,0 +1,94 @@
+Machine-Learned Particle Flow as a Foundation Model for Collider Physics
+https://journals.aps.org/prxintelligence/abstract/10.1103/v5n3-d3tn
+DOI 10.1103/v5n3-d3tn
+License CC-BY-4.0; all original authors listed in published-samples.json
+Selected verbatim text extraction only; no images reproduced.
+
+Original pdftotext -layout lines 36–57
+                        I. INTRODUCTION                                    (MLPF) [3] learn an internal high-dimensional representa-
+                                                                           tion of each collision event—referred to hereafter as latent
+    In collider experiments, the workflow from particle colli-
+                                                                           representations—as an intermediate step before reconstruct-
+sion to physics analysis passes through a series of reconstruc-
+                                                                           ing the PF candidates. These representations are learned
+tion steps that are traditionally modular and disconnected,
+                                                                           end-to-end and encode the full complexity of the detector
+with no shared representation linking low-level detector data
+                                                                           response and particle interactions, including lower-level infor-
+to high-level analysis tasks. Translating raw detector signals
+                                                                           mation that would otherwise require hand-engineering from
+into physics objects, a task known as event reconstruction, is
+                                                                           raw quantities. In this paper, we show that they also encode
+typically solved using the particle-flow (PF) algorithm [1,2],
+                                                                           information useful beyond reconstruction. By appending the
+which combines information from all subdetectors to produce
+                                                                           per-particle latent representations to the standard PF candi-
+a list of stable particle candidates, or PF candidates. This
+                                                                           date features, we substantially improve performance across
+list then serves as the interface between the detector and all
+                                                                           three downstream analysis tasks that probe different levels
+
+Original pdftotext -layout lines 353–361
+9             SIP2D                 Signed 2D IP                          training-set sizes: 100k, 200k, 500k, 1M, and the full 1.82M
+10            SIP2D /σ2D            Signed 2D IP significance             jets.
+11            SIP3D                 Signed 3D IP
+12            SIP3D /σ3D            Signed 3D IP significance
+                                                                                                      E. Results
+13            d3D                   Jet-track 3D distance
+14            d3D /σd3D             Jet-track 3D distance significance       To evaluate the classification performance, we use the ROC
+15–29         Ci j                  Track parameter covariance matrix     curve, which reports the jet misidentification rate as a function
+30            q                     Electric charge                       of b-jet identification efficiency, and the corresponding AUC.
+
+Original pdftotext -layout lines 616–632
+    Figure 7 shows the best validation loss, evaluated on the
+                                                                         in the right panel of Fig. 8, follows the same hierarchy with
+held-out validation set, as a function of the number of training
+                                                                         the LATENT-AUGMENTED model improving over the BASELINE
+events. The LATENT-AUGMENTED model reaches a validation
+                                                                         model by approximately 10% across the full range.
+loss of approximately 47.9 at the full training set, com-
+pared with approximately 65.0 for the BASELINE model, a
+26% improvement. The LATENT-AUGMENTED model trained                                              VII. DISCUSSION
+on only 50k events already beats the BASELINE model trained                 The three downstream studies presented in Secs. IV–VI
+on the full sample, indicating that the MLPF latent repre-               together support the central claim of this work. The three tasks
+sentations supply information of central importance to the               are qualitatively different: jet flavor identification, a per-jet
+p miss regression task. The LINEAR-PROBE curve is essentially           multiclass classification that exploits track-level displacement
+flat across the full range of training-set sizes, plateauing             variables; jet energy regression, a per-jet scalar regression;
+near 64.2.For the physics performance, we first inspect the              and missing momentum regression, a per-event vector re-
+inclusive distribution of the pmiss    T    response, defined as the     gression. In all three cases, augmenting the task-specific
+ratio of the reconstructed pmiss    T    to  its generator-level value   baseline with the frozen MLPF latent representations yields
+
+Original pdftotext -layout lines 68–70
+lower-level quantities. For instance, jet flavor identification
+                                                                           full event. Figure 1 contrasts the conventional pipeline, which
+relies on track-displacement variables that must be carefully
+
+Original pdftotext -layout lines 391–398
+                                                                         fit, so its performance reflects only the discrimination power
+                                                                         already encoded in the frozen latent representations. How-
+                                                                         ever, the LINEAR-PROBE model achieves a nontrivial AUC
+                                                                         well above random chance despite the fact that the MLPF
+                                                                         backbone never uses jet-flavor labels during training, indicat-
+    FIG. 3. AUC for b-vs-light (top) and b-vs-c (bottom) discrimina-     ing that flavor-discriminating structure is intrinsically present
+tion as a function of the number of training jets, comparing the three   in the latent representations. At the full training-set size
+model variants (blue: BASELINE; red: LATENT-AUGMENTED; green:
+
+Original pdftotext -layout lines 733–750
+of Ref. [22], this work establishes a two-axis foundation-           AI-assisted output and take full responsibility for the scientific
+model picture for ML-based event reconstruction. The MLPF            content of this paper.
+algorithm transfers across detector geometries with sub-
+stantially less data than training from scratch, and the
+                                                                                         DATA AVAILABILITY
+representations it learns transfer across qualitatively different
+downstream analysis tasks without retraining. These two di-             The code and data that support the findings of this article
+mensions together motivate treating reconstruction models as         are openly available [49].
+natural foundation models for collider physics, useful both for
+detector R&D and for downstream analysis.
+                                                                                 APPENDIX A: CAPACITY CONTROL
+    The practical implication for analysis pipelines is direct.
+                                                                                      WITH BASELINE-LARGE
+Modern collider analyses devote significant effort to feature
+engineering and to training task-specific ML architectures, of-          For each downstream task, the LATENT-AUGMENTED model
+ten on dataset slices that are themselves expensive to generate,     has more parameters than the BASELINE model because it
+simulate, or label. In jet flavor identification, a 387-parameter    receives an additional 128-dimensional MLPF latent vector
+linear classifier using only the MLPF latent representations         per particle as input. To verify that the performance gain

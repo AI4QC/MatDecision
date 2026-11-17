@@ -1,7 +1,13 @@
 # 写作骨架
 
-[主稿](current/paper-outline.md)：仅标题和bullet points，引言正文已删除。按作者写作顺序排列：研究问题与中心发现→正文/SI及图表安排→Methods→Results→Discussion→Introduction→Abstract。
+[主稿](current/paper-outline.md)仅保留逐段bullet，正文由作者扩写。按研究定位→图表安排→Methods→Results→Discussion→Introduction→Abstract的写作顺序组织。
 
-正文由作者补写。历史版本、审阅和冻结记录见Git历史、`reviews/`、`manifests/`及`decisions/`；来源在`sources/`，状态见`iteration-state.json`。旧支撑文档保留作历史记录。
+- [图纲](current/figure-outline.md)：5张主图、主表及SI图表；逐panel列数据、统计、图型和实际状态。
+- [SI纲](current/si-outline.md)：7节逐段结构，低数据量、输入、合成与30项机制各有图示方案。
+- [参考文献](current/references.md)：60篇独立学术文献；[BibTeX](current/references.bib)与[段落映射CSV](current/reference-map.csv)。
+- [PR5采纳评估](current/pr5-si-assessment.md)：11文件处置，区分可用结果、方法背景与未完成实验。
+- [论点证据](current/claim-evidence.md)及[阅读范围](current/evidence-notes.md)：按本轮新来源更新，旧版本保留在Git历史。
 
-独立Git仓库分支`writing-paper`。每批最多5个完整审阅并提交的版本，提前收敛则停止等待作者反馈。
+参考PRX Intelligence官方要求与3篇正式Research Article的论证组织，记录在[sources](sources/prx-style-20261117/writing-observations.md)。60篇是用户的整理目标，5主图是本稿选择，均不是期刊固定要求。
+
+独立Git仓库分支`writing-paper`。每批最多5个完整审阅并提交版本，提前收敛则停止等待作者审阅。冻结记录、完整审阅和决定分别见`manifests/`、`reviews/`、`decisions/`；运行状态见`iteration-state.json`。

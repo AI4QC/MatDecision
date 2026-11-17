@@ -1,0 +1,76 @@
+Probabilistic Denoising for Reliable Signal Extraction in Spectroscopy
+https://journals.aps.org/prxintelligence/abstract/10.1103/yh1d-64cc
+DOI 10.1103/yh1d-64cc
+License CC-BY-4.0; all original authors listed in published-samples.json
+Selected verbatim text extraction only; no images reproduced.
+
+Original pdftotext -layout lines 25–40
+
+
+    Despite its remarkable capabilities in solving complex non-           such an approach, the model simultaneously predicts the
+linear problems, why has the integration of deep learning into            signal (mean) and its associated uncertainty (variance), by
+scientific research been notably slower than in other prac-               optimizing a negative log-likelihood (NLL) objective function
+tical domains? One of the answers lies in the fundamental                 [6]. However, implementing this framework in deep learning
+gap between empirical performance and scientific rigor [1–3].             models remains challenging. Training a network to produce
+While industrial applications often prioritize performance,               denoised output with uncertainty estimates is often unstable
+scientific applications require reliability and interpretability          requiring delicate optimizations. Consequently, despite the
+of the results. Standard deep learning models, often criticized           well-established theoretical foundation, probabilistic denois-
+as “black boxes,” typically provide point estimates without a             ing has rarely been applied to spectroscopic data analysis.
+clear representation of the underlying uncertainty and inter-                 In this work, we realize this probabilistic approach for
+mediate reasoning [2].                                                    three-dimensional (3D) angle-resolved photoemission spec-
+    These issues are particularly critical in signal restoration          troscopy (ARPES). The network is successfully trained to
+tasks, such as denoising. While corrupting clean data with                simultaneously provide the denoised signal and element-
+noise is a well-defined forward problem [Fig. 1(a)], the recov-           wise (voxel-wise for the 3D data considered here) predictive
+
+Original pdftotext -layout lines 55–64
+                                                                                                      I. RESULTS
+ *
+   Contact author: leblang@snu.ac.kr
+ †
+   Contact author: changyoung@snu.ac.kr                                       To achieve high performance in denoising 3D ARPES data,
+                                                                          we adopted an autoencoder denoising architecture [11]. This
+Published by the American Physical Society under the terms of the         architecture ensures a large receptive field while maintaining a
+Creative Commons Attribution 4.0 International license. Further           relatively compact network size (see Sec. 1 of the Supplemen-
+distribution of this work must maintain attribution to the author(s)      tal Material for the details of the network [12]). Such a feature
+and the published article’s title, journal citation, and DOI.             is essential for 3D data, as the network would otherwise
+
+Original pdftotext -layout lines 228–244
+Surprisingly, the denoised data acquired only for 12 s roughly       pendent detection event [23]. We note that this independence
+follow the ground truth, except near the nodal region, where         is a property of the counting event itself and is distinct from
+the model tends to overestimate the gap size.                        the correlation of the denoised output discussed above, which
+    The propagated uncertainty allows this discrepancy to be         reflects the smoothness of the underlying spectrum. Accord-
+assessed quantitatively. The fitted nodal gap is  = 3.3 ±           ing to the Cramér-Rao bound, the variance of any unbiased
+1.9 meV. While its 1σ interval does not include zero, the            estimator cannot be lower than the inverse of the total Fisher
+95% confidence interval (approximately 2σ ) does, so the             information:
+null hypothesis ( = 0) cannot be rejected at the standard                                           1         1
+95% confidence level. The apparent nodal gap is there-                               Var(θ̂ ) ⩾           =             ,
+                                                                                                  In (θ )   n × I1 (θ )
+fore not statistically significant. This illustrates the practical
+value of uncertainty-aware denoising, since a naive point            where In (θ ) is the total Fisher information for a parameter θ
+estimate would report a false gap indistinguishable from a           and I1 (θ ) is Fisher information of single electron count [24].
+genuine one, whereas the propagated uncertainty correctly            Accordingly, the fundamental lower √ bound for the uncertainty
+identifies the nodal value as statistically consistent with zero.    (standard deviation) scales as 1/ n. Figure 5 shows the mean
+
+                                                               023005-4
+
+Original pdftotext -layout lines 247–253
+
+
+
+
+    FIG. 3. Superconducting gap analysis. (a), (b) Symmetrized energy distribution curves (colored dots) and the corresponding fits using a
+phenomenological model (black solid lines) for the denoised and ground-truth data, respectively. The numbers on each energy distribution
+curve indicate the corresponding sin kx sin ky values. Error bars represent 1σ standard deviation of the denoised output. (c) Overlay of the plots
+
+Original pdftotext -layout lines 375–385
+ [4] A. Tarantola, Inverse Problem Theory and Methods for Model                Off-the-shelf deep learning is not enough, and requires par-
+     Parameter Estimation (SIAM, Philadelphia, PA, 2005).                      simony, Bayesianity, and causality, npj Comput. Mater. 7, 16
+ [5] M. Bertero, T. A. Poggio, and V. Torre, Ill-posed problems in             (2021).
+     early vision, Proc. IEEE 76, 869 (1988).                             [11] J. Masci, U. Meier, D. Cireşan, and J. Schmidhuber, Stacked
+ [6] A. Kendall and Y. Gal, What uncertainties do we need in                   convolutional auto-encoders for hierarchical feature extrac-
+     Bayesian deep learning for computer vision? Adv. Neural Inf.              tion, in International Conference on Artificial Neural Networks
+     Process. Syst. 30, 5574 (2017).                                           (Springer, Berlin, Heidelberg, 2011), pp. 52–59.
+ [7] J. Gawlikowski, C. R. N. Tassi, M. Ali, J. Lee, M. Humt, J.          [12] See Supplemental Material at https://link.aps.org/supplemental/
+     Feng, A. Kruspe, R. Triebel, P. Jung, R. Roscher, et al., A survey        10.1103/yh1d-64cc for details of the network architecture
+
+

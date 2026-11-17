@@ -1,0 +1,21 @@
+{
+  "access_date": "2026-11-17",
+  "source_mode": "Official APS pages read via web tool; direct Python requests to journals.aps.org returned403. Retained records are concise paraphrases and locators, not full HTML. No source-HTML hash claimed.",
+  "pages": [
+    {
+      "url": "https://journals.aps.org/prxintelligence/about",
+      "read_scope": "About/scope and acceptance criteria sections",
+      "paraphrase": "AI/ML advancing physical sciences, including materials. Relevant questions, sufficient/state-of-the-art validation and exceptional advance, connection, capability, or insight. These are editorial criteria, not evidence that this manuscript meets them."
+    },
+    {
+      "url": "https://journals.aps.org/prxintelligence/scope",
+      "read_scope": "PRX Intelligence Scope main statement",
+      "paraphrase": "Theory, computation and experiment, AI/ML methods and applications across physical sciences and related disciplines where scientific understanding or capability advances."
+    },
+    {
+      "url": "https://journals.aps.org/prxintelligence/authors",
+      "read_scope": "Research Articles; Writing the Paper; style; Supplemental Material; DAS/AI-use sections",
+      "paraphrase": "Research Articles have no length limit. Address broad scientific readers, define specialist terms, contextualize key results. Titles required in references; figures encouraged near their discussion. Main paper must stand alone. Supplemental citations belong in main references. Accessible colors/symbols and Data Availability Statement are specified. No60-reference requirement found; about60 is the user target."
+    }
+  ]
+}

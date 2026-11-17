@@ -1,0 +1,147 @@
+{
+  "pr_url": "https://github.com/AI4QC/Matdicision/pull/5",
+  "snapshot_date": "2026-11-17",
+  "head": "3a0772125c7af92103749e55ea99d0e83ae9b687",
+  "base": "bdf73e14e0e5148c6396d961893a9aa1ee7d6d0f",
+  "state": "open",
+  "scope": "All 11 changed files at fixed PR5 head plus metadata; no execution of PR analysis or access to raw data.",
+  "records": [
+    {
+      "file": "head/LICENSE",
+      "source": "https://github.com/AI4QC/Matdicision/blob/3a0772125c7af92103749e55ea99d0e83ae9b687/LICENSE",
+      "status": "added",
+      "bytes": 1081,
+      "sha256": "31f98656f199eb9863fba08c68f54e48e86c5b24653f8558e51a1d9ebd35fc80",
+      "lines": 22
+    },
+    {
+      "file": "head/README.md",
+      "source": "https://github.com/AI4QC/Matdicision/blob/3a0772125c7af92103749e55ea99d0e83ae9b687/README.md",
+      "status": "modified",
+      "bytes": 9366,
+      "sha256": "50adc3199d22e93e7b471719fd4f5c3287d0d0fa917aa1c0cbd9be839f8aaaa5",
+      "lines": 122
+    },
+    {
+      "file": "head/paper/README.md",
+      "source": "https://github.com/AI4QC/Matdicision/blob/3a0772125c7af92103749e55ea99d0e83ae9b687/paper/README.md",
+      "status": "modified",
+      "bytes": 1751,
+      "sha256": "b994ebecacd60d2f5bd8f058adc1c90e9c1c2f8091bd1d9f287a67b7952821a4",
+      "lines": 11
+    },
+    {
+      "file": "head/paper/availability.md",
+      "source": "https://github.com/AI4QC/Matdicision/blob/3a0772125c7af92103749e55ea99d0e83ae9b687/paper/availability.md",
+      "status": "added",
+      "bytes": 4558,
+      "sha256": "859fdf98ed30b018b3a028b2a8c5a17aeba4db5debd311a84f4ed4f911cbda10",
+      "lines": 39
+    },
+    {
+      "file": "head/paper/figures/figure_outline.md",
+      "source": "https://github.com/AI4QC/Matdicision/blob/3a0772125c7af92103749e55ea99d0e83ae9b687/paper/figures/figure_outline.md",
+      "status": "modified",
+      "bytes": 6575,
+      "sha256": "8afa901103b5a1959917434903dd5c8051b1d5ffb1508249a50e350bb9664490",
+      "lines": 80
+    },
+    {
+      "file": "head/paper/novelty_check_2026-11-10.md",
+      "source": "https://github.com/AI4QC/Matdicision/blob/3a0772125c7af92103749e55ea99d0e83ae9b687/paper/novelty_check_2026-11-10.md",
+      "status": "added",
+      "bytes": 11417,
+      "sha256": "12e167afc2fef51e72ef645bc18bb6421ada3cdda2f4841f2f1c2756ae37c16d",
+      "lines": 66
+    },
+    {
+      "file": "head/paper/outline.md",
+      "source": "https://github.com/AI4QC/Matdicision/blob/3a0772125c7af92103749e55ea99d0e83ae9b687/paper/outline.md",
+      "status": "added",
+      "bytes": 17485,
+      "sha256": "115bab43645fb8a76c3dfbb0c75001075eb6e14541f2e9ba2d33ba9ea401b9b0",
+      "lines": 175
+    },
+    {
+      "file": "head/paper/si_outline.md",
+      "source": "https://github.com/AI4QC/Matdicision/blob/3a0772125c7af92103749e55ea99d0e83ae9b687/paper/si_outline.md",
+      "status": "added",
+      "bytes": 10287,
+      "sha256": "e8e618511c1e02305df48527a3f83312a6df84946f523500c1898e86bf13cb63",
+      "lines": 112
+    },
+    {
+      "file": "head/scripts/analysis/paired_bootstrap.py",
+      "source": "https://github.com/AI4QC/Matdicision/blob/3a0772125c7af92103749e55ea99d0e83ae9b687/scripts/analysis/paired_bootstrap.py",
+      "status": "added",
+      "bytes": 19083,
+      "sha256": "566e81de7efe5f170ef0276143e0b7546841616ab89a94d004b260ebbba07a81",
+      "lines": 446
+    },
+    {
+      "file": "head/tests/test_paired_bootstrap.py",
+      "source": "https://github.com/AI4QC/Matdicision/blob/3a0772125c7af92103749e55ea99d0e83ae9b687/tests/test_paired_bootstrap.py",
+      "status": "added",
+      "bytes": 7782,
+      "sha256": "be29b1caa8de21d56e49fe55079a71832611f5da68d1224f8768d847c5058e82",
+      "lines": 170
+    },
+    {
+      "file": "head/vendor/cgtnet/README.md",
+      "source": "https://github.com/AI4QC/Matdicision/blob/3a0772125c7af92103749e55ea99d0e83ae9b687/vendor/cgtnet/README.md",
+      "status": "modified",
+      "bytes": 895,
+      "sha256": "d26766084ad26634287449ad3b33dd839c7bcfad071387fc8d11f18a3493447f",
+      "lines": 7
+    },
+    {
+      "file": "pull.json",
+      "source": "GitHub API metadata at snapshot",
+      "bytes": 20841,
+      "sha256": "6db506a1b2f27bfcad424b5b2278337661c154a005fa10274f1f87567ba088f5",
+      "lines": 351
+    },
+    {
+      "file": "changed-files.json",
+      "source": "GitHub API metadata at snapshot",
+      "bytes": 94454,
+      "sha256": "776eeceeabe3651696ac7303d3db7ab02fe7df68e4492e254172c09a665979f9",
+      "lines": 134
+    },
+    {
+      "file": "p0-artifact-status.json",
+      "source": "Local P0 artifact inventory; source paths inside",
+      "bytes": 8898,
+      "sha256": "fca931c93838573415b13da9b9b4c2613ac5960e14ff71a10cc87be40255f586",
+      "lines": 280
+    },
+    {
+      "file": "p0-phase3_p0_plots.R",
+      "source": "Existing local P0 source or compact arithmetic extraction; see ../p0-source-map-20261117.json",
+      "bytes": 5921,
+      "sha256": "2f78835d024a8d40aad6d82cde865d970bebfab5510e1d6fce1c0e2b57eeccc0",
+      "lines": 46
+    },
+    {
+      "file": "p0-extracts/main-probability-summary.csv",
+      "source": "Existing local P0 source or compact arithmetic extraction; see ../p0-source-map-20261117.json",
+      "bytes": 17221,
+      "sha256": "ad3ffaabb45d3c60af5f40263ee05f031fecd37f9110084d31a3b435ac4c9f53",
+      "lines": 37
+    },
+    {
+      "file": "p0-extracts/main-risk80.csv",
+      "source": "Existing local P0 source or compact arithmetic extraction; see ../p0-source-map-20261117.json",
+      "bytes": 2633,
+      "sha256": "28a3e0a02be2e12cdaf2ee66448739854b677466cd448032ae288e1a2cf6fe6d",
+      "lines": 19
+    },
+    {
+      "file": "p0-extracts/main-strict-same-atom-pairs.csv",
+      "source": "Existing local P0 source or compact arithmetic extraction; see ../p0-source-map-20261117.json",
+      "bytes": 4399,
+      "sha256": "4c1c753b2a55a36685a49cf0a724269d710dde2555b0263844f90e634098b229",
+      "lines": 19
+    }
+  ]
+}

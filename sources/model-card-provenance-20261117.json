@@ -1,0 +1,23 @@
+{
+  "note": "Separate provenance sources, not part of 60 scholarly reference count. Current model cards do not prove these exact checkpoint revisions were used in historical jobs; actual run configs retain authority.",
+  "records": [
+    {
+      "model": "D7",
+      "url": "https://huggingface.co/Mapika/decider-4b/resolve/585473dec4fa93f0325c2bf02dda7273b61f44c1/README.md",
+      "resolved_url": "https://huggingface.co/api/resolve-cache/models/Mapika/decider-4b/585473dec4fa93f0325c2bf02dda7273b61f44c1/README.md?%2FMapika%2Fdecider-4b%2Fresolve%2F585473dec4fa93f0325c2bf02dda7273b61f44c1%2FREADME.md=&etag=%22a43ba8f40e9a0a5cf5ab6247abb2f99a1893fd01%22",
+      "access_date": "2026-11-17",
+      "sha256": "397960fc63df134647910b416e81b87584d355dc7fc54ad6084b294f1252b37e",
+      "read_scope": "Model-card metadata and configuration/decision-interface passages, not checkpoint identity audit",
+      "reading_summary": "固定卡片标Qwen3.5-4B-Base底座与v3；yes/no默认温度偏向接近0或1，卡片明确提示这种设置不保持其语义任务概率校准。该语义任务温度与分数不能外推材料域。"
+    },
+    {
+      "model": "D8",
+      "url": "https://huggingface.co/HIT-TMG/JevEmbed-Qwen3-Embedding-0.6B/raw/main/README.md",
+      "resolved_url": "https://huggingface.co/HIT-TMG/JevEmbed-Qwen3-Embedding-0.6B/raw/main/README.md",
+      "access_date": "2026-11-17",
+      "sha256": "5a3b9dd5352fdd98eb58d2cfb9e52b788d38a4857bf18c6a267dbf98f39e4638",
+      "read_scope": "Model-card metadata and configuration/decision-interface passages, not checkpoint identity audit",
+      "reading_summary": "卡片标Qwen3-Embedding-0.6B底座，经语义选择训练后合并LoRA；选项基于嵌入相似度读出。卡片当前token限制及默认温度不能替代历史材料运行配置。"
+    }
+  ]
+}

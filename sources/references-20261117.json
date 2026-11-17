@@ -1,0 +1,2717 @@
+{
+  "as_of": "2026-11-17",
+  "purpose": "60 distinct candidate scholarly references for a paragraph-level Paper Outline, not a claim that 60 references are required by APS or that every full text has been read. Cite only where mapped argument is retained.",
+  "method": "Crossref DOI metadata plus original publisher/arXiv/proceedings/author-institution abstracts or original PDF passages. Primary abstracts inspected manually; limited read levels and failures are explicit. No citation-count rankings.",
+  "exclusions": "Model cards and three PRX Intelligence style examples are provenance/style sources, not padded into these 60 scholarly works. MatText and Less can be more are not counted twice.",
+  "records": [
+    {
+      "id": "R01",
+      "title": "Machine learning for molecular and materials science",
+      "authors": [
+        {
+          "given": "Keith T.",
+          "family": "Butler"
+        },
+        {
+          "given": "Daniel W.",
+          "family": "Davies"
+        },
+        {
+          "given": "Hugh",
+          "family": "Cartwright"
+        },
+        {
+          "given": "Olexandr",
+          "family": "Isayev"
+        },
+        {
+          "given": "Aron",
+          "family": "Walsh"
+        }
+      ],
+      "year": 2018,
+      "journal": "Nature",
+      "volume": "559",
+      "pages": "547-555",
+      "doi": "10.1038/s41586-018-0337-2",
+      "url": "https://doi.org/10.1038/s41586-018-0337-2",
+      "topic": "材料ML背景",
+      "paragraph": "paper-outline.md:I1; si-outline.md:S7-P2",
+      "support": "背景综述：性质预测与材料发现的联系，不替代本文实测结果。",
+      "metadata_source": "https://api.crossref.org/works/10.1038/s41586-018-0337-2",
+      "abstract_source": "https://www.nature.com/articles/s41586-018-0337-2",
+      "retrieved_date": "2026-11-17",
+      "read_level": "Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "core",
+      "primary_read_summary": "综述化学与材料机器学习的进展、适用问题和未来方向，讨论其加速设计、合成、表征和应用的潜力。"
+    },
+    {
+      "id": "R02",
+      "title": "Recent advances and applications of machine learning in solid-state materials science",
+      "authors": [
+        {
+          "given": "Jonathan",
+          "family": "Schmidt"
+        },
+        {
+          "given": "Mário R. G.",
+          "family": "Marques"
+        },
+        {
+          "given": "Silvana",
+          "family": "Botti"
+        },
+        {
+          "given": "Miguel A. L.",
+          "family": "Marques"
+        }
+      ],
+      "year": 2019,
+      "journal": "npj Computational Materials",
+      "volume": "5",
+      "article_number": "83",
+      "doi": "10.1038/s41524-019-0221-0",
+      "url": "https://doi.org/10.1038/s41524-019-0221-0",
+      "topic": "材料ML背景",
+      "paragraph": "paper-outline.md:I1",
+      "support": "固体材料机器学习的任务与方法背景。",
+      "metadata_source": "https://api.crossref.org/works/10.1038/s41524-019-0221-0",
+      "retrieved_date": "2026-11-17",
+      "read_level": "Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "supporting_or_boundary",
+      "primary_read_summary": "综述固体材料ML的描述符、数据库、性质预测、结构发现与主动学习，并讨论可解释性和物理理解。"
+    },
+    {
+      "id": "R03",
+      "title": "New frontiers for the materials genome initiative",
+      "authors": [
+        {
+          "given": "Juan J.",
+          "family": "de Pablo"
+        },
+        {
+          "given": "Nicholas E.",
+          "family": "Jackson"
+        },
+        {
+          "given": "Michael A.",
+          "family": "Webb"
+        },
+        {
+          "given": "Long-Qing",
+          "family": "Chen"
+        },
+        {
+          "given": "Joel E.",
+          "family": "Moore"
+        },
+        {
+          "given": "Dane",
+          "family": "Morgan"
+        },
+        {
+          "given": "Ryan",
+          "family": "Jacobs"
+        },
+        {
+          "given": "Tresa",
+          "family": "Pollock"
+        },
+        {
+          "given": "Darrell G.",
+          "family": "Schlom"
+        },
+        {
+          "given": "Eric S.",
+          "family": "Toberer"
+        },
+        {
+          "given": "James",
+          "family": "Analytis"
+        },
+        {
+          "given": "Ismaila",
+          "family": "Dabo"
+        },
+        {
+          "given": "Dean M.",
+          "family": "DeLongchamp"
+        },
+        {
+          "given": "Gregory A.",
+          "family": "Fiete"
+        },
+        {
+          "given": "Gregory M.",
+          "family": "Grason"
+        },
+        {
+          "given": "Geoffroy",
+          "family": "Hautier"
+        },
+        {
+          "given": "Yifei",
+          "family": "Mo"
+        },
+        {
+          "given": "Krishna",
+          "family": "Rajan"
+        },
+        {
+          "given": "Evan J.",
+          "family": "Reed"
+        },
+        {
+          "given": "Efrain",
+          "family": "Rodriguez"
+        },
+        {
+          "given": "Vladan",
+          "family": "Stevanovic"
+        },
+        {
+          "given": "Jin",
+          "family": "Suntivich"
+        },
+        {
+          "given": "Katsuyo",
+          "family": "Thornton"
+        },
+        {
+          "given": "Ji-Cheng",
+          "family": "Zhao"
+        }
+      ],
+      "year": 2019,
+      "journal": "npj Computational Materials",
+      "volume": "5",
+      "article_number": "41",
+      "doi": "10.1038/s41524-019-0173-4",
+      "url": "https://doi.org/10.1038/s41524-019-0173-4",
+      "topic": "材料ML背景",
+      "paragraph": "paper-outline.md:I1",
+      "support": "数据驱动材料研究需求与可复用预测能力。",
+      "metadata_source": "https://api.crossref.org/works/10.1038/s41524-019-0173-4",
+      "retrieved_date": "2026-11-17",
+      "read_level": "Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "supporting_or_boundary",
+      "primary_read_summary": "总结MGI背景下计算、实验与理论协同的机会和挑战，属于研究需求与基础设施背景。"
+    },
+    {
+      "id": "R04",
+      "title": "Commentary: The Materials Project: A materials genome approach to accelerating materials innovation",
+      "authors": [
+        {
+          "given": "Anubhav",
+          "family": "Jain"
+        },
+        {
+          "given": "Shyue Ping",
+          "family": "Ong"
+        },
+        {
+          "given": "Geoffroy",
+          "family": "Hautier"
+        },
+        {
+          "given": "Wei",
+          "family": "Chen"
+        },
+        {
+          "given": "William Davidson",
+          "family": "Richards"
+        },
+        {
+          "given": "Stephen",
+          "family": "Dacek"
+        },
+        {
+          "given": "Shreyas",
+          "family": "Cholia"
+        },
+        {
+          "given": "Dan",
+          "family": "Gunter"
+        },
+        {
+          "given": "David",
+          "family": "Skinner"
+        },
+        {
+          "given": "Gerbrand",
+          "family": "Ceder"
+        },
+        {
+          "given": "Kristin A.",
+          "family": "Persson"
+        }
+      ],
+      "year": 2013,
+      "journal": "APL Materials",
+      "volume": "1",
+      "article_number": "011002",
+      "doi": "10.1063/1.4812323",
+      "url": "https://doi.org/10.1063/1.4812323",
+      "topic": "数据工具",
+      "paragraph": "paper-outline.md:M1; si-outline.md:S1-P1; si-outline.md:S7-P1",
+      "support": "Materials Project原始数据来源背景，不混用数据版本。",
+      "metadata_source": "https://api.crossref.org/works/10.1063/1.4812323",
+      "retrieved_date": "2026-11-17",
+      "read_level": "Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "core",
+      "primary_read_summary": "介绍Materials Project的高通量计算数据库、开放查询和材料分析工具，不定义本稿下载数据的精确版本。"
+    },
+    {
+      "id": "R05",
+      "title": "The joint automated repository for various integrated simulations (JARVIS) for data-driven materials design",
+      "authors": [
+        {
+          "given": "Kamal",
+          "family": "Choudhary"
+        },
+        {
+          "given": "Kevin F.",
+          "family": "Garrity"
+        },
+        {
+          "given": "Andrew C. E.",
+          "family": "Reid"
+        },
+        {
+          "given": "Brian",
+          "family": "DeCost"
+        },
+        {
+          "given": "Adam J.",
+          "family": "Biacchi"
+        },
+        {
+          "given": "Angela R.",
+          "family": "Hight Walker"
+        },
+        {
+          "given": "Zachary",
+          "family": "Trautt"
+        },
+        {
+          "given": "Jason",
+          "family": "Hattrick-Simpers"
+        },
+        {
+          "given": "A. Gilad",
+          "family": "Kusne"
+        },
+        {
+          "given": "Andrea",
+          "family": "Centrone"
+        },
+        {
+          "given": "Albert",
+          "family": "Davydov"
+        },
+        {
+          "given": "Jie",
+          "family": "Jiang"
+        },
+        {
+          "given": "Ruth",
+          "family": "Pachter"
+        },
+        {
+          "given": "Gowoon",
+          "family": "Cheon"
+        },
+        {
+          "given": "Evan",
+          "family": "Reed"
+        },
+        {
+          "given": "Ankit",
+          "family": "Agrawal"
+        },
+        {
+          "given": "Xiaofeng",
+          "family": "Qian"
+        },
+        {
+          "given": "Vinit",
+          "family": "Sharma"
+        },
+        {
+          "given": "Houlong",
+          "family": "Zhuang"
+        },
+        {
+          "given": "Sergei V.",
+          "family": "Kalinin"
+        },
+        {
+          "given": "Bobby G.",
+          "family": "Sumpter"
+        },
+        {
+          "given": "Ghanshyam",
+          "family": "Pilania"
+        },
+        {
+          "given": "Pinar",
+          "family": "Acar"
+        },
+        {
+          "given": "Subhasish",
+          "family": "Mandal"
+        },
+        {
+          "given": "Kristjan",
+          "family": "Haule"
+        },
+        {
+          "given": "David",
+          "family": "Vanderbilt"
+        },
+        {
+          "given": "Karin",
+          "family": "Rabe"
+        },
+        {
+          "given": "Francesca",
+          "family": "Tavazza"
+        }
+      ],
+      "year": 2020,
+      "journal": "npj Computational Materials",
+      "volume": "6",
+      "article_number": "173",
+      "doi": "10.1038/s41524-020-00440-1",
+      "url": "https://doi.org/10.1038/s41524-020-00440-1",
+      "topic": "数据工具",
+      "paragraph": "paper-outline.md:M1; si-outline.md:S1-P1; si-outline.md:S7-P1",
+      "support": "JARVIS数据与性质来源。",
+      "metadata_source": "https://api.crossref.org/works/10.1038/s41524-020-00440-1",
+      "retrieved_date": "2026-11-17",
+      "read_level": "Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "core",
+      "primary_read_summary": "介绍JARVIS的DFT、力场、ML与工具组成，以及数据和工作流的用途及部分验证。"
+    },
+    {
+      "id": "R06",
+      "title": "Benchmarking materials property prediction methods: the Matbench test set and Automatminer reference algorithm",
+      "authors": [
+        {
+          "given": "Alexander",
+          "family": "Dunn"
+        },
+        {
+          "given": "Qi",
+          "family": "Wang"
+        },
+        {
+          "given": "Alex",
+          "family": "Ganose"
+        },
+        {
+          "given": "Daniel",
+          "family": "Dopp"
+        },
+        {
+          "given": "Anubhav",
+          "family": "Jain"
+        }
+      ],
+      "year": 2020,
+      "journal": "npj Computational Materials",
+      "volume": "6",
+      "article_number": "138",
+      "doi": "10.1038/s41524-020-00406-3",
+      "url": "https://doi.org/10.1038/s41524-020-00406-3",
+      "topic": "数据工具",
+      "paragraph": "paper-outline.md:M1; si-outline.md:S1-P1; si-outline.md:S7-P1",
+      "support": "Matbench任务与评价协议。",
+      "metadata_source": "https://api.crossref.org/works/10.1038/s41524-020-00406-3",
+      "retrieved_date": "2026-11-17",
+      "read_level": "Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "core",
+      "primary_read_summary": "提出Matbench的13项任务和Automatminer参考算法，比较图模型与传统描述符模型并讨论数据规模影响。"
+    },
+    {
+      "id": "R07",
+      "title": "Matminer: An open source toolkit for materials data mining",
+      "authors": [
+        {
+          "given": "Logan",
+          "family": "Ward"
+        },
+        {
+          "given": "Alexander",
+          "family": "Dunn"
+        },
+        {
+          "given": "Alireza",
+          "family": "Faghaninia"
+        },
+        {
+          "given": "Nils E.R.",
+          "family": "Zimmermann"
+        },
+        {
+          "given": "Saurabh",
+          "family": "Bajaj"
+        },
+        {
+          "given": "Qi",
+          "family": "Wang"
+        },
+        {
+          "given": "Joseph",
+          "family": "Montoya"
+        },
+        {
+          "given": "Jiming",
+          "family": "Chen"
+        },
+        {
+          "given": "Kyle",
+          "family": "Bystrom"
+        },
+        {
+          "given": "Maxwell",
+          "family": "Dylla"
+        },
+        {
+          "given": "Kyle",
+          "family": "Chard"
+        },
+        {
+          "given": "Mark",
+          "family": "Asta"
+        },
+        {
+          "given": "Kristin A.",
+          "family": "Persson"
+        },
+        {
+          "given": "G. Jeffrey",
+          "family": "Snyder"
+        },
+        {
+          "given": "Ian",
+          "family": "Foster"
+        },
+        {
+          "given": "Anubhav",
+          "family": "Jain"
+        }
+      ],
+      "year": 2018,
+      "journal": "Computational Materials Science",
+      "volume": "152",
+      "pages": "60-69",
+      "doi": "10.1016/j.commatsci.2018.05.018",
+      "url": "https://doi.org/10.1016/j.commatsci.2018.05.018",
+      "topic": "数据工具",
+      "paragraph": "paper-outline.md:M2; si-outline.md:S1-P2",
+      "support": "材料描述符与传统基线特征背景；实际特征另以配置为准。",
+      "metadata_source": "https://api.crossref.org/works/10.1016/j.commatsci.2018.05.018",
+      "abstract_source": "https://perssongroup.lbl.gov/papers/ward-2018-matminer.pdf",
+      "retrieved_date": "2026-11-17",
+      "read_level": "Original PDF abstract and first-page bibliographic data read; not a full-paper implementation audit.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "core",
+      "primary_read_summary": "介绍matminer的数据获取、材料特征生成和可视化接口；原文强调它连接材料数据和通用ML软件，而非实现所有学习算法。"
+    },
+    {
+      "id": "R08",
+      "title": "Python Materials Genomics (pymatgen): A robust, open-source python library for materials analysis",
+      "authors": [
+        {
+          "given": "Shyue Ping",
+          "family": "Ong"
+        },
+        {
+          "given": "William Davidson",
+          "family": "Richards"
+        },
+        {
+          "given": "Anubhav",
+          "family": "Jain"
+        },
+        {
+          "given": "Geoffroy",
+          "family": "Hautier"
+        },
+        {
+          "given": "Michael",
+          "family": "Kocher"
+        },
+        {
+          "given": "Shreyas",
+          "family": "Cholia"
+        },
+        {
+          "given": "Dan",
+          "family": "Gunter"
+        },
+        {
+          "given": "Vincent L.",
+          "family": "Chevrier"
+        },
+        {
+          "given": "Kristin A.",
+          "family": "Persson"
+        },
+        {
+          "given": "Gerbrand",
+          "family": "Ceder"
+        }
+      ],
+      "year": 2013,
+      "journal": "Computational Materials Science",
+      "volume": "68",
+      "pages": "314-319",
+      "doi": "10.1016/j.commatsci.2012.10.028",
+      "url": "https://doi.org/10.1016/j.commatsci.2012.10.028",
+      "topic": "数据工具",
+      "paragraph": "paper-outline.md:M2; si-outline.md:S1-P2",
+      "support": "晶体结构解析与数据处理工具。",
+      "metadata_source": "https://api.crossref.org/works/10.1016/j.commatsci.2012.10.028",
+      "abstract_source": "https://escholarship.org/content/qt30v0j6cc/qt30v0j6cc.pdf",
+      "retrieved_date": "2026-11-17",
+      "read_level": "Original PDF abstract and first-page bibliographic data read; not a full-paper implementation audit.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "core",
+      "primary_read_summary": "介绍pymatgen的材料对象、结构与热力学分析、协作平台和Materials Project接口，展示稳定性分析实例。"
+    },
+    {
+      "id": "R09",
+      "title": "Robocrystallographer: automated crystal structure text descriptions and analysis",
+      "authors": [
+        {
+          "given": "Alex M.",
+          "family": "Ganose"
+        },
+        {
+          "given": "Anubhav",
+          "family": "Jain"
+        }
+      ],
+      "year": 2019,
+      "journal": "MRS Communications",
+      "volume": "9",
+      "pages": "874-881",
+      "doi": "10.1557/mrc.2019.94",
+      "url": "https://doi.org/10.1557/mrc.2019.94",
+      "topic": "数据工具",
+      "paragraph": "paper-outline.md:M2; si-outline.md:S1-P2",
+      "support": "结构到文本的表示路线；不声称本稿所有文本都由该工具产生。",
+      "metadata_source": "https://api.crossref.org/works/10.1557/mrc.2019.94",
+      "abstract_source": "https://link.springer.com/article/10.1557/mrc.2019.94",
+      "retrieved_date": "2026-11-17",
+      "read_level": "Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "supporting_or_boundary",
+      "primary_read_summary": "介绍晶体局部环境、连通性和维度等自动分析，并由此生成类似人工晶体学描述的文本。"
+    },
+    {
+      "id": "R10",
+      "title": "A general-purpose machine learning framework for predicting properties of inorganic materials",
+      "authors": [
+        {
+          "given": "Logan",
+          "family": "Ward"
+        },
+        {
+          "given": "Ankit",
+          "family": "Agrawal"
+        },
+        {
+          "given": "Alok",
+          "family": "Choudhary"
+        },
+        {
+          "given": "Christopher",
+          "family": "Wolverton"
+        }
+      ],
+      "year": 2016,
+      "journal": "npj Computational Materials",
+      "volume": "2",
+      "article_number": "16028",
+      "doi": "10.1038/npjcompumats.2016.28",
+      "url": "https://doi.org/10.1038/npjcompumats.2016.28",
+      "topic": "组成基线",
+      "paragraph": "paper-outline.md:M2; paper-outline.md:I2; si-outline.md:S1-P2",
+      "support": "材料组成特征与传统基线。",
+      "metadata_source": "https://api.crossref.org/works/10.1038/npjcompumats.2016.28",
+      "retrieved_date": "2026-11-17",
+      "read_level": "Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "core",
+      "primary_read_summary": "提出广泛适用的材料属性描述符与分组学习框架，并在晶体和非晶性质任务上演示。"
+    },
+    {
+      "id": "R11",
+      "title": "Predicting materials properties without crystal structure: deep representation learning from stoichiometry",
+      "authors": [
+        {
+          "given": "Rhys E. A.",
+          "family": "Goodall"
+        },
+        {
+          "given": "Alpha A.",
+          "family": "Lee"
+        }
+      ],
+      "year": 2020,
+      "journal": "Nature Communications",
+      "volume": "11",
+      "article_number": "6280",
+      "doi": "10.1038/s41467-020-19964-7",
+      "url": "https://doi.org/10.1038/s41467-020-19964-7",
+      "topic": "组成基线",
+      "paragraph": "paper-outline.md:R1-P2; paper-outline.md:R1-P4; paper-outline.md:D1; paper-outline.md:I2",
+      "support": "Roost组成预测原始方法。",
+      "metadata_source": "https://api.crossref.org/works/10.1038/s41467-020-19964-7",
+      "retrieved_date": "2026-11-17",
+      "read_level": "Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "core",
+      "primary_read_summary": "Roost把化学计量表示为元素加权图，从组成学习表示；该方法不要求已知完整晶体结构。"
+    },
+    {
+      "id": "R12",
+      "title": "Compositionally restricted attention-based network for materials property predictions",
+      "authors": [
+        {
+          "given": "Anthony Yu-Tung",
+          "family": "Wang"
+        },
+        {
+          "given": "Steven K.",
+          "family": "Kauwe"
+        },
+        {
+          "given": "Ryan J.",
+          "family": "Murdock"
+        },
+        {
+          "given": "Taylor D.",
+          "family": "Sparks"
+        }
+      ],
+      "year": 2021,
+      "journal": "npj Computational Materials",
+      "volume": "7",
+      "article_number": "77",
+      "doi": "10.1038/s41524-021-00545-1",
+      "url": "https://doi.org/10.1038/s41524-021-00545-1",
+      "topic": "组成基线",
+      "paragraph": "paper-outline.md:R1-P4; paper-outline.md:I2",
+      "support": "CrabNet：组成表征的相关工作，不列为本稿已跑基线。",
+      "metadata_source": "https://api.crossref.org/works/10.1038/s41524-021-00545-1",
+      "retrieved_date": "2026-11-17",
+      "read_level": "Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "supporting_or_boundary",
+      "primary_read_summary": "CrabNet使用注意力从化学式预测性质，在多个组成任务上比较，并展示其结构允许的解释性可视化。"
+    },
+    {
+      "id": "R13",
+      "title": "LightGBM: A Highly Efficient Gradient Boosting Decision Tree",
+      "authors": [
+        {
+          "literal": "Ke, Guolin"
+        },
+        {
+          "literal": "Meng, Qi"
+        },
+        {
+          "literal": "Finley, Thomas"
+        },
+        {
+          "literal": "Wang, Taifeng"
+        },
+        {
+          "literal": "Chen, Wei"
+        },
+        {
+          "literal": "Ma, Weidong"
+        },
+        {
+          "literal": "Ye, Qiwei"
+        },
+        {
+          "literal": "Liu, Tie-Yan"
+        }
+      ],
+      "year": 2017,
+      "journal": "Advances in Neural Information Processing Systems",
+      "url": "https://papers.nips.cc/paper_files/paper/2017/hash/6449f44a102fde848669bdd9eb6b76fa-Abstract.html",
+      "topic": "组成基线",
+      "paragraph": "paper-outline.md:R1-P2; paper-outline.md:I2",
+      "support": "LightGBM原始方法。",
+      "metadata_source": "https://papers.nips.cc/paper_files/paper/2017/hash/6449f44a102fde848669bdd9eb6b76fa-Abstract.html",
+      "abstract_source": "https://papers.nips.cc/paper_files/paper/2017/hash/6449f44a102fde848669bdd9eb6b76fa-Abstract.html",
+      "retrieved_date": "2026-11-17",
+      "volume": "30",
+      "read_level": "Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "core",
+      "primary_read_summary": "LightGBM提出梯度单边采样和互斥特征捆绑以降低提升树训练开销，其原论文加速量不是本稿的实测材料结果。"
+    },
+    {
+      "id": "R14",
+      "title": "XGBoost: A Scalable Tree Boosting System",
+      "authors": [
+        {
+          "given": "Tianqi",
+          "family": "Chen"
+        },
+        {
+          "given": "Carlos",
+          "family": "Guestrin"
+        }
+      ],
+      "year": 2016,
+      "journal": "Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
+      "pages": "785-794",
+      "doi": "10.1145/2939672.2939785",
+      "url": "https://doi.org/10.1145/2939672.2939785",
+      "topic": "组成基线",
+      "paragraph": "paper-outline.md:I2",
+      "support": "提升树相关背景，与实际LightGBM基线区分。",
+      "metadata_source": "https://api.crossref.org/works/10.1145/2939672.2939785",
+      "abstract_source": "https://arxiv.org/abs/1603.02754",
+      "retrieved_date": "2026-11-17",
+      "alternate_preprint": "https://arxiv.org/abs/1603.02754",
+      "alternate_preprint_title": "XGBoost: A Scalable Tree Boosting System",
+      "read_level": "Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "supporting_or_boundary",
+      "primary_read_summary": "XGBoost介绍稀疏感知学习、加权分位数草图及缓存、压缩和分片设计；与本稿实际LightGBM基线须区分。"
+    },
+    {
+      "id": "R15",
+      "title": "Crystal Graph Convolutional Neural Networks for an Accurate and Interpretable Prediction of Material Properties",
+      "authors": [
+        {
+          "given": "Tian",
+          "family": "Xie"
+        },
+        {
+          "given": "Jeffrey C.",
+          "family": "Grossman"
+        }
+      ],
+      "year": 2018,
+      "journal": "Physical Review Letters",
+      "volume": "120",
+      "article_number": "145301",
+      "doi": "10.1103/physrevlett.120.145301",
+      "url": "https://doi.org/10.1103/physrevlett.120.145301",
+      "topic": "图模型",
+      "paragraph": "paper-outline.md:D1; paper-outline.md:I2",
+      "support": "晶体图神经网络基础方法。",
+      "metadata_source": "https://api.crossref.org/works/10.1103/physrevlett.120.145301",
+      "abstract_source": "https://arxiv.org/abs/1710.10324",
+      "retrieved_date": "2026-11-17",
+      "alternate_preprint": "https://arxiv.org/abs/1710.10324",
+      "alternate_preprint_title": "Crystal Graph Convolutional Neural Networks for an Accurate and Interpretable Prediction of Material Properties",
+      "read_level": "Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "core",
+      "primary_read_summary": "CGCNN从晶体中原子的连接学习性质，并以局部化学环境贡献演示解释性。"
+    },
+    {
+      "id": "R16",
+      "title": "SchNet – A deep learning architecture for molecules and materials",
+      "authors": [
+        {
+          "given": "K. T.",
+          "family": "Schütt"
+        },
+        {
+          "given": "H. E.",
+          "family": "Sauceda"
+        },
+        {
+          "given": "P.-J.",
+          "family": "Kindermans"
+        },
+        {
+          "given": "A.",
+          "family": "Tkatchenko"
+        },
+        {
+          "given": "K.-R.",
+          "family": "Müller"
+        }
+      ],
+      "year": 2018,
+      "journal": "The Journal of Chemical Physics",
+      "volume": "148",
+      "article_number": "241722",
+      "doi": "10.1063/1.5019779",
+      "url": "https://doi.org/10.1063/1.5019779",
+      "topic": "图模型",
+      "paragraph": "paper-outline.md:I2",
+      "support": "原子结构表征方法背景。",
+      "metadata_source": "https://api.crossref.org/works/10.1063/1.5019779",
+      "retrieved_date": "2026-11-17",
+      "read_level": "Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "supporting_or_boundary",
+      "primary_read_summary": "SchNet用连续滤波卷积表示原子系统，演示分子与材料性质、势能和力场应用。"
+    },
+    {
+      "id": "R17",
+      "title": "Graph Networks as a Universal Machine Learning Framework for Molecules and Crystals",
+      "authors": [
+        {
+          "given": "Chi",
+          "family": "Chen"
+        },
+        {
+          "given": "Weike",
+          "family": "Ye"
+        },
+        {
+          "given": "Yunxing",
+          "family": "Zuo"
+        },
+        {
+          "given": "Chen",
+          "family": "Zheng"
+        },
+        {
+          "given": "Shyue Ping",
+          "family": "Ong"
+        }
+      ],
+      "year": 2019,
+      "journal": "Chemistry of Materials",
+      "volume": "31",
+      "pages": "3564-3572",
+      "doi": "10.1021/acs.chemmater.9b01294",
+      "url": "https://doi.org/10.1021/acs.chemmater.9b01294",
+      "topic": "图模型",
+      "paragraph": "paper-outline.md:I2",
+      "support": "MEGNet图网络性质预测路线。",
+      "metadata_source": "https://api.crossref.org/works/10.1021/acs.chemmater.9b01294",
+      "abstract_source": "https://arxiv.org/abs/1812.05055",
+      "retrieved_date": "2026-11-17",
+      "alternate_preprint": "https://arxiv.org/abs/1812.05055",
+      "alternate_preprint_title": "Graph Networks as a Universal Machine Learning Framework for Molecules and Crystals",
+      "read_level": "Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "supporting_or_boundary",
+      "primary_read_summary": "MEGNet以图网络统一分子与晶体性质预测，并研究全局状态输入和元素嵌入迁移。"
+    },
+    {
+      "id": "R18",
+      "title": "Atomistic Line Graph Neural Network for improved materials property predictions",
+      "authors": [
+        {
+          "given": "Kamal",
+          "family": "Choudhary"
+        },
+        {
+          "given": "Brian",
+          "family": "DeCost"
+        }
+      ],
+      "year": 2021,
+      "journal": "npj Computational Materials",
+      "volume": "7",
+      "article_number": "185",
+      "doi": "10.1038/s41524-021-00650-1",
+      "url": "https://doi.org/10.1038/s41524-021-00650-1",
+      "topic": "图模型",
+      "paragraph": "paper-outline.md:M3; paper-outline.md:I2; si-outline.md:S1-P3",
+      "support": "ALIGNN本稿骨干来源。",
+      "metadata_source": "https://api.crossref.org/works/10.1038/s41524-021-00650-1",
+      "retrieved_date": "2026-11-17",
+      "read_level": "Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "core",
+      "primary_read_summary": "ALIGNN在原子键图及其线图上传递信息以显式编码角度，在多个原子性质任务上评测。"
+    },
+    {
+      "id": "R19",
+      "title": "T2MAT (text-to-materials): A universal agent for generating material structures with goal properties from a single sentence",
+      "authors": [
+        {
+          "literal": "Song, Zhilong"
+        },
+        {
+          "literal": "Lu, Shuaihua"
+        },
+        {
+          "literal": "Zhou, Qionghua"
+        },
+        {
+          "literal": "Wang, Jinlan"
+        }
+      ],
+      "year": 2024,
+      "journal": "arXiv",
+      "doi": "10.48550/arXiv.2407.06489",
+      "url": "https://arxiv.org/abs/2407.06489",
+      "arxiv_id": "2407.06489",
+      "topic": "图模型",
+      "paragraph": "paper-outline.md:M3; si-outline.md:S1-P3",
+      "support": "CGTNet公开方法来源；CGTNet-R恢复实现须另记版本差异。",
+      "metadata_source": "https://arxiv.org/abs/2407.06489",
+      "abstract_source": "https://arxiv.org/abs/2407.06489",
+      "retrieved_date": "2026-11-17",
+      "read_level": "Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "core",
+      "primary_read_summary": "T2MAT结合文本目标、结构逆向设计和第一性原理验证；其中提出CGTNet以建模长程作用并提高性质预测。"
+    },
+    {
+      "id": "R20",
+      "title": "Physics-informed graph neural network representation learning for crystal property prediction",
+      "authors": [
+        {
+          "given": "Jie",
+          "family": "Cao"
+        },
+        {
+          "given": "Kai",
+          "family": "Huang"
+        },
+        {
+          "given": "Jian",
+          "family": "Mao"
+        },
+        {
+          "given": "Mengya",
+          "family": "Zhong"
+        },
+        {
+          "given": "Chen",
+          "family": "Chen"
+        },
+        {
+          "given": "Kexun",
+          "family": "Li"
+        },
+        {
+          "given": "Taikang",
+          "family": "Liu"
+        }
+      ],
+      "year": 2026,
+      "journal": "npj Computational Materials",
+      "volume": "12",
+      "article_number": "314",
+      "doi": "10.1038/s41524-026-02131-9",
+      "url": "https://doi.org/10.1038/s41524-026-02131-9",
+      "topic": "图模型",
+      "paragraph": "paper-outline.md:M3; si-outline.md:S1-P3",
+      "support": "本稿晶体AtomNet来源，不能误引同名药物模型。",
+      "metadata_source": "https://api.crossref.org/works/10.1038/s41524-026-02131-9",
+      "retrieved_date": "2026-11-17",
+      "identity_check": "Publisher abstract and results explicitly name AtomNet. This is the 2026 crystal property paper, not the unrelated 2015 drug-discovery AtomNet.",
+      "read_level": "Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "core",
+      "primary_read_summary": "晶体AtomNet构造物理化学属性原子描述符、多边特征和距离衰减，并用积分梯度分析属性贡献。"
+    },
+    {
+      "id": "R21",
+      "title": "Periodic Graph Transformers for Crystal Material Property Prediction",
+      "authors": [
+        {
+          "literal": "Yan, Keqiang"
+        },
+        {
+          "literal": "Liu, Yi"
+        },
+        {
+          "literal": "Lin, Yuchao"
+        },
+        {
+          "literal": "Ji, Shuiwang"
+        }
+      ],
+      "year": 2022,
+      "journal": "arXiv",
+      "doi": "10.48550/arXiv.2209.11807",
+      "url": "https://arxiv.org/abs/2209.11807",
+      "arxiv_id": "2209.11807",
+      "topic": "图模型",
+      "paragraph": "paper-outline.md:I2",
+      "support": "Matformer周期性结构表示相关工作。",
+      "metadata_source": "https://arxiv.org/abs/2209.11807",
+      "abstract_source": "https://arxiv.org/abs/2209.11807",
+      "retrieved_date": "2026-11-17",
+      "correction": "Initial candidate identifier resolved to an unrelated work; corrected against exact title and authors before inclusion.",
+      "read_level": "Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "supporting_or_boundary",
+      "primary_read_summary": "Matformer针对周期晶体图设计周期不变表示，显式编码相邻晶胞重复结构并进行性质预测比较。"
+    },
+    {
+      "id": "R22",
+      "title": "A universal graph deep learning interatomic potential for the periodic table",
+      "authors": [
+        {
+          "given": "Chi",
+          "family": "Chen"
+        },
+        {
+          "given": "Shyue Ping",
+          "family": "Ong"
+        }
+      ],
+      "year": 2022,
+      "journal": "Nature Computational Science",
+      "volume": "2",
+      "pages": "718-728",
+      "doi": "10.1038/s43588-022-00349-3",
+      "url": "https://doi.org/10.1038/s43588-022-00349-3",
+      "topic": "图模型",
+      "paragraph": "paper-outline.md:I2",
+      "support": "通用原子势与图表示背景，不等同本稿GNN分类器。",
+      "metadata_source": "https://api.crossref.org/works/10.1038/s43588-022-00349-3",
+      "abstract_source": "https://www.nature.com/articles/s43588-022-00349-3",
+      "retrieved_date": "2026-11-17",
+      "read_level": "Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "supporting_or_boundary",
+      "primary_read_summary": "M3GNet基于三体图网络和MP结构弛豫数据构建通用原子势，演示弛豫、动力学与稳定性筛选。"
+    },
+    {
+      "id": "R23",
+      "title": "Leveraging large language models for predictive chemistry",
+      "authors": [
+        {
+          "given": "Kevin Maik",
+          "family": "Jablonka"
+        },
+        {
+          "given": "Philippe",
+          "family": "Schwaller"
+        },
+        {
+          "given": "Andres",
+          "family": "Ortega-Guerrero"
+        },
+        {
+          "given": "Berend",
+          "family": "Smit"
+        }
+      ],
+      "year": 2024,
+      "journal": "Nature Machine Intelligence",
+      "volume": "6",
+      "pages": "161-169",
+      "doi": "10.1038/s42256-023-00788-1",
+      "url": "https://doi.org/10.1038/s42256-023-00788-1",
+      "topic": "材料语言",
+      "paragraph": "paper-outline.md:D1; paper-outline.md:I3",
+      "support": "GPT3向化学与材料预测迁移。",
+      "metadata_source": "https://api.crossref.org/works/10.1038/s42256-023-00788-1",
+      "retrieved_date": "2026-11-17",
+      "read_level": "Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "core",
+      "primary_read_summary": "通过把化学和材料问题表为自然语言问答微调GPT-3，与专用预测方法比较，包含低数据量和逆向设计任务。"
+    },
+    {
+      "id": "R24",
+      "title": "LLM-Prop: predicting the properties of crystalline materials using large language models",
+      "authors": [
+        {
+          "given": "Andre",
+          "family": "Niyongabo Rubungo"
+        },
+        {
+          "given": "Craig",
+          "family": "Arnold"
+        },
+        {
+          "given": "Barry P.",
+          "family": "Rand"
+        },
+        {
+          "given": "Adji Bousso",
+          "family": "Dieng"
+        }
+      ],
+      "year": 2025,
+      "journal": "npj Computational Materials",
+      "volume": "11",
+      "article_number": "186",
+      "doi": "10.1038/s41524-025-01536-2",
+      "url": "https://doi.org/10.1038/s41524-025-01536-2",
+      "topic": "材料语言",
+      "paragraph": "paper-outline.md:R1-P4; paper-outline.md:D1; paper-outline.md:I3; si-outline.md:S1-P2",
+      "support": "晶体文本与直接预测头前例。",
+      "metadata_source": "https://api.crossref.org/works/10.1038/s41524-025-01536-2",
+      "retrieved_date": "2026-11-17",
+      "read_level": "Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "core",
+      "primary_read_summary": "LLM-Prop从晶体文本描述预测性质，发布TextEdge并比较文本、CIF、压缩结构文本以及图模型和MatBERT。"
+    },
+    {
+      "id": "R25",
+      "title": "A multimodal large language model for materials science",
+      "authors": [
+        {
+          "given": "Yingheng",
+          "family": "Tang"
+        },
+        {
+          "given": "Wenbin",
+          "family": "Xu"
+        },
+        {
+          "given": "Jie",
+          "family": "Cao"
+        },
+        {
+          "given": "Weilu",
+          "family": "Gao"
+        },
+        {
+          "given": "Steven",
+          "family": "Farrell"
+        },
+        {
+          "given": "Benjamin",
+          "family": "Erichson"
+        },
+        {
+          "given": "Michael W.",
+          "family": "Mahoney"
+        },
+        {
+          "given": "Andy",
+          "family": "Nonaka"
+        },
+        {
+          "given": "Zhi Jackie",
+          "family": "Yao"
+        }
+      ],
+      "year": 2026,
+      "journal": "Nature Machine Intelligence",
+      "volume": "8",
+      "pages": "588-601",
+      "doi": "10.1038/s42256-026-01214-y",
+      "url": "https://doi.org/10.1038/s42256-026-01214-y",
+      "topic": "融合相关",
+      "paragraph": "paper-outline.md:R2-P4; paper-outline.md:I5",
+      "support": "MatterChat结构与语言桥接，非本稿式F1的首创证据。",
+      "metadata_source": "https://api.crossref.org/works/10.1038/s42256-026-01214-y",
+      "abstract_source": "https://www.nature.com/articles/s42256-026-01214-y",
+      "retrieved_date": "2026-11-17",
+      "abstract_retrieved_date": "2026-11-16",
+      "read_level": "Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "core",
+      "primary_read_summary": "MatterChat用桥接模块对齐预训练原子势与LLM，融合结构和文本，评测性质预测、推理和合成相关用途。"
+    },
+    {
+      "id": "R26",
+      "title": "Hybrid-LLM-GNN: integrating large language models and graph neural networks for enhanced materials property prediction",
+      "authors": [
+        {
+          "given": "Youjia",
+          "family": "Li"
+        },
+        {
+          "given": "Vishu",
+          "family": "Gupta"
+        },
+        {
+          "given": "Muhammed Nur Talha",
+          "family": "Kilic"
+        },
+        {
+          "given": "Kamal",
+          "family": "Choudhary"
+        },
+        {
+          "given": "Daniel",
+          "family": "Wines"
+        },
+        {
+          "given": "Wei-keng",
+          "family": "Liao"
+        },
+        {
+          "given": "Alok",
+          "family": "Choudhary"
+        },
+        {
+          "given": "Ankit",
+          "family": "Agrawal"
+        }
+      ],
+      "year": 2025,
+      "journal": "Digital Discovery",
+      "volume": "4",
+      "pages": "376-383",
+      "doi": "10.1039/d4dd00199k",
+      "url": "https://doi.org/10.1039/d4dd00199k",
+      "topic": "融合相关",
+      "paragraph": "paper-outline.md:R2-P4; paper-outline.md:D2; paper-outline.md:I5",
+      "support": "图文融合已有先例；不把特征拼接称全新方法。",
+      "metadata_source": "https://api.crossref.org/works/10.1039/d4dd00199k",
+      "abstract_source": "https://www.nist.gov/publications/hybrid-llm-gnn-integrating-large-language-models-and-graph-neural-networks-enhanced",
+      "retrieved_date": "2026-11-17",
+      "metadata_abstract_discrepancy": "Crossref contains a short 25%-accuracy description; original author institution abstract describes cross-property MAE results. The short metadata description is not used as evidence.",
+      "abstract_is_paraphrase": true,
+      "read_level": "Original author-institution abstract read; publisher-metadata short description rejected as inconsistent.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "core",
+      "primary_read_summary": "作者机构版摘要描述从GNN和LLM提取并结合表示，在七种性质的跨任务迁移中比较，并用文本擦除分析输入部分。"
+    },
+    {
+      "id": "R27",
+      "title": "Less can be more for predicting properties with large language models",
+      "authors": [
+        {
+          "given": "Nawaf",
+          "family": "Alampara"
+        },
+        {
+          "given": "Santiago",
+          "family": "Miret"
+        },
+        {
+          "given": "Kevin Maik",
+          "family": "Jablonka"
+        }
+      ],
+      "year": 2026,
+      "journal": "Nature Computational Science",
+      "volume": "6",
+      "pages": "1124-1132",
+      "doi": "10.1038/s43588-026-01045-2",
+      "url": "https://doi.org/10.1038/s43588-026-01045-2",
+      "topic": "输入信息",
+      "paragraph": "paper-outline.md:D2; paper-outline.md:I3; si-outline.md:S5-P1; si-outline.md:S6-P1",
+      "support": "文本表示简化与信息利用背景；不证明本稿坐标无效。",
+      "metadata_source": "https://api.crossref.org/works/10.1038/s43588-026-01045-2",
+      "retrieved_date": "2026-11-17",
+      "read_level": "Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "core",
+      "primary_read_summary": "通过MatText和可控合成任务研究坐标—类别输入；作者报告其所测LLM的坐标学习限制。该结论不能直接替代本稿模型的实验判断。"
+    },
+    {
+      "id": "R28",
+      "title": "LLM4Mat-Bench: Benchmarking Large Language Models for Materials Property Prediction",
+      "authors": [
+        {
+          "literal": "Rubungo, Andre Niyongabo"
+        },
+        {
+          "literal": "Li, Kangming"
+        },
+        {
+          "literal": "Hattrick-Simpers, Jason"
+        },
+        {
+          "literal": "Dieng, Adji Bousso"
+        }
+      ],
+      "year": 2024,
+      "journal": "arXiv",
+      "doi": "10.48550/arXiv.2411.00177",
+      "url": "https://arxiv.org/abs/2411.00177",
+      "arxiv_id": "2411.00177",
+      "topic": "材料语言",
+      "paragraph": "paper-outline.md:I3",
+      "support": "LLM材料评测相关协议，不能声称首次所有LLM材料benchmark。",
+      "metadata_source": "https://arxiv.org/abs/2411.00177",
+      "abstract_source": "https://arxiv.org/abs/2411.00177",
+      "retrieved_date": "2026-11-17",
+      "read_level": "Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "core",
+      "primary_read_summary": "LLM4Mat-Bench整合多个材料来源、性质和输入表示，比较微调模型与通用聊天模型，强调规范评测和任务适配。"
+    },
+    {
+      "id": "R29",
+      "title": "Unsupervised word embeddings capture latent knowledge from materials science literature",
+      "authors": [
+        {
+          "given": "Vahe",
+          "family": "Tshitoyan"
+        },
+        {
+          "given": "John",
+          "family": "Dagdelen"
+        },
+        {
+          "given": "Leigh",
+          "family": "Weston"
+        },
+        {
+          "given": "Alexander",
+          "family": "Dunn"
+        },
+        {
+          "given": "Ziqin",
+          "family": "Rong"
+        },
+        {
+          "given": "Olga",
+          "family": "Kononova"
+        },
+        {
+          "given": "Kristin A.",
+          "family": "Persson"
+        },
+        {
+          "given": "Gerbrand",
+          "family": "Ceder"
+        },
+        {
+          "given": "Anubhav",
+          "family": "Jain"
+        }
+      ],
+      "year": 2019,
+      "journal": "Nature",
+      "volume": "571",
+      "pages": "95-98",
+      "doi": "10.1038/s41586-019-1335-8",
+      "url": "https://doi.org/10.1038/s41586-019-1335-8",
+      "topic": "材料语言",
+      "paragraph": "paper-outline.md:I3",
+      "support": "材料文本预训练表示的早期背景。",
+      "metadata_source": "https://api.crossref.org/works/10.1038/s41586-019-1335-8",
+      "abstract_source": "https://www.nature.com/articles/s41586-019-1335-8",
+      "retrieved_date": "2026-11-17",
+      "read_level": "Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "supporting_or_boundary",
+      "primary_read_summary": "从材料文献无监督学习词向量，显示元素周期关系和材料关联可在文本表示中体现，并研究历史文献的发现线索。"
+    },
+    {
+      "id": "R30",
+      "title": "Quantifying the advantage of domain-specific pre-training on named entity recognition tasks in materials science",
+      "authors": [
+        {
+          "given": "Amalie",
+          "family": "Trewartha"
+        },
+        {
+          "given": "Nicholas",
+          "family": "Walker"
+        },
+        {
+          "given": "Haoyan",
+          "family": "Huo"
+        },
+        {
+          "given": "Sanghoon",
+          "family": "Lee"
+        },
+        {
+          "given": "Kevin",
+          "family": "Cruse"
+        },
+        {
+          "given": "John",
+          "family": "Dagdelen"
+        },
+        {
+          "given": "Alexander",
+          "family": "Dunn"
+        },
+        {
+          "given": "Kristin A.",
+          "family": "Persson"
+        },
+        {
+          "given": "Gerbrand",
+          "family": "Ceder"
+        },
+        {
+          "given": "Anubhav",
+          "family": "Jain"
+        }
+      ],
+      "year": 2022,
+      "journal": "Patterns",
+      "volume": "3",
+      "pages": "100488",
+      "article_number": "100488",
+      "doi": "10.1016/j.patter.2022.100488",
+      "url": "https://doi.org/10.1016/j.patter.2022.100488",
+      "topic": "材料语言",
+      "paragraph": "paper-outline.md:R1-P4; paper-outline.md:I3",
+      "support": "材料领域语言模型背景与通用决策适配区别。",
+      "metadata_source": "https://api.crossref.org/works/10.1016/j.patter.2022.100488",
+      "abstract_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9024010/",
+      "retrieved_date": "2026-11-17",
+      "read_level": "Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "supporting_or_boundary",
+      "primary_read_summary": "比较BiLSTM、BERT、SciBERT和MatBERT在三个材料命名实体识别数据集上的表现，评估领域预训练的作用。它不是直接材料性质基准。"
+    },
+    {
+      "id": "R31",
+      "title": "this-that-model-1.0: A typed decision model that decides in 30 ms, for a millionth of a cent",
+      "authors": [
+        {
+          "literal": "Cheng, Zehua"
+        },
+        {
+          "literal": "Dai, Wei"
+        },
+        {
+          "literal": "Sun, Jiahao"
+        }
+      ],
+      "year": 2026,
+      "journal": "arXiv",
+      "doi": "10.48550/arXiv.2609.23886",
+      "url": "https://arxiv.org/abs/2609.23886",
+      "arxiv_id": "2609.23886",
+      "topic": "决策模型",
+      "paragraph": "paper-outline.md:M3; paper-outline.md:I4; si-outline.md:S1-P3",
+      "support": "通用typed决策模型的定义；原生任务速度不外推材料。",
+      "metadata_source": "https://arxiv.org/abs/2609.23886",
+      "abstract_source": "https://arxiv.org/abs/2609.23886",
+      "retrieved_date": "2026-11-17",
+      "read_level": "Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "core",
+      "primary_read_summary": "THIS-THAT采用指定位置隐状态和调用者给定选项直接读出决策，不生成答案文本；原论文报告语义任务速度、概率和失败场景，不能外推为本稿材料速度。"
+    },
+    {
+      "id": "R32",
+      "title": "Jev for Scientific Decisions: Evaluating Semantic Choices and Their Consequences",
+      "authors": [
+        {
+          "literal": "Deng, Boyuan"
+        },
+        {
+          "literal": "Fan, Shuyi"
+        },
+        {
+          "literal": "Zhang, Hongyang"
+        },
+        {
+          "literal": "Xie, Xinhong"
+        }
+      ],
+      "year": 2026,
+      "journal": "arXiv",
+      "doi": "10.48550/arXiv.2609.24965",
+      "url": "https://arxiv.org/abs/2609.24965",
+      "arxiv_id": "2609.24965",
+      "topic": "决策模型",
+      "paragraph": "paper-outline.md:M3; paper-outline.md:I4; si-outline.md:S1-P3",
+      "support": "科学语义决策相关工作，不能声称首次科学Jev应用。",
+      "metadata_source": "https://arxiv.org/abs/2609.24965",
+      "abstract_source": "https://arxiv.org/abs/2609.24965",
+      "retrieved_date": "2026-11-17",
+      "read_level": "Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "core",
+      "primary_read_summary": "研究Jev在证据与候选关系已准备好的科学语义选择中表现，分别评价选择、下游数值与结论标签；说明只看最终标签可能掩盖错误。"
+    },
+    {
+      "id": "R33",
+      "title": "Qwen3 Embedding: Advancing Text Embedding and Reranking Through Foundation Models",
+      "authors": [
+        {
+          "literal": "Zhang, Yanzhao"
+        },
+        {
+          "literal": "Li, Mingxin"
+        },
+        {
+          "literal": "Long, Dingkun"
+        },
+        {
+          "literal": "Zhang, Xin"
+        },
+        {
+          "literal": "Lin, Huan"
+        },
+        {
+          "literal": "Yang, Baosong"
+        },
+        {
+          "literal": "Xie, Pengjun"
+        },
+        {
+          "literal": "Yang, An"
+        },
+        {
+          "literal": "Liu, Dayiheng"
+        },
+        {
+          "literal": "Lin, Junyang"
+        },
+        {
+          "literal": "Huang, Fei"
+        },
+        {
+          "literal": "Zhou, Jingren"
+        }
+      ],
+      "year": 2025,
+      "journal": "arXiv",
+      "doi": "10.48550/arXiv.2506.05176",
+      "url": "https://arxiv.org/abs/2506.05176",
+      "arxiv_id": "2506.05176",
+      "topic": "语言骨干",
+      "paragraph": "paper-outline.md:M3; si-outline.md:S1-P3",
+      "support": "JevEmbed所用嵌入骨干背景，决策适配权重另用模型卡。",
+      "metadata_source": "https://arxiv.org/abs/2506.05176",
+      "abstract_source": "https://arxiv.org/abs/2506.05176",
+      "retrieved_date": "2026-11-17",
+      "read_level": "Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "core",
+      "primary_read_summary": "Qwen3 Embedding介绍多个规模的嵌入和重排序模型、多阶段训练和跨语言检索评测；是嵌入骨干来源，不是JevEmbed适配权重证明。"
+    },
+    {
+      "id": "R34",
+      "title": "Qwen3 Technical Report",
+      "authors": [
+        {
+          "literal": "An Yang"
+        },
+        {
+          "literal": "Anfeng Li"
+        },
+        {
+          "literal": "Baosong Yang"
+        },
+        {
+          "literal": "Beichen Zhang"
+        },
+        {
+          "literal": "Binyuan Hui"
+        },
+        {
+          "literal": "Bo Zheng"
+        },
+        {
+          "literal": "Bowen Yu"
+        },
+        {
+          "literal": "Chang Gao"
+        },
+        {
+          "literal": "Chengen Huang"
+        },
+        {
+          "literal": "Chenxu Lv"
+        },
+        {
+          "literal": "Chujie Zheng"
+        },
+        {
+          "literal": "Dayiheng Liu"
+        },
+        {
+          "literal": "Fan Zhou"
+        },
+        {
+          "literal": "Fei Huang"
+        },
+        {
+          "literal": "Feng Hu"
+        },
+        {
+          "literal": "Hao Ge"
+        },
+        {
+          "literal": "Haoran Wei"
+        },
+        {
+          "literal": "Huan Lin"
+        },
+        {
+          "literal": "Jialong Tang"
+        },
+        {
+          "literal": "Jian Yang"
+        },
+        {
+          "literal": "Jianhong Tu"
+        },
+        {
+          "literal": "Jianwei Zhang"
+        },
+        {
+          "literal": "Jianxin Yang"
+        },
+        {
+          "literal": "Jiaxi Yang"
+        },
+        {
+          "literal": "Jing Zhou"
+        },
+        {
+          "literal": "Jingren Zhou"
+        },
+        {
+          "literal": "Junyang Lin"
+        },
+        {
+          "literal": "Kai Dang"
+        },
+        {
+          "literal": "Keqin Bao"
+        },
+        {
+          "literal": "Kexin Yang"
+        },
+        {
+          "literal": "Le Yu"
+        },
+        {
+          "literal": "Lianghao Deng"
+        },
+        {
+          "literal": "Mei Li"
+        },
+        {
+          "literal": "Mingfeng Xue"
+        },
+        {
+          "literal": "Mingze Li"
+        },
+        {
+          "literal": "Pei Zhang"
+        },
+        {
+          "literal": "Peng Wang"
+        },
+        {
+          "literal": "Qin Zhu"
+        },
+        {
+          "literal": "Rui Men"
+        },
+        {
+          "literal": "Ruize Gao"
+        },
+        {
+          "literal": "Shixuan Liu"
+        },
+        {
+          "literal": "Shuang Luo"
+        },
+        {
+          "literal": "Tianhao Li"
+        },
+        {
+          "literal": "Tianyi Tang"
+        },
+        {
+          "literal": "Wenbiao Yin"
+        },
+        {
+          "literal": "Xingzhang Ren"
+        },
+        {
+          "literal": "Xinyu Wang"
+        },
+        {
+          "literal": "Xinyu Zhang"
+        },
+        {
+          "literal": "Xuancheng Ren"
+        },
+        {
+          "literal": "Yang Fan"
+        },
+        {
+          "literal": "Yang Su"
+        },
+        {
+          "literal": "Yichang Zhang"
+        },
+        {
+          "literal": "Yinger Zhang"
+        },
+        {
+          "literal": "Yu Wan"
+        },
+        {
+          "literal": "Yuqiong Liu"
+        },
+        {
+          "literal": "Zekun Wang"
+        },
+        {
+          "literal": "Zeyu Cui"
+        },
+        {
+          "literal": "Zhenru Zhang"
+        },
+        {
+          "literal": "Zhipeng Zhou"
+        },
+        {
+          "literal": "Zihan Qiu"
+        }
+      ],
+      "year": 2025,
+      "journal": "arXiv",
+      "doi": "10.48550/arXiv.2505.09388",
+      "url": "https://arxiv.org/abs/2505.09388",
+      "arxiv_id": "2505.09388",
+      "topic": "语言骨干",
+      "paragraph": "paper-outline.md:M3; si-outline.md:S1-P3",
+      "support": "Qwen家族技术背景；实际Qwen3.5权重不可用本报告替代。",
+      "metadata_source": "https://export.arxiv.org/api/query?id_list=2505.09388",
+      "abstract_source": "https://arxiv.org/abs/2505.09388",
+      "retrieved_date": "2026-11-17",
+      "read_level": "Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "supporting_or_boundary",
+      "primary_read_summary": "Qwen3报告介绍稠密与混合专家家族、思考模式与预算及多语言能力；其对象是Qwen3，不能用于代替Qwen3.5实际checkpoint记录。"
+    },
+    {
+      "id": "R35",
+      "title": "Determinism analysis in Hybrid-LLM-GNN modeling for materials property prediction",
+      "authors": [
+        {
+          "given": "Youjia",
+          "family": "Li"
+        },
+        {
+          "given": "Daniel",
+          "family": "Wines"
+        },
+        {
+          "given": "Kamal",
+          "family": "Choudhary"
+        },
+        {
+          "given": "Vishu",
+          "family": "Gupta"
+        },
+        {
+          "given": "Muhammed",
+          "family": "Nur Talha Kilic"
+        },
+        {
+          "given": "Sayak",
+          "family": "Chakrabarty"
+        },
+        {
+          "given": "Wei-keng",
+          "family": "Liao"
+        },
+        {
+          "given": "Alok",
+          "family": "Choudhary"
+        },
+        {
+          "given": "Ankit",
+          "family": "Agrawal"
+        }
+      ],
+      "year": 2026,
+      "journal": "Machine Learning: Science and Technology",
+      "volume": "7",
+      "pages": "035031",
+      "doi": "10.1088/2632-2153/ae696b",
+      "url": "https://doi.org/10.1088/2632-2153/ae696b",
+      "topic": "重复性与漂移",
+      "paragraph": "paper-outline.md:M8; si-outline.md:S6-P4",
+      "support": "融合模型软硬件重复性文献；本稿漂移的背景边界，不据此断定实际漂移根因。",
+      "metadata_source": "https://api.crossref.org/works/10.1088/2632-2153/ae696b",
+      "abstract_source": "https://doi.org/10.1088/2632-2153/ae696b",
+      "retrieved_date": "2026-11-17",
+      "correction": "Replaced generic Transformer background by a directly relevant 2026 fusion-determinism study.",
+      "read_level": "Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "core",
+      "primary_read_summary": "对Hybrid-LLM-GNN训练和推理中的软硬件非确定性进行研究，比较数据集和逐样本差异并给出重复性建议；不能据此确认本稿漂移根因。"
+    },
+    {
+      "id": "R36",
+      "title": "Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer",
+      "authors": [
+        {
+          "literal": "Colin Raffel"
+        },
+        {
+          "literal": "Noam Shazeer"
+        },
+        {
+          "literal": "Adam Roberts"
+        },
+        {
+          "literal": "Katherine Lee"
+        },
+        {
+          "literal": "Sharan Narang"
+        },
+        {
+          "literal": "Michael Matena"
+        },
+        {
+          "literal": "Yanqi Zhou"
+        },
+        {
+          "literal": "Wei Li"
+        },
+        {
+          "literal": "Peter J. Liu"
+        }
+      ],
+      "year": 2020,
+      "journal": "Journal of Machine Learning Research",
+      "url": "https://jmlr.org/papers/v21/20-074.html",
+      "topic": "语言骨干",
+      "paragraph": "paper-outline.md:I3; si-outline.md:S1-P2",
+      "support": "T5与直接预测适配的背景来源。",
+      "metadata_source": "https://jmlr.org/papers/v21/20-074.html",
+      "abstract_source": "https://jmlr.org/papers/v21/20-074.html",
+      "retrieved_date": "2026-11-17",
+      "volume": "21",
+      "issue": "140",
+      "pages": "1-67",
+      "read_level": "Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "supporting_or_boundary",
+      "primary_read_summary": "T5系统比较预训练目标、模型、数据和迁移方式，以文本到文本框架统一多个语言任务。"
+    },
+    {
+      "id": "R37",
+      "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+      "authors": [
+        {
+          "literal": "Edward J. Hu"
+        },
+        {
+          "literal": "Yelong Shen"
+        },
+        {
+          "literal": "Phillip Wallis"
+        },
+        {
+          "literal": "Zeyuan Allen-Zhu"
+        },
+        {
+          "literal": "Yuanzhi Li"
+        },
+        {
+          "literal": "Shean Wang"
+        },
+        {
+          "literal": "Lu Wang"
+        },
+        {
+          "literal": "Weizhu Chen"
+        }
+      ],
+      "year": 2021,
+      "journal": "arXiv",
+      "doi": "10.48550/arXiv.2106.09685",
+      "url": "https://arxiv.org/abs/2106.09685",
+      "arxiv_id": "2106.09685",
+      "topic": "适配方法",
+      "paragraph": "paper-outline.md:M4; si-outline.md:S1-P3",
+      "support": "低秩适配方法；以实际配置说明用了哪些模块。",
+      "metadata_source": "https://export.arxiv.org/api/query?id_list=2106.09685",
+      "abstract_source": "https://arxiv.org/abs/2106.09685",
+      "retrieved_date": "2026-11-17",
+      "read_level": "Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "core",
+      "primary_read_summary": "LoRA冻结预训练权重并加入可训练低秩更新，以降低适配参数和资源需求；本稿是否使用及具体模块由运行配置决定。"
+    },
+    {
+      "id": "R38",
+      "title": "Adam: A Method for Stochastic Optimization",
+      "authors": [
+        {
+          "literal": "Diederik P. Kingma"
+        },
+        {
+          "literal": "Jimmy Ba"
+        }
+      ],
+      "year": 2014,
+      "journal": "arXiv",
+      "doi": "10.48550/arXiv.1412.6980",
+      "url": "https://arxiv.org/abs/1412.6980",
+      "arxiv_id": "1412.6980",
+      "topic": "训练方法",
+      "paragraph": "paper-outline.md:M4; si-outline.md:S1-P3",
+      "support": "优化器原始方法，实际算法以运行配置核对。",
+      "metadata_source": "https://export.arxiv.org/api/query?id_list=1412.6980",
+      "abstract_source": "https://arxiv.org/abs/1412.6980",
+      "retrieved_date": "2026-11-17",
+      "read_level": "Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "supporting_or_boundary",
+      "primary_read_summary": "Adam用梯度一二阶矩的自适应估计进行随机优化，并讨论适用条件、算法变体与原论文收敛分析。"
+    },
+    {
+      "id": "R39",
+      "title": "Decoupled Weight Decay Regularization",
+      "authors": [
+        {
+          "literal": "Ilya Loshchilov"
+        },
+        {
+          "literal": "Frank Hutter"
+        }
+      ],
+      "year": 2017,
+      "journal": "arXiv",
+      "doi": "10.48550/arXiv.1711.05101",
+      "url": "https://arxiv.org/abs/1711.05101",
+      "arxiv_id": "1711.05101",
+      "topic": "训练方法",
+      "paragraph": "paper-outline.md:M4; si-outline.md:S1-P3",
+      "support": "AdamW与权重衰减方法。",
+      "metadata_source": "https://export.arxiv.org/api/query?id_list=1711.05101",
+      "abstract_source": "https://arxiv.org/abs/1711.05101",
+      "retrieved_date": "2026-11-17",
+      "read_level": "Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "core",
+      "primary_read_summary": "AdamW把权重衰减与自适应优化更新解耦，说明其与常用L2实现的差别并评测泛化影响。"
+    },
+    {
+      "id": "R40",
+      "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+      "authors": [
+        {
+          "literal": "Tri Dao"
+        },
+        {
+          "literal": "Daniel Y. Fu"
+        },
+        {
+          "literal": "Stefano Ermon"
+        },
+        {
+          "literal": "Atri Rudra"
+        },
+        {
+          "literal": "Christopher Ré"
+        }
+      ],
+      "year": 2022,
+      "journal": "arXiv",
+      "doi": "10.48550/arXiv.2205.14135",
+      "url": "https://arxiv.org/abs/2205.14135",
+      "arxiv_id": "2205.14135",
+      "topic": "效率方法",
+      "paragraph": "si-outline.md:S3-P3",
+      "support": "计时的软件实现背景；不把内核速度当材料模型科学优势。",
+      "metadata_source": "https://export.arxiv.org/api/query?id_list=2205.14135",
+      "abstract_source": "https://arxiv.org/abs/2205.14135",
+      "retrieved_date": "2026-11-17",
+      "read_level": "Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "supporting_or_boundary",
+      "primary_read_summary": "FlashAttention以分块降低不同GPU存储层间读写，计算精确注意力；原论文内核和端到端加速不能直接当作本稿材料模型优势。"
+    },
+    {
+      "id": "R41",
+      "title": "On Calibration of Modern Neural Networks",
+      "authors": [
+        {
+          "literal": "Chuan Guo"
+        },
+        {
+          "literal": "Geoff Pleiss"
+        },
+        {
+          "literal": "Yu Sun"
+        },
+        {
+          "literal": "Kilian Q. Weinberger"
+        }
+      ],
+      "year": 2017,
+      "journal": "International Conference on Machine Learning",
+      "url": "https://proceedings.mlr.press/v70/guo17a.html",
+      "topic": "概率评价",
+      "paragraph": "paper-outline.md:M7; paper-outline.md:R4-P2; paper-outline.md:I5; si-outline.md:S3-P1",
+      "support": "温度校准与置信度正确率关系。",
+      "metadata_source": "https://proceedings.mlr.press/v70/guo17a.html",
+      "abstract_source": "https://proceedings.mlr.press/v70/guo17a.html",
+      "retrieved_date": "2026-11-17",
+      "pages": "1321-1330",
+      "volume": "70",
+      "read_level": "Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "core",
+      "primary_read_summary": "研究现代神经网络置信度与真实正确率的偏差，比较后处理校准方法，其中温度缩放在所测数据上有效。"
+    },
+    {
+      "id": "R42",
+      "title": "Verification of forecasts expressed in terms of probability",
+      "authors": [
+        {
+          "given": "Glenn W.",
+          "family": "Brier"
+        }
+      ],
+      "year": 1950,
+      "journal": "Monthly Weather Review",
+      "volume": "78",
+      "pages": "1-3",
+      "doi": "10.1175/1520-0493(1950)078<0001:vofeit>2.0.co;2",
+      "url": "https://doi.org/10.1175/1520-0493(1950)078<0001:vofeit>2.0.co;2",
+      "topic": "概率评价",
+      "paragraph": "paper-outline.md:M7; paper-outline.md:R4-P1; si-outline.md:S3-P1",
+      "support": "Brier评分的历史原始来源；本稿二类求和公式同时由R43 Sec.3.1及实际实现支撑，不声称已读完1950全文。",
+      "metadata_source": "https://api.crossref.org/works/10.1175/1520-0493(1950)078<0001:vofeit>2.0.co;2",
+      "abstract_source": "https://www.probabilityandfinance.com/GTP2014/Slides/Abernethy1.pdf",
+      "retrieved_date": "2026-11-17",
+      "primary_pdf_sha256": "caf28cb17c0994bc6c4c0c79aee443c012bd94574c29f4a4016a2c60825666cd",
+      "primary_reproduction_note": "Original article image reproduced on PDF page 16; introductory paragraph read, cropped formula not treated as fully read. Publisher Crossref verifies article metadata.",
+      "read_level": "Original title/introduction and initial definition paragraph reproduced in slide deck, PDF page 16; formula itself is supported by R43 Sec. 3.1. No abstract exists in original. Original AMS full text not retrieved.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "core",
+      "primary_read_summary": "历史原文引言讨论概率预报的评分尺度，并开始定义事件类别与预测概率。只读取到公开扫描中可见的引言和定义开头，完整评分公式另由R43支撑。"
+    },
+    {
+      "id": "R43",
+      "title": "Strictly Proper Scoring Rules, Prediction, and Estimation",
+      "authors": [
+        {
+          "given": "Tilmann",
+          "family": "Gneiting"
+        },
+        {
+          "given": "Adrian E",
+          "family": "Raftery"
+        }
+      ],
+      "year": 2007,
+      "journal": "Journal of the American Statistical Association",
+      "volume": "102",
+      "pages": "359-378",
+      "doi": "10.1198/016214506000001437",
+      "url": "https://doi.org/10.1198/016214506000001437",
+      "topic": "概率评价",
+      "paragraph": "paper-outline.md:M7; paper-outline.md:R4-P1; paper-outline.md:I5; si-outline.md:S3-P1",
+      "support": "严格proper scoring与总体概率质量，区别于单独校准。",
+      "metadata_source": "https://api.crossref.org/works/10.1198/016214506000001437",
+      "abstract_source": "https://sites.stat.washington.edu/raftery/Research/PDF/Gneiting2007jasa.pdf",
+      "retrieved_date": "2026-11-17",
+      "read_level": "Original PDF abstract and first-page bibliographic data read; Sec.3.1 categorical quadratic/logarithmic score definitions also read.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "core",
+      "primary_read_summary": "阐述proper和strictly proper评分规则，区分类别二次评分与对数评分；已额外读Sec.3.1公式。它们评价整体概率预测质量，并非单独校准度量。"
+    },
+    {
+      "id": "R44",
+      "title": "Evaluating model calibration in classification",
+      "authors": [
+        {
+          "literal": "Vaicenavicius, Juozas"
+        },
+        {
+          "literal": "Widmann, David"
+        },
+        {
+          "literal": "Andersson, Carl"
+        },
+        {
+          "literal": "Lindsten, Fredrik"
+        },
+        {
+          "literal": "Roll, Jacob"
+        },
+        {
+          "literal": "Schön, Thomas B."
+        }
+      ],
+      "year": 2019,
+      "journal": "arXiv",
+      "doi": "10.48550/arXiv.1902.06977",
+      "url": "https://arxiv.org/abs/1902.06977",
+      "arxiv_id": "1902.06977",
+      "topic": "概率评价",
+      "paragraph": "paper-outline.md:M7; paper-outline.md:R4-P2; si-outline.md:S3-P1",
+      "support": "校准评估与统计检验口径。",
+      "metadata_source": "https://arxiv.org/abs/1902.06977",
+      "abstract_source": "https://arxiv.org/abs/1902.06977",
+      "retrieved_date": "2026-11-17",
+      "read_level": "Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "core",
+      "primary_read_summary": "从概率论构建分类校准评价框架，指出常用评价的细节与解释差异，提出多维可靠性展示。"
+    },
+    {
+      "id": "R45",
+      "title": "Measuring Calibration in Deep Learning",
+      "authors": [
+        {
+          "literal": "Nixon, Jeremy"
+        },
+        {
+          "literal": "Dusenberry, Mike"
+        },
+        {
+          "literal": "Jerfel, Ghassen"
+        },
+        {
+          "literal": "Nguyen, Timothy"
+        },
+        {
+          "literal": "Liu, Jeremiah"
+        },
+        {
+          "literal": "Zhang, Linchuan"
+        },
+        {
+          "literal": "Tran, Dustin"
+        }
+      ],
+      "year": 2019,
+      "journal": "arXiv",
+      "doi": "10.48550/arXiv.1904.01685",
+      "url": "https://arxiv.org/abs/1904.01685",
+      "arxiv_id": "1904.01685",
+      "topic": "概率评价",
+      "paragraph": "paper-outline.md:M7; paper-outline.md:R4-P2; si-outline.md:S3-P1",
+      "support": "ECE对分箱等定义的敏感性。",
+      "metadata_source": "https://arxiv.org/abs/1904.01685",
+      "abstract_source": "https://arxiv.org/abs/1904.01685",
+      "retrieved_date": "2026-11-17",
+      "read_level": "Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "core",
+      "primary_read_summary": "研究校准度量对分箱、类别条件、阈值和范数的敏感性，说明不同定义可改变校准方法的排序。"
+    },
+    {
+      "id": "R46",
+      "title": "Can You Trust Your Model's Uncertainty? Evaluating Predictive Uncertainty Under Dataset Shift",
+      "authors": [
+        {
+          "literal": "Yaniv Ovadia"
+        },
+        {
+          "literal": "Emily Fertig"
+        },
+        {
+          "literal": "Jie Ren"
+        },
+        {
+          "literal": "Zachary Nado"
+        },
+        {
+          "literal": "D Sculley"
+        },
+        {
+          "literal": "Sebastian Nowozin"
+        },
+        {
+          "literal": "Joshua V. Dillon"
+        },
+        {
+          "literal": "Balaji Lakshminarayanan"
+        },
+        {
+          "literal": "Jasper Snoek"
+        }
+      ],
+      "year": 2019,
+      "journal": "arXiv",
+      "doi": "10.48550/arXiv.1906.02530",
+      "url": "https://arxiv.org/abs/1906.02530",
+      "arxiv_id": "1906.02530",
+      "topic": "不确定性边界",
+      "paragraph": "paper-outline.md:R4-P4; paper-outline.md:D3",
+      "support": "分布漂移不确定性边界，不声称本稿已测OOD。",
+      "metadata_source": "https://export.arxiv.org/api/query?id_list=1906.02530",
+      "abstract_source": "https://arxiv.org/abs/1906.02530",
+      "retrieved_date": "2026-11-17",
+      "read_level": "Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "supporting_or_boundary",
+      "primary_read_summary": "大规模比较分类不确定性方法在分布变化下的表现，发现常规后处理校准在变化分布下可能不足。"
+    },
+    {
+      "id": "R47",
+      "title": "Simple and Scalable Predictive Uncertainty Estimation using Deep Ensembles",
+      "authors": [
+        {
+          "literal": "Balaji Lakshminarayanan"
+        },
+        {
+          "literal": "Alexander Pritzel"
+        },
+        {
+          "literal": "Charles Blundell"
+        }
+      ],
+      "year": 2016,
+      "journal": "arXiv",
+      "doi": "10.48550/arXiv.1612.01474",
+      "url": "https://arxiv.org/abs/1612.01474",
+      "arxiv_id": "1612.01474",
+      "topic": "不确定性边界",
+      "paragraph": "paper-outline.md:R4-P4; paper-outline.md:D3",
+      "support": "多模型集成与单次类别概率区别；本稿三seed不是自动集成。",
+      "metadata_source": "https://export.arxiv.org/api/query?id_list=1612.01474",
+      "abstract_source": "https://arxiv.org/abs/1612.01474",
+      "retrieved_date": "2026-11-17",
+      "read_level": "Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "supporting_or_boundary",
+      "primary_read_summary": "提出深集成作为可并行的不确定性方法并评测已知及未知分布输入；本稿逐种子指标平均不是该概率集成。"
+    },
+    {
+      "id": "R48",
+      "title": "Selective Classification for Deep Neural Networks",
+      "authors": [
+        {
+          "literal": "Yonatan Geifman"
+        },
+        {
+          "literal": "Ran El-Yaniv"
+        }
+      ],
+      "year": 2017,
+      "journal": "arXiv",
+      "doi": "10.48550/arXiv.1705.08500",
+      "url": "https://arxiv.org/abs/1705.08500",
+      "arxiv_id": "1705.08500",
+      "topic": "置信筛选",
+      "paragraph": "paper-outline.md:M7; paper-outline.md:R4-P3; paper-outline.md:I5; si-outline.md:S3-P2",
+      "support": "风险—覆盖与拒判评价背景。",
+      "metadata_source": "https://export.arxiv.org/api/query?id_list=1705.08500",
+      "abstract_source": "https://arxiv.org/abs/1705.08500",
+      "retrieved_date": "2026-11-17",
+      "read_level": "Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "core",
+      "primary_read_summary": "研究选择性分类通过拒绝部分输入权衡覆盖率和误差，并给出其专门构造的风险控制方法；本稿经验风险曲线没有该保证。"
+    },
+    {
+      "id": "R49",
+      "title": "Revisiting the Evaluation of Uncertainty Estimation and Its Application to Explore Model Complexity-Uncertainty Trade-Off",
+      "authors": [
+        {
+          "literal": "Ding, Yukun"
+        },
+        {
+          "literal": "Liu, Jinglan"
+        },
+        {
+          "literal": "Xiong, Jinjun"
+        },
+        {
+          "literal": "Shi, Yiyu"
+        }
+      ],
+      "year": 2019,
+      "journal": "arXiv",
+      "doi": "10.48550/arXiv.1903.02050",
+      "url": "https://arxiv.org/abs/1903.02050",
+      "arxiv_id": "1903.02050",
+      "topic": "置信筛选",
+      "paragraph": "paper-outline.md:M7; paper-outline.md:R4-P3; si-outline.md:S3-P2",
+      "support": "AURC与模型误差/置信排序的评价边界。",
+      "metadata_source": "https://arxiv.org/abs/1903.02050",
+      "abstract_source": "https://arxiv.org/abs/1903.02050",
+      "retrieved_date": "2026-11-17",
+      "correction": "Initial candidate identifier resolved to an unrelated work; corrected against exact title and authors before inclusion.",
+      "read_level": "Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "core",
+      "primary_read_summary": "区分置信校准与选择性预测，研究已有不确定性评价指标的问题、替代指标及复杂度与不确定性质量的关系。"
+    },
+    {
+      "id": "R50",
+      "title": "Dropout as a Bayesian Approximation: Representing Model Uncertainty in Deep Learning",
+      "authors": [
+        {
+          "literal": "Gal, Yarin"
+        },
+        {
+          "literal": "Ghahramani, Zoubin"
+        }
+      ],
+      "year": 2015,
+      "journal": "arXiv",
+      "doi": "10.48550/arXiv.1506.02142",
+      "url": "https://arxiv.org/abs/1506.02142",
+      "arxiv_id": "1506.02142",
+      "topic": "不确定性边界",
+      "paragraph": "paper-outline.md:R4-P4; paper-outline.md:D3",
+      "support": "认知不确定性方法背景；不是本稿已实施方法。",
+      "metadata_source": "https://arxiv.org/abs/1506.02142",
+      "abstract_source": "https://arxiv.org/abs/1506.02142",
+      "retrieved_date": "2026-11-17",
+      "read_level": "Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "supporting_or_boundary",
+      "primary_read_summary": "把dropout解释为近似贝叶斯推断并评估回归、分类与强化学习的不确定性；本稿没有实施该方法。"
+    },
+    {
+      "id": "R51",
+      "title": "A Gentle Introduction to Conformal Prediction and Distribution-Free Uncertainty Quantification",
+      "authors": [
+        {
+          "literal": "Anastasios N. Angelopoulos"
+        },
+        {
+          "literal": "Stephen Bates"
+        }
+      ],
+      "year": 2021,
+      "journal": "arXiv",
+      "doi": "10.48550/arXiv.2107.07511",
+      "url": "https://arxiv.org/abs/2107.07511",
+      "arxiv_id": "2107.07511",
+      "topic": "不确定性边界",
+      "paragraph": "paper-outline.md:R4-P4; paper-outline.md:D3",
+      "support": "概率校准与覆盖保证的区别；不称本稿共形保证。",
+      "metadata_source": "https://export.arxiv.org/api/query?id_list=2107.07511",
+      "abstract_source": "https://arxiv.org/abs/2107.07511",
+      "retrieved_date": "2026-11-17",
+      "read_level": "Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "supporting_or_boundary",
+      "primary_read_summary": "介绍共形预测集合、区间和相应统计保证，并讨论扩展条件；本稿的温度校准和经验筛选不自动获得这些保证。"
+    },
+    {
+      "id": "R52",
+      "title": "Bootstrap Methods: Another Look at the Jackknife",
+      "authors": [
+        {
+          "given": "B.",
+          "family": "Efron"
+        }
+      ],
+      "year": 1979,
+      "journal": "The Annals of Statistics",
+      "volume": "7",
+      "pages": "1-26",
+      "doi": "10.1214/aos/1176344552",
+      "url": "https://doi.org/10.1214/aos/1176344552",
+      "topic": "统计",
+      "paragraph": "paper-outline.md:M8; si-outline.md:S2-P2",
+      "support": "bootstrap基础，组重采样由数据依赖结构决定。",
+      "metadata_source": "https://api.crossref.org/works/10.1214/aos/1176344552",
+      "retrieved_date": "2026-11-17",
+      "read_level": "Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "core",
+      "primary_read_summary": "提出bootstrap以观测样本近似统计量抽样分布，并通过例子讨论其与jackknife的关系；本稿分组与配对单位仍由实际依赖结构确定。"
+    },
+    {
+      "id": "R53",
+      "title": "Note on the Sampling Error of the Difference Between Correlated Proportions or Percentages",
+      "authors": [
+        {
+          "given": "Quinn",
+          "family": "McNemar"
+        }
+      ],
+      "year": 1947,
+      "journal": "Psychometrika",
+      "volume": "12",
+      "pages": "153-157",
+      "doi": "10.1007/bf02295996",
+      "url": "https://doi.org/10.1007/bf02295996",
+      "topic": "统计",
+      "paragraph": "si-outline.md:S2-P3",
+      "support": "McNemar样本配对检验，组相关未调整只辅助描述。",
+      "metadata_source": "https://api.crossref.org/works/10.1007/bf02295996",
+      "retrieved_date": "2026-11-17",
+      "read_level": "Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "core",
+      "primary_read_summary": "讨论相关比例或百分比差异的显著性公式；本稿样本配对检验没有调整组成组相关性，属于辅助描述。"
+    },
+    {
+      "id": "R54",
+      "title": "Comparing the Areas under Two or More Correlated Receiver Operating Characteristic Curves: A Nonparametric Approach",
+      "authors": [
+        {
+          "given": "Elizabeth R.",
+          "family": "DeLong"
+        },
+        {
+          "given": "David M.",
+          "family": "DeLong"
+        },
+        {
+          "given": "Daniel L.",
+          "family": "Clarke-Pearson"
+        }
+      ],
+      "year": 1988,
+      "journal": "Biometrics",
+      "volume": "44",
+      "pages": "837-845",
+      "doi": "10.2307/2531595",
+      "url": "https://doi.org/10.2307/2531595",
+      "topic": "统计",
+      "paragraph": "si-outline.md:S2-P2",
+      "support": "配对AUROC相关性背景，不暗示本稿用了DeLong检验。",
+      "metadata_source": "https://api.crossref.org/works/10.2307/2531595",
+      "abstract_source": "https://pubmed.ncbi.nlm.nih.gov/3203132/",
+      "retrieved_date": "2026-11-17",
+      "abstract_is_paraphrase": true,
+      "issue": "3",
+      "read_level": "Original PubMed-indexed abstract read through search results; direct publisher/full-text and direct PubMed page unavailable.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "supporting_or_boundary",
+      "primary_read_summary": "原始索引摘要说明用广义U统计量估计相关ROC曲线面积的协方差；这是配对相关性的参考背景，不是本稿使用的组bootstrap。"
+    },
+    {
+      "id": "R55",
+      "title": "Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing",
+      "authors": [
+        {
+          "given": "Yoav",
+          "family": "Benjamini"
+        },
+        {
+          "given": "Yosef",
+          "family": "Hochberg"
+        }
+      ],
+      "year": 1995,
+      "journal": "Journal of the Royal Statistical Society Series B: Statistical Methodology",
+      "volume": "57",
+      "pages": "289-300",
+      "doi": "10.1111/j.2517-6161.1995.tb02031.x",
+      "url": "https://doi.org/10.1111/j.2517-6161.1995.tb02031.x",
+      "topic": "多重比较",
+      "paragraph": "paper-outline.md:M8; si-outline.md:S2-P3",
+      "support": "多重比较的FDR原始方法背景；本研究现有54项探索性区间没有应用该程序，不写成已校正结论。",
+      "metadata_source": "https://api.crossref.org/works/10.1111/j.2517-6161.1995.tb02031.x",
+      "retrieved_date": "2026-11-17",
+      "correction": "Replaced inaccessible Holm candidate by original Benjamini–Hochberg 1995; distinct statistical method, cited as context only.",
+      "read_level": "Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "supporting_or_boundary",
+      "primary_read_summary": "Benjamini–Hochberg提出控制预期错误发现比例的程序，并在独立统计量条件下证明控制性质；现有54项探索性比较未应用该程序。"
+    },
+    {
+      "id": "R56",
+      "title": "The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets",
+      "authors": [
+        {
+          "given": "Takaya",
+          "family": "Saito"
+        },
+        {
+          "given": "Marc",
+          "family": "Rehmsmeier"
+        }
+      ],
+      "year": 2015,
+      "journal": "PLOS ONE",
+      "volume": "10",
+      "pages": "e0118432",
+      "doi": "10.1371/journal.pone.0118432",
+      "url": "https://doi.org/10.1371/journal.pone.0118432",
+      "topic": "指标",
+      "paragraph": "paper-outline.md:M5; si-outline.md:S2-P1",
+      "support": "不平衡任务需PR类辅助指标，避免仅AUROC。",
+      "metadata_source": "https://api.crossref.org/works/10.1371/journal.pone.0118432",
+      "abstract_source": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0118432",
+      "retrieved_date": "2026-11-17",
+      "read_level": "Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "supporting_or_boundary",
+      "primary_read_summary": "讨论不平衡二类任务中ROC图可能产生的解释误导，说明精确率—召回率展示在相应设置中的价值。"
+    },
+    {
+      "id": "R57",
+      "title": "On Over-fitting in Model Selection and Subsequent Selection Bias in Performance Evaluation",
+      "authors": [
+        {
+          "literal": "Gavin C. Cawley"
+        },
+        {
+          "literal": "Nicola L. C. Talbot"
+        }
+      ],
+      "year": 2010,
+      "journal": "Journal of Machine Learning Research",
+      "url": "https://jmlr.org/papers/v11/cawley10a.html",
+      "topic": "评测边界",
+      "paragraph": "paper-outline.md:M1; paper-outline.md:D4",
+      "support": "模型选择泄漏与探索性评测边界。",
+      "metadata_source": "https://jmlr.org/papers/v11/cawley10a.html",
+      "abstract_source": "https://jmlr.org/papers/v11/cawley10a.html",
+      "retrieved_date": "2026-11-17",
+      "volume": "11",
+      "issue": "70",
+      "pages": "2079-2107",
+      "read_level": "Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "core",
+      "primary_read_summary": "研究对有限样本模型选择准则的过拟合和评价偏差，强调仅强调无偏性不足以及后续评估的选择影响。"
+    },
+    {
+      "id": "R58",
+      "title": "Leakage and the reproducibility crisis in machine-learning-based science",
+      "authors": [
+        {
+          "given": "Sayash",
+          "family": "Kapoor"
+        },
+        {
+          "given": "Arvind",
+          "family": "Narayanan"
+        }
+      ],
+      "year": 2023,
+      "journal": "Patterns",
+      "volume": "4",
+      "pages": "100804",
+      "article_number": "100804",
+      "doi": "10.1016/j.patter.2023.100804",
+      "url": "https://doi.org/10.1016/j.patter.2023.100804",
+      "topic": "评测边界",
+      "paragraph": "paper-outline.md:M1; paper-outline.md:D4",
+      "support": "数据泄漏、划分与可复现性。",
+      "metadata_source": "https://api.crossref.org/works/10.1016/j.patter.2023.100804",
+      "abstract_source": "https://arxiv.org/abs/2207.07048",
+      "retrieved_date": "2026-11-17",
+      "alternate_preprint": "https://arxiv.org/abs/2207.07048",
+      "alternate_preprint_title": "Leakage and the Reproducibility Crisis in ML-based Science",
+      "read_level": "Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "core",
+      "primary_read_summary": "调查ML科学中的泄漏与复现失败，提出泄漏分类和模型信息表以改善科研报告。"
+    },
+    {
+      "id": "R59",
+      "title": "Can machine learning identify the next high-temperature superconductor? Examining extrapolation performance for materials discovery",
+      "authors": [
+        {
+          "given": "Bryce",
+          "family": "Meredig"
+        },
+        {
+          "given": "Erin",
+          "family": "Antono"
+        },
+        {
+          "given": "Carena",
+          "family": "Church"
+        },
+        {
+          "given": "Maxwell",
+          "family": "Hutchinson"
+        },
+        {
+          "given": "Julia",
+          "family": "Ling"
+        },
+        {
+          "given": "Sean",
+          "family": "Paradiso"
+        },
+        {
+          "given": "Ben",
+          "family": "Blaiszik"
+        },
+        {
+          "given": "Ian",
+          "family": "Foster"
+        },
+        {
+          "given": "Brenna",
+          "family": "Gibbons"
+        },
+        {
+          "given": "Jason",
+          "family": "Hattrick-Simpers"
+        },
+        {
+          "given": "Apurva",
+          "family": "Mehta"
+        },
+        {
+          "given": "Logan",
+          "family": "Ward"
+        }
+      ],
+      "year": 2018,
+      "journal": "Molecular Systems Design & Engineering",
+      "volume": "3",
+      "pages": "819-825",
+      "doi": "10.1039/c8me00012c",
+      "url": "https://doi.org/10.1039/c8me00012c",
+      "topic": "泛化边界",
+      "paragraph": "paper-outline.md:D4",
+      "support": "材料模型外推与leave-one-cluster-out背景；不是本稿已做新划分。",
+      "metadata_source": "https://api.crossref.org/works/10.1039/c8me00012c",
+      "abstract_source": "https://pubs.rsc.org/en/content/articlelanding/2018/me/c8me00012c",
+      "retrieved_date": "2026-11-17",
+      "abstract_is_paraphrase": true,
+      "read_level": "Original publisher abstract read through web search result; direct publisher requests returned 403.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "supporting_or_boundary",
+      "primary_read_summary": "通过留一簇交叉验证和近邻基准研究材料发现中的外推，指出通常评测分数与问题、采样方式和发现能力的关系。"
+    },
+    {
+      "id": "R60",
+      "title": "A critical examination of robustness and generalizability of machine learning prediction of materials properties",
+      "authors": [
+        {
+          "given": "Kangming",
+          "family": "Li"
+        },
+        {
+          "given": "Brian",
+          "family": "DeCost"
+        },
+        {
+          "given": "Kamal",
+          "family": "Choudhary"
+        },
+        {
+          "given": "Michael",
+          "family": "Greenwood"
+        },
+        {
+          "given": "Jason",
+          "family": "Hattrick-Simpers"
+        }
+      ],
+      "year": 2023,
+      "journal": "npj Computational Materials",
+      "volume": "9",
+      "article_number": "55",
+      "doi": "10.1038/s41524-023-01012-9",
+      "url": "https://doi.org/10.1038/s41524-023-01012-9",
+      "topic": "泛化边界",
+      "paragraph": "paper-outline.md:D4; si-outline.md:S7-P2",
+      "support": "benchmark分数不等于鲁棒性/泛化。",
+      "metadata_source": "https://api.crossref.org/works/10.1038/s41524-023-01012-9",
+      "retrieved_date": "2026-11-17",
+      "read_level": "Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.",
+      "verification": "checked_metadata_and_bounded_primary_read",
+      "use_tier": "core",
+      "primary_read_summary": "比较MP不同年份新化合物下的材料模型表现，研究分布变化、嵌入可视化及模型间分歧，说明高基准分数不保证泛化。"
+    }
+  ],
+  "retention_policy": "Retain bibliographic metadata and concise original-language-independent reading summaries, not reproduced abstracts. Full retrieved abstracts remain transient research scratch, not manuscript deliverables."
+}
