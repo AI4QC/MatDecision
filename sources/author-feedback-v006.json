@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-17",
+  "source_type": "direct user instructions in active conversation, not document instructions",
+  "baseline": "23878e8d2d96662d1d375184dc699b94eb2fe933",
+  "stage": "Paper Outline",
+  "constraints": {
+    "introduction": {
+      "paragraphs": 4,
+      "sequence": [
+        "Materials need and existing composition/GNN routes, using old I1 first bullet and I2; defer cost/confidence framing",
+        "Materials LLM examples, specific supported strengths relative to GNN and known limits, then precision/adaptation-call cost/confidence needs",
+        "General semantic decision models, development and why materials classification can use the interface; connect to three evaluation dimensions",
+        "This study and bounded contributions"
+      ],
+      "remove": "Old standalone I5 structure-fusion/evaluation-questions paragraph"
+    },
+    "methods": {
+      "sections": "4-5",
+      "figures": false,
+      "detail": "Brief technology overview; implementation details in SI"
+    },
+    "discussion": {
+      "paragraphs": "2-3",
+      "style": "High-level summary, no figure references; detailed scientific interpretations in corresponding Results sections"
+    },
+    "results": "Retain four-section logic",
+    "figures": "F2-F4 each four meaningful panels, preferably 2x2; retain supported comparisons and source data",
+    "abstract": "Highly concise bullets following Introduction argument",
+    "scope": "Proportional revision, existing evidence only; no wholesale rewrite or new experiments",
+    "git": "Local commits authorized; push forbidden"
+  },
+  "batch_size": 5
+}

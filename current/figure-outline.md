@@ -16,20 +16,22 @@
 
 ## Figure 1. Decision interfaces and evaluation design
 
-- 读者问题：研究对象是什么，各模型看到什么，怎样进行三维比较？对应定位、Methods与Results开头；这是设计说明，不是性能结果图。
+- 读者问题：研究对象是什么，各模型看到什么，为什么同时比较三个维度？对应Introduction I3–I4与Results R1-P1；这是研究概览，不是方法实现图或性能结果图。
 - **F1a｜材料分类接口。** 材料描述→性质问题与候选标签→类别概率的示意；只展示明确标为示意的输入，不伪造真实材料或预测概率。来源`S/writing-plan.md`及实际模型定义；状态：已有定义/待绘示意。
-- **F1b｜单模态与图融合。** 文本分支、独立GNN和F1融合关系；Qwen分类与标签生成并列区分。来源`S/writing-plan.md:68–74,101`；具体冻结/特征维度须以实际配置补核，不在示意图猜测；状态：关系已有/实现细节待整理。
+- **F1b｜模型家族。** 纯决策、普通LLM、独立晶体GNN和融合四类系统；Qwen分类与标签生成并列区分。来源`S/writing-plan.md:68–74,101`及主表模型集合；只画输入与输出关系，冻结、维度和训练流程留SI S1；状态：家族定义已有/待绘概览。
 - **F1c｜任务—对照覆盖矩阵。** 组成两任务的D0/D7/D8与Roost/LightGBM；最新结构两任务的THIS-THAT、两Qwen读出、三GNN和三融合。来源`S/published-three-objective-summary.csv`键`panel,task,model`；值为是否有结果，不将未跑组合涂为零性能。状态：已有源表/待绘。
-- **F1d｜评价设计。** 精度、记录的适配/推理开销、概率质量/校准/筛选三个评价分支；注明Phase2五折选择的探索性及Phase3固定分组划分三种子。来源`S/writing-plan.md:94–101,224–228`；状态：已有协议摘要/待绘。
+- **F1d｜三维研究问题。** 预测是否准确、适配和调用需要多少开销、概率是否可靠并有筛选价值；来源`S/writing-plan.md:76–84,152–164`。只列评价对象与输出，不展开分区流程、超参或统计实现；状态：评价定义已有/待绘。
 - 布局：上排接口与分支关系，下排覆盖与评价；箭头只表达数据流，不表达尚未证明的几何因果。
-- 图注职责：定义“通用语义决策模型”“普通LLM两读出”“F1”；说明不同阶段并非所有模型×任务的完全交叉实验，不在图1填满性能数字。
+- 图注职责：定义决策与普通LLM读出、组成与结构任务、独立与融合配置；说明家族覆盖非完全交叉实验，不填满性能数字或实现细节。详细模板、融合结构与分区留SI。
 
 ## Figure 2. Pure decision models across composition and structure tasks
 
 - 读者问题：纯决策模型在哪些任务有竞争力，其优势是否依赖性质与读出？对应Results 4.1。
-- **F2a｜组成任务AUROC。** Expt-is-metal/Glass分面，D0/D7/D8/Roost/LightGBM点图。来源`S/published-three-objective-summary.csv`键`panel=composition_phase2,task,model`列`auroc`；D0/D7/D8误差可取`S/phase2-performance.csv`的`raw_roc_auc_sd`。传统基线SD未在固定摘要提供时不画误差、不填零；状态：已有均值/部分SD，待重绘。
-- **F2b｜结构任务普通LLM对照。** MBJ/Spillage分面，仅THIS-THAT C1、Qwen classifier C1、Qwen generation C1。来源`S/phase3-main-model-summary.csv`同名键，列`raw_roc_auc_mean/sd`；三种子点在逐次源未纳入时不补造；状态：已有均值SD/待绘。
-- **F2c｜精度指标交叉检查。** 相同配置ACC对照或辅助小面板；来源上述表`accuracy/raw_accuracy_mean`及相应SD。可并入表1避免重复；是否保留依版面，不因ACC有利而替代AUROC。
+- **F2a｜Expt-is-metal。** D0/D7/D8/Roost/LightGBM的AUROC点图；来源`S/published-three-objective-summary.csv`键`panel=composition_phase2,task=expt_is_metal,model`列`auroc`，D0/D7/D8种子SD取`S/phase2-performance.csv`的`raw_roc_auc_sd`。传统基线无SD不填零或伪造区间；状态：已有均值/部分SD，待绘。
+- **F2b｜Glass。** 同五模型，独立panel保持相同AUROC轴语义；同源键`task=glass`、列`auroc`，D0/D7/D8误差同上。传统基线更强的方向清晰保留；状态：已有均值/部分SD，待绘。
+- **F2c｜MBJ。** THIS-THAT C1、Qwen classifier C1、Qwen generation C1的AUROC；来源`S/phase3-main-model-summary.csv`键`dataset=jarvis_mbj,model`列`raw_roc_auc_mean/sd`，误差为种子SD，不补造逐种子点。状态：已有均值SD/待绘。
+- **F2d｜Spillage。** 相同三读出，来源同表键`dataset=jarvis_spillage,model`、同两列，种子SD与F2c同义；展示任务间读出差异。状态：已有均值SD/待绘。
+- 布局与分工：2×2按Expt-is-metal、Glass、MBJ、Spillage排列；各panel呈现独立任务的有效比较，ACC及扩展指标留表1/SI，不为第四面板重复整表。
 - 视觉重点：Glass传统基线更强、MBJ标签生成与THIS-THAT接近，两项均必须可见；不只突出较弱的Qwen分类头。
 - 图注职责：Phase2先五折等权后种子汇总；fold0曾用于模型选择，结果探索性；Phase3种子SD不是总体CI；近均值不解释为等效。
 - 配套SI：S1配置和划分，S2完整性能；正文不删除反例后仅指向SI。
@@ -37,9 +39,11 @@
 ## Figure 3. Paired gains from graph integration
 
 - 读者问题：图融合相对两个组成模型有多大增量，统计支持怎样变化？对应Results 4.2。
-- **F3a｜绝对AUROC。** 两任务×三骨干，文本基线参照，独立图与融合点并列；来源`S/phase3-main-model-summary.csv`键`dataset,model`，列`raw_roc_auc_mean/sd`。状态：已有源表/待绘。
-- **F3b｜融合减文本。** 六条森林图，来源`S/p0-fusion_interval_summary.csv`键`dataset,family=fusion_vs_text,seed=pooled,contrast`，列`delta_auc,delta_auc_lo,delta_auc_hi`；零线为无差值。状态：现有P0源/待按新稿重绘。
-- **F3c｜融合减独立图。** 同六配置、同样式，`family=fusion_vs_graph`且`dataset`限`jarvis_mbj/jarvis_spillage`，同三列；不可混入alpha合成对照。状态：现有P0源/待重绘。
+- **F3a｜MBJ绝对AUROC。** THIS-THAT C1、三独立图与三相应融合共七系统；来源`S/phase3-main-model-summary.csv`键`dataset=jarvis_mbj,model`，列`raw_roc_auc_mean/sd`，误差为种子SD。状态：已有源表/待绘。
+- **F3b｜Spillage绝对AUROC。** 同七系统，来源同表键`dataset=jarvis_spillage,model`，同两列与误差；两个任务不混为共同测试池。状态：已有源表/待绘。
+- **F3c｜融合减文本。** 六条ΔAUROC森林图；来源`S/p0-fusion_interval_summary.csv`键`dataset=jarvis_mbj/jarvis_spillage,family=fusion_vs_text,seed=pooled,contrast`，列`delta_auc,delta_auc_lo,delta_auc_hi`；零线为无差值，误差为条件组bootstrap区间。状态：现有P0源/待重绘。
+- **F3d｜融合减独立图。** 同六配置的另一必要参照，`family=fusion_vs_graph`且任务限同两真实任务，同三列及区间；不混入alpha合成对照。状态：现有P0源/待重绘。
+- 布局与分工：上排两任务绝对表现，下排两类参照的配对效应；种子SD和条件区间有独立图例，不用同一种误差名称。
 - 视觉重点：MBJ＋AtomNet及Spillage＋ALIGNN为代表，但全部六配置保留；Spillage＋CGTNet减文本的区间跨零不隐藏。
 - 图注职责：2000次组成组bootstrap，固定已有三种子与划分，n为测试材料与组数；区间未作确认性多重比较校正。正均值不等于所有对照显著，F1增量不命名为“几何贡献”。
 - 配套SI：S2给ACC配对区间和54项完整对照，S6机制诊断不得替代本图的单模态基线。
@@ -47,12 +51,14 @@
 ## Figure 4. Predictive quality and recorded computational cost
 
 - 读者问题：轻量决策、独立GNN与融合如何在预测质量和记录开销之间取舍？对应Results 4.3。
-- **F4a｜组成任务精度—时延。** 横轴记录p50 ms，纵轴AUROC，任务分面。来源`S/published-three-objective-summary.csv`的`panel=composition_phase2`，列`p50_ms,auroc`；LightGBM缺时延则不放散点，表中保留NA。可标D0→D8的延迟减少及精度下降，不能只标约38%更快。状态：已有源/待绘。
-- **F4b｜结构任务精度—时延。** MBJ/Spillage各九系统，来源`S/phase3-main-model-summary.csv`，列`bench_p50_ms_mean,raw_roc_auc_mean,benchmark_gpu_by_seed`。硬件混合点加固定纹理/空心标记及注释，不画严格同条件Pareto前沿；状态：已有记录/待绘。
-- **F4c｜组成任务单次训练开销。** D0/D7/D8和有记录Roost，纵轴`training_gpu_hours`，数据来自`S/published-three-objective-summary.csv`；是单次运行均值，不是五折三种子总数。缺项留空，不推算任意硬件成本。状态：已有摘要/计时细节待整理。
+- **F4a｜Expt-is-metal精度—时延。** 横轴记录p50 ms，纵轴AUROC；来源`S/published-three-objective-summary.csv`键`panel=composition_phase2,task=expt_is_metal,model`，列`p50_ms,auroc`。仅绘有时延的D0/D7/D8/Roost均值点，LightGBM保留NA不填零；无统一误差时不伪造散点CI。状态：已有源/待绘。
+- **F4b｜Glass精度—时延。** 同四模型、同两列和轴单位，键`task=glass`；D0→D8同时标示时延下降与精度代价，不只圈速度收益。点为均值，种子SD见表1/SI。状态：已有源/待绘。
+- **F4c｜MBJ精度—时延。** 九主系统，来源`S/phase3-main-model-summary.csv`键`dataset=jarvis_mbj,model`列`bench_p50_ms_mean,raw_roc_auc_mean,benchmark_gpu_by_seed`。点为均值，硬件混合记录加空心标记，不画严格同条件Pareto前沿。状态：已有记录/待绘。
+- **F4d｜Spillage精度—时延。** 同九系统、同三列和标记规则，键`dataset=jarvis_spillage`；独立GNN与融合共同保留，不能只比语言模型。点为均值，完整种子变异与测量条件列SI。状态：已有记录/待绘。
+- 布局与分工：四任务按与图2相同的2×2顺序，不共享跨阶段速度排行；单次适配GPU·h移SI S3/表S5，正文Results简述其已有开销证据。
 - 视觉重点：独立GNN记录更快，融合需额外开销；MBJ文本→AtomNet融合p50增约8.6%仅为代表，不替代全部记录。
 - 图注职责：Phase2/3分开，设备/批量/计时范围、缓存与适配计数口径；CGTNet seed17为4090而另两种子4090D。无MatterChat跨条件加速比，无工程利用率/作业成本分析。
-- 配套SI：S3完整计时与软件条件；未知前后处理范围时用“记录p50”，不写端到端服务时延。
+- 配套SI：S3完整计时、软件条件及单次适配GPU·h表，训练开销取`S/published-three-objective-summary.csv`键`panel=composition_phase2,task,model`列`training_gpu_hours`；缺失留空，不推算全部折/种子总成本。未知前后处理范围时用“记录p50”，不写端到端服务时延。
 
 ## Figure 5. Probability quality, calibration and selective prediction
 
@@ -76,7 +82,7 @@
 
 - **FS1｜数据与协议。** 任务/模型覆盖图、样本/组数量表、分区和模型选择说明。来源主表`train_n,test_n,split_hash,rows_sha256`；阈值/原始数据版本/正类比例未在固定摘要确认时标“需从已有配置整理”，不补造。对应SI S1、Methods。
 - **FS2｜完整配对统计。** `P0/paired_intervals.csv`全216行，按精度、输入、机制分别分面；只对真实任务融合主分析用F3简版，完整源保留`analysis_status,mcnemar_scope,mechanism_protocol`。状态：已有源/待重绘。对应SI S2。
-- **FS3｜完整概率与效率。** 全九模型raw/cal可靠性和风险曲线、评分表，以及硬件/计时表；来源`X/main-probability-summary.csv`、P0曲线与主表硬件列。raw风险曲线需原`P0/risk_coverage.csv`按相同规则提取，不能将cal曲线改标签充当raw；状态：cal曲线和raw/cal评分已有，raw完整风险待从已有源整理。对应SI S3。
+- **FS3｜完整概率与效率。** 全九模型raw/cal可靠性和风险曲线、评分表，以及硬件/计时与单次训练GPU·h表；概率来源`X/main-probability-summary.csv`、P0曲线和主表硬件列，训练开销取`S/published-three-objective-summary.csv`的`training_gpu_hours`。raw风险曲线需原`P0/risk_coverage.csv`按相同规则提取，不将cal改标签；状态：评分/cal曲线/适配摘要已有，raw完整风险与详细计时仍需整理。对应SI S3/表S5。
 - **FS4｜低数据量与历史重复。** 两任务1/10/100% AUROC学习曲线；`S/phase3-lowdata-summary.csv`与主表，种子SD；100%不是该20行表的新行而是主表连接。另分面历史Phase2 D0/D7/D8与F1/F2，`S/phase2-performance.csv`；不跨协议连成一条曲线。状态：已有源/待绘。对应SI S4。
 - **FS5a｜输入信息配对。** `S/p0-information_interval_summary.csv`的三家族两任务C1−C0/C2−C1/C2−C0森林图；保留所有方向、条件CI；不能标“信息量”或“坐标无用”。状态：已有源/待重绘。
 - **FS5b｜输入预算。** `P0/token_budget_summary.csv`，按`dataset,family,view,partition`的token分布摘要与`over_budget`；箱线分位数不足时不能从min/median/max伪造箱体。逐条分布如需绘，读既有token审计CSV，状态：汇总已有/完整分布需整理。

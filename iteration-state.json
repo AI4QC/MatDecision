@@ -1,29 +1,30 @@
 {
   "stage": "Paper Outline",
   "batch_size": 5,
-  "batch_start_version": 4,
-  "current_version": "paper-outline-v005",
-  "completed_versions": 2,
-  "baseline": "d43c0c421c6975f99fd116dfd97e74b3987e8dba",
-  "source_scope": "v003 evidence plus PR5 pinned head, completed P0 source map, APS PRX Intelligence official guidance and primary reference catalogue (~60 unique scholarly works)",
+  "batch_start_version": 6,
+  "current_version": "paper-outline-v006",
+  "completed_versions": 1,
+  "baseline": "23878e8d2d96662d1d375184dc699b94eb2fe933",
+  "source_scope": "Existing v005 scientific and literature sources plus direct author feedback: four-paragraph introduction, five-section Methods without figures, concise Discussion, four-panel F2-F4; no new experiments, prose or plots",
   "artifact_root": "/home/sshusers/ting-hiuyu/jev/artifacts/paper-outline-20261116",
   "branch": "writing-paper",
   "status": "awaiting_author_review",
   "stop_condition": "at most 5 successfully reviewed and committed versions; stop earlier at PASS convergence, unavailable evidence, or author decision",
-  "author_approval": "pending",
+  "author_approval": "pending_author_review_v006",
   "production_submissions": 0,
   "orchestration_metadata_not_manuscript": true,
   "review_verdict": "PASS",
-  "stop_reason": "v005 passed independent full review; batch converged after 2 of at most 5 versions; user review requested",
+  "stop_reason": "PASS convergence after one complete reviewed version; stop for author review; no push authorized",
   "agents": {
     "builder": "finished_no_background_work",
     "reviewer": "finished_no_background_work"
   },
-  "author_feedback": "Enrich each paragraph bullet outline and needed figures, follow PRX Intelligence examples, approximately 60 references, assess PR5 for useful SI; author writes prose",
-  "total_completed_versions": 5,
+  "author_feedback": "Reorganize Introduction into four paragraphs and simplify Abstract; foreground GNN/LLM background, bounded LLM strengths/limits and decision-model motivation; merge Methods to 4-5 sections without figure links; Discussion 2-3 summary paragraphs without figures; retain Results logic; F2-F4 four panels; commit locally, do not push.",
+  "total_completed_versions": 6,
   "history_recommit": {
     "original_reviewed_commit": "946c8e761f15c88626010a146d9212e818493181",
     "original_history_branch": "archive/paper-outline-before-recommit-20261117",
     "scope": "Local five-version history rebuild requested by author; reviewed artifacts and source snapshots unchanged."
-  }
+  },
+  "push_policy": "forbidden_by_current_user_request"
 }

@@ -12,6 +12,6 @@
 
 独立Git仓库分支`writing-paper`。每批最多5个完整审阅并提交版本，提前收敛则停止等待作者审阅。冻结记录、完整审阅和决定分别见`manifests/`、`reviews/`、`decisions/`；运行状态见`iteration-state.json`。
 
-当前版本：v005；[独立完整复审PASS](reviews/paper-outline-v005.md)。本批v004→v005两版，已停下等待作者审阅。
+当前版本：v006；[独立完整审阅PASS](reviews/paper-outline-v006.md)。本批一版后收敛，已停下等待作者审阅；仅本地commit，不push。
 
 五版提交已按作者要求在 `writing-paper` 重建；原始审阅历史保存在 `archive/paper-outline-before-recommit-20261117`。审阅文件中的原SHA仍定位该备份历史，各新提交说明保留原提交SHA。

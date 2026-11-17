@@ -11,43 +11,45 @@
 
 ### C01｜研究对象与贡献范围
 
-- 状态：研究定位/有限解释；主文P1–P3、I4、I6。
+- 状态：研究定位/有限解释；主文P1–P3、I3–I4。
 - 来源：`sources/writing-plan.md:32–36,60–84,209–228`；THIS-THAT定义R31、科学语义Jev背景R32。
+- 引言I2的文献比较：R23支持其特定化学/材料任务的低数据适配及相对专用/传统ML表现，不能泛称优于GNN；R24支持其TextEdge特定任务相对所测GNN的优势，均不当本文结果。
+- 引言I3模型形态：THIS-THAT原论文R31与`sources/model-card-provenance-20261117.json`的Decider/JevEmbed接口说明；Qwen嵌入背景R33不代替决策适配卡片，也不建立未经核实的继承时间线。
 - 边界：系统评估特定模型类别，不声称首次全部材料AI、分类头或图文融合。历史新颖性检索不是实时优先权证明。
 
 ### C02｜纯决策模型具有任务依赖性
 
-- 状态：观测；主文R1-P1/P2、图2a。
+- 状态：观测；主文R1-P1/P2、图2a–b。
 - 来源：`sources/phase2-performance.csv`键`task=expt_is_metal/glass,model=D0/D7/D8`列`raw_roc_auc_mean/sd,raw_accuracy_mean/sd`；传统基线取`published-three-objective-summary.csv`的`panel=composition_phase2,task,model`及`auroc,accuracy`。
 - 反例：Glass中D7均值低于Roost/LightGBM；金属性D7更高均值不能自动称显著，Phase2 fold0选择具有探索性。
 
 ### C03｜普通LLM对照必须按读出和任务区分
 
-- 状态：观测；主文R1-P3、图2b。
+- 状态：观测；主文R1-P3、图2c–d。
 - 来源：`sources/phase3-main-model-summary.csv`键`dataset,model=THIS-THAT C1/Qwen classifier C1/Qwen generation C1`，`raw_roc_auc_mean/sd,raw_accuracy_mean/sd`。
 - 反例：MBJ标签生成AUROC均值略高于THIS-THAT，不能声称决策模型全面超越普通LLM；接近均值不证明等效。
 
 ### C04｜六组结构配置的融合均值增量
 
-- 状态：观测；主文R2-P1/P2、图3a、表1。
+- 状态：观测；主文R2-P1/P2、图3a–b、表1。
 - 来源：`sources/published-fusion-joint-gains.csv`全部六行，键`dataset,gnn`列`raw_roc_auc_fusion/text/graph,raw_accuracy_*`；与主表按模型精确对应。
 - 边界：均值表不独立支持18个逐种子对照全部改善；不把AUROC增量直接命名为原子几何的信息贡献。
 
 ### C05｜配对效应的统计支持依配置变化
 
-- 状态：观测/条件推断；主文R2-P2/P3、图3b–c、SI S2。
+- 状态：观测/条件推断；主文R2-P2/P3、图3c–d、SI S2。
 - 来源：`sources/p0-fusion_interval_summary.csv`键`dataset=jarvis_mbj/jarvis_spillage,family=fusion_vs_text/fusion_vs_graph,seed=pooled,contrast`，`delta_auc,delta_auc_lo/hi,n,n_groups`；完整源`P0/paired_intervals.csv`。
 - 反例/边界：Spillage＋CGTNet减文本区间跨零；2000次组bootstrap条件于已有种子和划分，未作确认性多重比较校正。McNemar未调组相关，TOST/等效/DeLong/BH均非现有实施结论。[R52–R55]
 
 ### C06｜轻量模型开销下降伴随精度代价
 
-- 状态：观测/均值派生；主文R3-P2、图4a/c。
+- 状态：观测/均值派生；主文R3-P2、图4a–b与SI S3适配成本表。
 - 来源：`sources/published-three-objective-summary.csv`键`panel=composition_phase2,task,model=THIS-THAT 1.0/JevEmbed 0.6B`列`auroc,p50_ms,training_gpu_hours`；单次开销口径见写作计划137–146行。
 - 边界：p50下降约38%同时AUROC下降；不是所有模型最快，GPU·h是单次运行均值，LightGBM缺记录不填0。
 
 ### C07｜融合提供预测收益但需额外开销
 
-- 状态：观测/均值派生；主文R3-P1/P3/P4、图4b。
+- 状态：观测/均值派生；主文R3-P1/P3/P4、图4c–d。
 - 来源：`sources/phase3-main-model-summary.csv`键`dataset,model`列`bench_p50_ms_mean/sd,benchmark_gpu_by_seed`；硬件限制`phase3-report-readme.md:11`。
 - 反例/边界：独立GNN记录更短时延不代表经过统计检验；CGTNet含4090/4090D，整体不是严格同硬件速度榜，不与外部论文计算跨条件加速比。
 
