@@ -6,12 +6,12 @@
   - **Figure 1**（对应 `Introduction I3–I4`、`Results 3.1 R1-P1`）：端到端架构与三维评测流水线三联图（`F1a` 材料双模态输入与语义决策问题构建 $\rightarrow$ `F1b` 通用语义决策模型与晶体 GNN 协同架构 $\rightarrow$ `F1c` 直接概率输出、温度校准与三维评价闭环）。
   - **Figure 2**（对应 `Results 3.1 R1-P1 – R1-P4`）：纯决策模型在四项组成与结构任务上的分类性能（$2\times 2$ 同构布局，`F2a–F2d` 均采用**多模型 ROC 曲线对比 + 右下角内嵌代表性决策模型 $2\times 2$ 混淆矩阵**）。
   - **Figure 3**（对应 `Results 3.2 R2-P1 – R2-P2`）：结构任务（`F3a` MBJ、`F3b` Spillage）上单模态（纯文本决策、独立 GNN）与 Decision＋GNN 融合的**绝对性能对比（$1\times 2$ 分组哑铃/点—误差棒图）**。
-  - **Figure 4**（对应 `Results 3.2 R2-P2 – R2-P3`）：图融合相对纯决策文本（`F4a`）与相对独立晶体 GNN（`F4b`）的**双参照配对增益水平森林图（$1\times 2$，$\Delta\text{AUROC}$ 及 95% 组级 bootstrap 区间）**。
+  - **Figure 4**（对应 `Results 3.2 R2-P3 – R2-P4`）：图融合相对纯决策文本（`F4a`）与相对独立晶体 GNN（`F4b`）的**双参照配对增益水平森林图（$1\times 2$，$\Delta\text{AUROC}$ 及 95% 组级 bootstrap 区间）**。
   - **Figure 5**（对应 `Results 3.3 R3-P1 – R3-P2`）：组成任务（`F5a` Expt-is-metal、`F5b` Glass）上跨模型规模（0.6B–4B）的**精度—推理时延—单次训练 GPU·h 气泡散点图（$1\times 2$，突出 0.6B 轻量化降本提速 ~38%）**。
-  - **Figure 6**（对应 `Results 3.3 R3-P1, R3-P3 – R3-P4`）：结构任务（`F6a` MBJ、`F6b` Spillage）九系统的**精度—批量推理时延二维选型图谱（$1\times 2$，突出分层工具箱与图融合 +8.6% 温和边际时延）**。
+  - **Figure 6**（对应 `Results 3.3 R3-P3 – R3-P4`）：结构任务（`F6a` MBJ、`F6b` Spillage）九系统的**精度—批量推理时延二维选型图谱（$1\times 2$，突出分层工具箱与图融合 +8.6% 温和边际时延）**。
   - **Figure 7**（对应 `Results 3.4 R4-P1`）：图融合对独立集温度校准后**总体概率评分（`F7a` $\Delta\text{NLL}_{\text{cal}}$、`F7b` $\Delta\text{Brier}_{\text{cal}}$）的一致改善（$1\times 2$ 水平差值图）**。
-  - **Figure 8**（对应 `Results 3.4 R4-P2 – R4-P3`）：基于预测置信度的高把握候选筛选**风险—覆盖率曲线（`F8a` Risk–Coverage Curves）**与**温度校准前后可靠性曲线（`F8b` Reliability Diagrams）**（$1\times 2$ 连续概率评估曲线图）。
-  - **Figure 9**（对应 `Results 3.4 R4-P3`）：结构任务（`F9a` MBJ、`F9b` Spillage）各模型在温度校准前后的 **15 分箱期望校准误差（ECE15）分组对比图（$1\times 2$）**。
+  - **Figure 8**（对应 `Results 3.4 R4-P2 – R4-P3`）：基于预测置信度的高把握候选筛选**风险—覆盖率曲线（`F8a` Risk–Coverage Curves，对应 `R4-P2`）**与**温度校准前后可靠性曲线（`F8b` Reliability Diagrams，对应 `R4-P3`）**（$1\times 2$ 连续概率评估曲线图）。
+  - **Figure 9**（对应 `Results 3.4 R4-P4`）：结构任务（`F9a` MBJ、`F9b` Spillage）各模型在温度校准前后的 **15 分箱期望校准误差（ECE15）分组对比图（$1\times 2$）**。
 - **数据源定位约定：**
   - `S = sources/`（本仓库已固定的汇总数据表）；
   - `X = sources/pr5-20261117/p0-extracts/`（紧凑提取的概率、80%覆盖率风险与严格同组成结构对表）；
@@ -84,7 +84,7 @@
 
 ## Figure 4. Paired bootstrap gains of graph integration over text and graph baselines
 
-- **对应正文与核心信息：** 对应 `Results 3.2 (R2-P2 – R2-P3)`。由原 `F3c–F3d` 切分独立而成，采用 **$1\times 2$ 并排同构水平森林图布局（`F4a` 融合减纯文本、`F4b` 融合减独立 GNN）**，专门展示基于化学组成组的 2000 次配对 bootstrap 增量效应（$\Delta\text{AUROC}$ 及 95% 置信区间）。
+- **对应正文与核心信息：** 对应 `Results 3.2 (R2-P3 – R2-P4)`。由原 `F3c–F3d` 切分独立而成，采用 **$1\times 2$ 并排同构水平森林图布局（`F4a` 融合减纯文本、`F4b` 融合减独立 GNN）**，专门展示基于化学组成组的 2000 次配对 bootstrap 增量效应（$\Delta\text{AUROC}$ 及 95% 置信区间）。
 - **F4a｜图融合相对纯决策文本的配对增益（$\Delta\text{AUROC}$: Fusion − Pure Decision Text）**
   - **图表类型：** 水平森林图（Horizontal Forest Plot，带 $\Delta\text{AUROC} = 0$ 垂直零线，按 MBJ 与 Spillage 分组排列 6 条配对对比）。
   - **具体数据与字段：** 来源 `S/p0-fusion_interval_summary.csv`（筛选 `dataset in ("jarvis_mbj", "jarvis_spillage"), family="fusion_vs_text", seed="pooled"`，共 6 行；点估计取 `delta_auc`，水平误差条取 95% 组级 bootstrap 区间 `[delta_auc_lo, delta_auc_hi]`）。
@@ -112,7 +112,7 @@
 
 ## Figure 6. Accuracy and inference latency trade-offs across structure-task model families
 
-- **对应正文与核心信息：** 对应 `Results 3.3 (R3-P1, R3-P3 – R3-P4)`。由原 `F4c–F4d` 切分独立而成，采用 **$1\times 2$ 并排同构散点图布局（`F6a` JARVIS MBJ、`F6b` JARVIS Spillage）**，专门展示结构任务九大系统（纯决策、普通 LLM 两种读出、三种独立 GNN、三种 Decision＋GNN 融合）的“精度—批量推理时延”分层选型图谱。
+- **对应正文与核心信息：** 对应 `Results 3.3 (R3-P3 – R3-P4)`。由原 `F4c–F4d` 切分独立而成，采用 **$1\times 2$ 并排同构散点图布局（`F6a` JARVIS MBJ、`F6b` JARVIS Spillage）**，专门展示结构任务九大系统（纯决策、普通 LLM 两种读出、三种独立 GNN、三种 Decision＋GNN 融合）的“精度—批量推理时延”分层选型图谱。
 - **F6a｜JARVIS MBJ 九系统精度—推理时延选型图谱**
   - **图表类型：** 二维带十字误差棒的取舍散点图（2D Trade-off Scatter Plot with Cross SD Bars）。
   - **具体数据与字段：** 来源 `S/phase3-main-model-summary.csv`（筛选 `dataset=jarvis_mbj`，全部 9 个主系统；横轴取 `bench_p50_ms_mean ± bench_p50_ms_sd`，纵轴取 `raw_roc_auc_mean ± raw_roc_auc_sd`；CGTNet 因含 1 个 RTX 4090 种子采用空心点型区分标注）。
@@ -140,7 +140,7 @@
 
 ## Figure 8. Confidence-based selective prediction and calibration reliability curves
 
-- **对应正文与核心信息：** 对应 `Results 3.4 (R4-P2 – R4-P3)`。由原 `F5b–F5c` 切分独立而成，采用 **$1\times 2$ 并排连续评估曲线布局（`F8a` 风险—覆盖率筛选曲线、`F8b` 温度校准前后可靠性曲线）**，展示代表性单模态与融合系统在高置信候选材料筛选与分箱置信度校准上的连续分布表现。
+- **对应正文与核心信息：** 对应 `Results 3.4 (R4-P2 – R4-P3)`。由原 `F5b–F5c` 切分独立而成，采用 **$1\times 2$ 并排连续评估曲线布局（`F8a` 风险—覆盖率筛选曲线，对应 `R4-P2`；`F8b` 温度校准前后可靠性曲线，对应 `R4-P3`）**，展示代表性单模态与融合系统在高置信候选材料筛选与分箱置信度校准上的连续分布表现。
 - **F8a｜基于预测置信度的高把握候选筛选：风险—覆盖率曲线（Risk–Coverage Curves）**
   - **图表类型：** 双任务分面选择性预测折线图（Two-task Faceted Selective Prediction Line Plot，附 80% 覆盖率垂直参考虚线）。
   - **具体数据与字段：**
@@ -156,7 +156,7 @@
 
 ## Figure 9. Expected calibration error (ECE15) across structure-task configurations
 
-- **对应正文与核心信息：** 对应 `Results 3.4 (R4-P3)`。由原 `F5d` 切分独立而成，采用 **$1\times 2$ 并排同构分组对比图布局（`F9a` JARVIS MBJ、`F9b` JARVIS Spillage）**，完整展示两项结构任务上单模态与融合模型在温度校准前（`raw`）和校准后（`calibrated`）的 15 分箱期望校准误差（ECE15）。
+- **对应正文与核心信息：** 对应 `Results 3.4 (R4-P4)`。由原 `F5d` 切分独立而成，采用 **$1\times 2$ 并排同构分组对比图布局（`F9a` JARVIS MBJ、`F9b` JARVIS Spillage）**，完整展示两项结构任务上单模态与融合模型在温度校准前（`raw`）和校准后（`calibrated`）的 15 分箱期望校准误差（ECE15）。
 - **F9a｜JARVIS MBJ 原始与温度校准后 ECE15 对比**
   - **图表类型：** 分组点柱对比图（Grouped Paired Dot-Bar Chart with Seed SD Error Bars，对比 `raw` 与 `calibrated` 相位及单模态 vs. 融合）。
   - **具体数据与字段：** 来源 `X/main-probability-summary.csv`（筛选 `dataset="jarvis_mbj"`, `phase in ("raw", "calibrated")`，列：`ece15_mean, ece15_sd`）及 `S/published-fusion-joint-gains.csv`（列：`cal_ece_fusion, cal_ece_text, cal_ece_graph`）。
