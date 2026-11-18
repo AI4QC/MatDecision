@@ -5,13 +5,13 @@
 - 科研结果来源：本成果`sources/`内既有固定摘要，以及`p0-source-map-20261117.json`所固定的现有P0曲线/指标表；不是本轮重新运行模型。
 - 外部文献来源：`sources/references-20261117.json`的R01–R60，记录元数据、原始摘要/局部来源的阅读层级与简明支持转述；不等于60篇全文已读。
 - PR5来源：`sources/pr5-20261117/source-index.json`所列全部11改动文件和PR元数据；计划、方法与结果分别对待。
-- 观测＝已读源表或完成记录；解释＝在限定条件下的推论；假设＝尚未验证；缺失＝不能据现有材料作为结果。Paper/Figure/SI纲的图号是规划编号。
+- 观测＝已读源表或完成记录；解释＝在限定条件下的推论；假设＝尚未验证；缺失＝不能据现有材料作为结果。Paper/SI纲的图号暂存自v006，本轮不固定最终图数或panel；Figure Outline未迭代。
 
 ## 主要论点与证据定位
 
 ### C01｜研究对象与贡献范围
 
-- 状态：研究定位/有限解释；主文P1–P3、I3–I4。
+- 状态：研究定位/有限解释；主文P1–P3、I3–I4；精度、效率与不确定性是中心问题，图融合为补充对照。
 - 来源：`sources/writing-plan.md:32–36,60–84,209–228`；THIS-THAT定义R31、科学语义Jev背景R32。
 - 引言I2的文献比较：R23支持其特定化学/材料任务的低数据适配及相对专用/传统ML表现，不能泛称优于GNN；R24支持其TextEdge特定任务相对所测GNN的优势，均不当本文结果。
 - 引言I3模型形态：THIS-THAT原论文R31与`sources/model-card-provenance-20261117.json`的Decider/JevEmbed接口说明；Qwen嵌入背景R33不代替决策适配卡片，也不建立未经核实的继承时间线。
@@ -19,7 +19,7 @@
 
 ### C02｜纯决策模型具有任务依赖性
 
-- 状态：观测；主文R1-P1/P2、图2a–b。
+- 状态：观测；主文R1-P1/P2、Abstract A3及暂存图2a–b。
 - 来源：`sources/phase2-performance.csv`键`task=expt_is_metal/glass,model=D0/D7/D8`列`raw_roc_auc_mean/sd,raw_accuracy_mean/sd`；传统基线取`published-three-objective-summary.csv`的`panel=composition_phase2,task,model`及`auroc,accuracy`。
 - 反例：Glass中D7均值低于Roost/LightGBM；金属性D7更高均值不能自动称显著，Phase2 fold0选择具有探索性。
 
@@ -45,7 +45,7 @@
 
 - 状态：观测/均值派生；主文R3-P2、图4a–b与SI S3适配成本表。
 - 来源：`sources/published-three-objective-summary.csv`键`panel=composition_phase2,task,model=THIS-THAT 1.0/JevEmbed 0.6B`列`auroc,p50_ms,training_gpu_hours`；单次开销口径见写作计划137–146行。
-- 边界：p50下降约38%同时AUROC下降；不是所有模型最快，GPU·h是单次运行均值，LightGBM缺记录不填0。
+- 边界：JevEmbed相对THIS-THAT的记录p50下降约38%同时AUROC下降；主文Abstract A3亦用此对照。GPU·h是单次运行均值，LightGBM缺记录不填0。
 
 ### C07｜融合提供预测收益但需额外开销
 

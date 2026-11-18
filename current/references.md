@@ -14,13 +14,13 @@
 ## R02 — 材料ML背景
 
 - Jonathan Schmidt; Mário R. G. Marques; Silvana Botti et al.. Recent advances and applications of machine learning in solid-state materials science. npj Computational Materials (2019) 5, 83. [原始条目](https://doi.org/10.1038/s41524-019-0221-0)。
-- 建议段落：`paper-outline.md:I1`；用途：固体材料机器学习的任务与方法背景。
+- 建议段落：`si-outline.md:S1-P1`；用途：固体材料机器学习的任务与方法背景。
 - 阅读范围：Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.
 
 ## R03 — 材料ML背景
 
 - Juan J. de Pablo; Nicholas E. Jackson; Michael A. Webb et al.. New frontiers for the materials genome initiative. npj Computational Materials (2019) 5, 41. [原始条目](https://doi.org/10.1038/s41524-019-0173-4)。
-- 建议段落：`paper-outline.md:I1`；用途：数据驱动材料研究需求与可复用预测能力。
+- 建议段落：`si-outline.md:S1-P1`；用途：数据驱动材料研究需求与可复用预测能力。
 - 阅读范围：Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.
 
 ## R04 — 数据工具
@@ -62,7 +62,7 @@
 ## R10 — 组成基线
 
 - Logan Ward; Ankit Agrawal; Alok Choudhary et al.. A general-purpose machine learning framework for predicting properties of inorganic materials. npj Computational Materials (2016) 2, 16028. [原始条目](https://doi.org/10.1038/npjcompumats.2016.28)。
-- 建议段落：`paper-outline.md:I1; si-outline.md:S1-P2`；用途：材料组成特征与传统基线。
+- 建议段落：`si-outline.md:S1-P2`；用途：材料组成特征与传统基线。
 - 阅读范围：Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.
 
 ## R11 — 组成基线
@@ -74,19 +74,19 @@
 ## R12 — 组成基线
 
 - Anthony Yu-Tung Wang; Steven K. Kauwe; Ryan J. Murdock et al.. Compositionally restricted attention-based network for materials property predictions. npj Computational Materials (2021) 7, 77. [原始条目](https://doi.org/10.1038/s41524-021-00545-1)。
-- 建议段落：`paper-outline.md:R1-P4; paper-outline.md:I1`；用途：CrabNet：组成表征的相关工作，不列为本稿已跑基线。
+- 建议段落：`paper-outline.md:R1-P4`；用途：CrabNet：组成表征的相关工作，不列为本稿已跑基线。
 - 阅读范围：Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.
 
 ## R13 — 组成基线
 
 - Ke, Guolin; Meng, Qi; Finley, Thomas et al.. LightGBM: A Highly Efficient Gradient Boosting Decision Tree. Advances in Neural Information Processing Systems (2017) 30. [原始条目](https://papers.nips.cc/paper_files/paper/2017/hash/6449f44a102fde848669bdd9eb6b76fa-Abstract.html)。
-- 建议段落：`paper-outline.md:R1-P2; paper-outline.md:I1`；用途：LightGBM原始方法。
+- 建议段落：`paper-outline.md:R1-P2`；用途：LightGBM原始方法。
 - 阅读范围：Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.
 
 ## R14 — 组成基线
 
 - Tianqi Chen; Carlos Guestrin. XGBoost: A Scalable Tree Boosting System. Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (2016), 785-794. [原始条目](https://doi.org/10.1145/2939672.2939785)。
-- 建议段落：`paper-outline.md:I1`；用途：提升树相关背景，与实际LightGBM基线区分。
+- 建议段落：`si-outline.md:S1-P3`；用途：提升树相关背景，与实际LightGBM基线区分。
 - 阅读范围：Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.
 
 ## R15 — 图模型
@@ -98,13 +98,13 @@
 ## R16 — 图模型
 
 - K. T. Schütt; H. E. Sauceda; P.-J. Kindermans et al.. SchNet – A deep learning architecture for molecules and materials. The Journal of Chemical Physics (2018) 148, 241722. [原始条目](https://doi.org/10.1063/1.5019779)。
-- 建议段落：`paper-outline.md:I1`；用途：原子结构表征方法背景。
+- 建议段落：`si-outline.md:S1-P3`；用途：原子结构表征方法背景。
 - 阅读范围：Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.
 
 ## R17 — 图模型
 
 - Chi Chen; Weike Ye; Yunxing Zuo et al.. Graph Networks as a Universal Machine Learning Framework for Molecules and Crystals. Chemistry of Materials (2019) 31, 3564-3572. [原始条目](https://doi.org/10.1021/acs.chemmater.9b01294)。
-- 建议段落：`paper-outline.md:I1`；用途：MEGNet图网络性质预测路线。
+- 建议段落：`si-outline.md:S1-P3`；用途：MEGNet图网络性质预测路线。
 - 阅读范围：Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.
 
 ## R18 — 图模型
@@ -128,13 +128,13 @@
 ## R21 — 图模型
 
 - Yan, Keqiang; Liu, Yi; Lin, Yuchao et al.. Periodic Graph Transformers for Crystal Material Property Prediction. arXiv (2022). [原始条目](https://arxiv.org/abs/2209.11807)。
-- 建议段落：`paper-outline.md:I1`；用途：Matformer周期性结构表示相关工作。
+- 建议段落：`si-outline.md:S1-P3`；用途：Matformer周期性结构表示相关工作。
 - 阅读范围：Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.
 
 ## R22 — 图模型
 
 - Chi Chen; Shyue Ping Ong. A universal graph deep learning interatomic potential for the periodic table. Nature Computational Science (2022) 2, 718-728. [原始条目](https://doi.org/10.1038/s43588-022-00349-3)。
-- 建议段落：`paper-outline.md:I1`；用途：通用原子势与图表示背景，不等同本稿GNN分类器。
+- 建议段落：`si-outline.md:S1-P3`；用途：通用原子势与图表示背景，不等同本稿GNN分类器。
 - 阅读范围：Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.
 
 ## R23 — 材料语言
@@ -152,13 +152,13 @@
 ## R25 — 融合相关
 
 - Yingheng Tang; Wenbin Xu; Jie Cao et al.. A multimodal large language model for materials science. Nature Machine Intelligence (2026) 8, 588-601. [原始条目](https://doi.org/10.1038/s42256-026-01214-y)。
-- 建议段落：`paper-outline.md:R2-P4; paper-outline.md:I2`；用途：MatterChat结构与语言桥接，非本稿式F1的首创证据。
+- 建议段落：`paper-outline.md:R2-P4`；用途：MatterChat结构与语言桥接，非本稿式F1的首创证据。
 - 阅读范围：Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.
 
 ## R26 — 融合相关
 
 - Youjia Li; Vishu Gupta; Muhammed Nur Talha Kilic et al.. Hybrid-LLM-GNN: integrating large language models and graph neural networks for enhanced materials property prediction. Digital Discovery (2025) 4, 376-383. [原始条目](https://doi.org/10.1039/d4dd00199k)。
-- 建议段落：`paper-outline.md:R2-P4; paper-outline.md:D2; paper-outline.md:I2`；用途：图文融合已有先例；不把特征拼接称全新方法。
+- 建议段落：`paper-outline.md:R2-P4; paper-outline.md:D2`；用途：图文融合已有先例；不把特征拼接称全新方法。
 - 阅读范围：Original author-institution abstract read; publisher-metadata short description rejected as inconsistent.
 
 ## R27 — 输入信息
@@ -176,13 +176,13 @@
 ## R29 — 材料语言
 
 - Vahe Tshitoyan; John Dagdelen; Leigh Weston et al.. Unsupervised word embeddings capture latent knowledge from materials science literature. Nature (2019) 571, 95-98. [原始条目](https://doi.org/10.1038/s41586-019-1335-8)。
-- 建议段落：`paper-outline.md:I2`；用途：材料文本预训练表示的早期背景。
+- 建议段落：`si-outline.md:S1-P2`；用途：材料文本预训练表示的早期背景。
 - 阅读范围：Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.
 
 ## R30 — 材料语言
 
 - Amalie Trewartha; Nicholas Walker; Haoyan Huo et al.. Quantifying the advantage of domain-specific pre-training on named entity recognition tasks in materials science. Patterns (2022) 3, 100488. [原始条目](https://doi.org/10.1016/j.patter.2022.100488)。
-- 建议段落：`paper-outline.md:R1-P4; paper-outline.md:I2`；用途：材料领域语言模型背景与通用决策适配区别。
+- 建议段落：`paper-outline.md:R1-P4; si-outline.md:S1-P2`；用途：材料领域语言模型背景与通用决策适配区别。
 - 阅读范围：Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.
 
 ## R31 — 决策模型
@@ -212,13 +212,13 @@
 ## R35 — 重复性与漂移
 
 - Youjia Li; Daniel Wines; Kamal Choudhary et al.. Determinism analysis in Hybrid-LLM-GNN modeling for materials property prediction. Machine Learning: Science and Technology (2026) 7, 035031. [原始条目](https://doi.org/10.1088/2632-2153/ae696b)。
-- 建议段落：`paper-outline.md:M5; si-outline.md:S6-P4`；用途：融合模型软硬件重复性文献；本稿漂移的背景边界，不据此断定实际漂移根因。
+- 建议段落：`paper-outline.md:M5; paper-outline.md:D3; si-outline.md:S6-P4`；用途：融合模型软硬件重复性文献；本稿漂移的背景边界，不据此断定实际漂移根因。
 - 阅读范围：Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.
 
 ## R36 — 语言骨干
 
 - Colin Raffel; Noam Shazeer; Adam Roberts et al.. Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer. Journal of Machine Learning Research (2020) 21, 1-67. [原始条目](https://jmlr.org/papers/v21/20-074.html)。
-- 建议段落：`paper-outline.md:I2; si-outline.md:S1-P2`；用途：T5与直接预测适配的背景来源。
+- 建议段落：`si-outline.md:S1-P2`；用途：T5与直接预测适配的背景来源。
 - 阅读范围：Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.
 
 ## R37 — 适配方法
@@ -248,7 +248,7 @@
 ## R41 — 概率评价
 
 - Chuan Guo; Geoff Pleiss; Yu Sun et al.. On Calibration of Modern Neural Networks. International Conference on Machine Learning (2017) 70, 1321-1330. [原始条目](https://proceedings.mlr.press/v70/guo17a.html)。
-- 建议段落：`paper-outline.md:M4; paper-outline.md:R4-P2; paper-outline.md:I2; si-outline.md:S3-P1`；用途：温度校准与置信度正确率关系。
+- 建议段落：`paper-outline.md:M4; paper-outline.md:R4-P2; si-outline.md:S3-P1`；用途：温度校准与置信度正确率关系。
 - 阅读范围：Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.
 
 ## R42 — 概率评价
@@ -260,7 +260,7 @@
 ## R43 — 概率评价
 
 - Tilmann Gneiting; Adrian E Raftery. Strictly Proper Scoring Rules, Prediction, and Estimation. Journal of the American Statistical Association (2007) 102, 359-378. [原始条目](https://doi.org/10.1198/016214506000001437)。
-- 建议段落：`paper-outline.md:M4; paper-outline.md:R4-P1; paper-outline.md:I2; si-outline.md:S3-P1`；用途：严格proper scoring与总体概率质量，区别于单独校准。
+- 建议段落：`paper-outline.md:M4; paper-outline.md:R4-P1; si-outline.md:S3-P1`；用途：严格proper scoring与总体概率质量，区别于单独校准。
 - 阅读范围：Original PDF abstract and first-page bibliographic data read; Sec.3.1 categorical quadratic/logarithmic score definitions also read.
 
 ## R44 — 概率评价
@@ -290,7 +290,7 @@
 ## R48 — 置信筛选
 
 - Yonatan Geifman; Ran El-Yaniv. Selective Classification for Deep Neural Networks. arXiv (2017). [原始条目](https://arxiv.org/abs/1705.08500)。
-- 建议段落：`paper-outline.md:M4; paper-outline.md:R4-P3; paper-outline.md:I2; si-outline.md:S3-P2`；用途：风险—覆盖与拒判评价背景。
+- 建议段落：`paper-outline.md:M4; paper-outline.md:R4-P3; si-outline.md:S3-P2`；用途：风险—覆盖与拒判评价背景。
 - 阅读范围：Original abstract read; bibliographic metadata checked against DOI record or primary original page. Full-paper methods/results not inferred from abstract.
 
 ## R49 — 置信筛选

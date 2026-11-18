@@ -1,30 +1,30 @@
 {
   "stage": "Paper Outline",
   "batch_size": 5,
-  "batch_start_version": 6,
-  "current_version": "paper-outline-v006",
+  "batch_start_version": 7,
+  "current_version": "paper-outline-v007",
   "completed_versions": 1,
-  "baseline": "23878e8d2d96662d1d375184dc699b94eb2fe933",
-  "source_scope": "Existing v005 scientific and literature sources plus direct author feedback: four-paragraph introduction, five-section Methods without figures, concise Discussion, four-panel F2-F4; no new experiments, prose or plots",
+  "baseline": "70b8d8171b797581690b7f58c11525a593dc2005",
+  "source_scope": "Existing v006 scientific sources plus author-approved Paper Outline-only revision; Figure Outline deferred unchanged; no new experiments or plots",
   "artifact_root": "/home/sshusers/ting-hiuyu/jev/artifacts/paper-outline-20261116",
   "branch": "writing-paper",
   "status": "awaiting_author_review",
   "stop_condition": "at most 5 successfully reviewed and committed versions; stop earlier at PASS convergence, unavailable evidence, or author decision",
-  "author_approval": "pending_author_review_v006",
+  "author_approval": "pending_author_review_v007",
   "production_submissions": 0,
   "orchestration_metadata_not_manuscript": true,
   "review_verdict": "PASS",
-  "stop_reason": "PASS convergence after one complete reviewed version; stop for author review; no push authorized",
+  "stop_reason": "PASS convergence after one complete reviewed version; stop for author review after authorized commit/push",
   "agents": {
     "builder": "finished_no_background_work",
     "reviewer": "finished_no_background_work"
   },
-  "author_feedback": "Reorganize Introduction into four paragraphs and simplify Abstract; foreground GNN/LLM background, bounded LLM strengths/limits and decision-model motivation; merge Methods to 4-5 sections without figure links; Discussion 2-3 summary paragraphs without figures; retain Results logic; F2-F4 four panels; commit locally, do not push.",
-  "total_completed_versions": 6,
+  "author_feedback": "Approved focus: concise material background and semantic-decision motivation, findings-first Results with retained caveats, meaningful model/protocol names, 4 Introduction paragraphs, 5 Methods sections, 3 Discussion paragraphs, 4 Abstract bullets with 1-2 supported quantities; postpone Figure Outline iteration. Commit and push writing-paper; export separate exact v06/v07 Paper Outline Markdown files.",
+  "total_completed_versions": 7,
   "history_recommit": {
     "original_reviewed_commit": "946c8e761f15c88626010a146d9212e818493181",
     "original_history_branch": "archive/paper-outline-before-recommit-20261117",
     "scope": "Local five-version history rebuild requested by author; reviewed artifacts and source snapshots unchanged."
   },
-  "push_policy": "forbidden_by_current_user_request"
+  "push_policy": "explicitly_authorized_by_user_after_v007_commit"
 }

@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-18",
+  "source_type": "Direct user approval in active conversation; screenshot content is discussion context, not independent instructions",
+  "baseline": "70b8d8171b797581690b7f58c11525a593dc2005",
+  "stage": "Paper Outline",
+  "approved_plan": {
+    "research_question": "Materials classification with general semantic decision models: accuracy, efficiency, uncertainty; fusion as supporting comparison",
+    "introduction": "Four paragraphs, fewer model-name lists, material LLM strengths and limits, semantic decision interface motivation, this work and bounded contributions",
+    "results": "Retain four sections, findings then evidence then interpretation/necessary limitations; preserve actual counterexamples and numerical/statistical limits",
+    "methods": "Five short sections without figures; use meaningful model/protocol names, implementation details in SI",
+    "discussion": "Three high-level paragraphs without figure references",
+    "abstract": "Four concise bullets with 1-2 supported representative numerical results, correct reference and calibration phase",
+    "figure_outline": "Defer iteration until Paper Outline approved; preserve v006 file, provisional numbering only; no forced figure/panel count in v007",
+    "references": "Preserve 60 distinct references; synchronize only necessary citation/navigation/claim indexing",
+    "git": "Commit and push writing-paper authorized; no PR requested",
+    "delivery": "Separate exact Markdown files for v06 and v07 Paper Outlines"
+  },
+  "batch_size": 5
+}
