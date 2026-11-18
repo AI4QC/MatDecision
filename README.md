@@ -1,6 +1,6 @@
 # 写作骨架
 
-[主稿与SI大纲](exports/paper-outline.md)保留逐段bullet，正文由作者扩写。主稿按研究定位→图表安排→Methods→Results→Discussion→Introduction→Abstract的写作顺序组织，并在第8节完整整合Supplementary Information（S1–S7）大纲。
+[主稿与SI大纲](exports/paper-outline.md)保留逐段bullet，正文由作者扩写。按核心立意与图表总览→Abstract→Introduction→Results→Discussion→Methods→Supplementary Information（S1–S7）的自然阅读顺序组织。
 
 - [图纲](exports/figure-outline.md)：暂存v006候选规划，待Paper Outline确认后单独迭代。
 - [参考文献](exports/references.md)：60篇独立学术文献；[BibTeX](exports/references.bib)与[段落映射CSV](exports/reference-map.csv)。
