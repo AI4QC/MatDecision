@@ -118,6 +118,6 @@ scripts/               数据校验、下载与文档导出
 vendor/cgtnet/         GNN 适配器开发所需的参考源码
 ```
 
-`src/matdecision` 提供分类数据准备、训练、校准、预测及计时入口，`configs/experiments` 包含四条模型路径。`vendor/cgtnet` 来源快照通过只读适配器接入，训练依赖、MatText 预处理与文档导出环境分开处理。首期金属性训练与 F1/F2 融合已有完整结果；Phase 2 和 Phase 3 报告集中保存在 `reports/`，当前写作安排见 2026-11-10 计划。第三方代码、论文、数据和模型保留各自来源及许可，本仓库未为它们重新授权。
+`src/matdecision` 提供分类数据准备、训练、校准、预测及计时入口，`configs/experiments` 包含四条模型路径。`vendor/cgtnet` 来源快照通过只读适配器接入，训练依赖、MatText 预处理与文档导出环境分开处理。首期金属性训练与 F1/F2 融合已有完整结果；Phase 2 的跨任务结果和待完成项见 2026-10-30 进度核查。本仓库的代码（含 `vendor/cgtnet/`）按 [MIT 许可](LICENSE) 发布。第三方数据、论文和模型权重保留各自来源及许可。
 
 模型、任务、数据和校准等扩展通过公共接口与注册表接入，详见 [接口与兼容性说明](docs/INTERFACES.zh-CN.md) 和 [独立扩展示例](examples/extension_demo.py)。旧配置与 v1 checkpoint 保留读取支持，新 checkpoint 写入 v2 并校验组件 API 版本。
