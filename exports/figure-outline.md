@@ -12,7 +12,7 @@
   - `S = sources/`（本仓库已固定的汇总数据表）；
   - `X = sources/pr5-20261117/p0-extracts/`（紧凑提取的概率、80%覆盖率风险与严格同组成结构对表）；
   - `P0 = /home/sshusers/ting-hiuyu/jev/artifacts/phase3-p0-20261110/p0/`（由 `S/p0-source-map-20261117.json` 固定 SHA-256 的后处理曲线与配对统计源表）；
-  - `RAW_PRED =` 各运行保存的测试集逐样本预测记录（含真实标签 `y_true`、预测正类概率 `y_prob` 及类别判别 `y_pred`，用于提取 ROC 曲线逐阈值 FPR/TPR 轨迹与 $2\times 2$ 混淆矩阵计数）。
+  - `RAW_PRED =` 各运行保存的测试集逐样本预测记录（含真实标签 `y_true`、预测正类概率 `y_prob` 及类别判别 `y_pred`，用于提取 `Figure 2` 的 ROC 曲线逐阈值 FPR/TPR 轨迹与 $2\times 2$ 混淆矩阵计数；绘图前需从原始运行预测目录导出，尚未汇总至本仓库 `sources/`）。
 - **视觉编码与统计标注规范：**
   - **模型家族配色：** 通用语义决策模型（蓝色系）、普通 LLM 读出对照（紫色系）、独立晶体 GNN（橙色系）、Decision＋GNN 融合模型（绿色系）、传统组成基线（灰色系）；同一模型配置跨图保持一致的颜色、点型与线型。
   - **指标与误差区分：** 分类指标（AUROC、Accuracy）基于未改变排序的原始预测计算；概率质量（NLL、Brier、ECE15）明确标注校准前（`raw`）或独立集温度校准后（`calibrated`）。跨训练种子标准差（`Seed SD`）与基于化学组成组的 2000 次配对 bootstrap 95% 置信区间（`95% Group Bootstrap CI`）采用不同图例样式区分标注。
