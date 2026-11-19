@@ -145,7 +145,7 @@
   - **图表类型：** 双任务分面选择性预测折线图（Two-task Faceted Selective Prediction Line Plot，附 80% 覆盖率垂直参考虚线）。
   - **具体数据与字段：**
     - **曲线源：** `P0/risk_plot_source.csv`（筛选代表性主配置：MBJ 取 `THIS-THAT C1, AtomNet, THIS-THAT + AtomNet`；Spillage 取 `THIS-THAT C1, ALIGNN, THIS-THAT + ALIGNN`；横轴为实际保留样本覆盖率 `coverage`，纵轴为保留样本分类错误率 `risk`）。
-    - **80% 工作点与 AURC 源：** `X/main-risk80.csv`（提取 `risk80_mean, risk80_sd, risk80_actual_coverage_mean`）及 `X/main-probability-summary.csv`（提取 `tie_aware_aurc_mean`）。
+    - **80% 工作点与 AURC 源：** `X/main-probability-summary.csv`（提取 `risk80_mean, risk80_seed_sd, risk80_actual_coverage_mean, tie_aware_aurc_mean`）。
   - **视觉重点：** 展示随着剔除低置信度预测（覆盖率从 1.0 向左收缩），保留候选材料的分类错误率单调下降；在 80% 覆盖率工作点及整体 AURC 上，融合模型均保持更低的筛选风险。
 - **F8b｜代表性配置的温度校准前后可靠性曲线（Reliability Diagrams）**
   - **图表类型：** 双任务分面校准可靠性折线图（Two-task Faceted Calibration Reliability Curve Plot，含 $y=x$ 完美校准对角参考虚线）。
@@ -159,11 +159,11 @@
 - **对应正文与核心信息：** 对应 `Results 3.4 (R4-P4)`。由原 `F5d` 切分独立而成，采用 **$1\times 2$ 并排同构分组对比图布局（`F9a` JARVIS MBJ、`F9b` JARVIS Spillage）**，完整展示两项结构任务上单模态与融合模型在温度校准前（`raw`）和校准后（`calibrated`）的 15 分箱期望校准误差（ECE15）。
 - **F9a｜JARVIS MBJ 原始与温度校准后 ECE15 对比**
   - **图表类型：** 分组点柱对比图（Grouped Paired Dot-Bar Chart with Seed SD Error Bars，对比 `raw` 与 `calibrated` 相位及单模态 vs. 融合）。
-  - **具体数据与字段：** 来源 `X/main-probability-summary.csv`（筛选 `dataset="jarvis_mbj"`, `phase in ("raw", "calibrated")`，列：`ece15_mean, ece15_sd`）及 `S/published-fusion-joint-gains.csv`（列：`cal_ece_fusion, cal_ece_text, cal_ece_graph`）。
+  - **具体数据与字段：** 来源 `X/main-probability-summary.csv`（筛选 `dataset="jarvis_mbj"`, `phase in ("raw", "calibrated")`，列：`ece15_mean, ece15_seed_sd`）及 `S/published-fusion-joint-gains.csv`（列：`cal_ece_fusion, cal_ece_text, cal_ece_graph`）。
   - **视觉重点：** 展示温度校准对各模型 ECE15 的普遍降低作用，以及 MBJ 任务上融合模型达到的低校准误差（`THIS-THAT + ALIGNN: 0.0092 ± 0.0026`，`THIS-THAT + AtomNet: 0.0099 ± 0.0033`，`THIS-THAT + CGTNet: 0.0134 ± 0.0020`）。
 - **F9b｜JARVIS Spillage 原始与温度校准后 ECE15 对比**
   - **图表类型：** 同 `F9a`（Grouped Paired Dot-Bar Chart with Seed SD Error Bars）。
-  - **具体数据与字段：** 来源 `X/main-probability-summary.csv`（筛选 `dataset="jarvis_spillage"`, `phase in ("raw", "calibrated")`，列：`ece15_mean, ece15_sd`）及 `S/published-fusion-joint-gains.csv`。
+  - **具体数据与字段：** 来源 `X/main-probability-summary.csv`（筛选 `dataset="jarvis_spillage"`, `phase in ("raw", "calibrated")`，列：`ece15_mean, ece15_seed_sd`）及 `S/published-fusion-joint-gains.csv`。
   - **视觉重点：** 展示 `THIS-THAT + ALIGNN` 校准后 ECE15 的降低（`0.0199` vs. 纯文本 `0.0211`、独立 ALIGNN `0.0265`），同时客观呈现 `THIS-THAT + CGTNet`（`0.0221`）与 `THIS-THAT + AtomNet`（`0.0233`）上分箱 ECE15 与总体 proper 评分（Figure 7 的 NLL/Brier 改善）的指标视角差异。
 
 ---
@@ -200,9 +200,9 @@
   - **FS5b（Token 预算分布）：** 分区统计点距图（Min–Median–Max Range Plot），数据源 `P0/token_budget_summary.csv`（120 行，键：`dataset, family, view, partition`，列：`min_tokens, median_tokens, max_tokens, over_budget`，展示全部正式视图 0% 超限）。
   - **FS5c（训练与验证收敛轨迹）：** 多面板损失收敛折线图（Epoch Convergence Line Plot），数据源 `P0/training_curves.csv`（2416 行，横轴 `epoch`，纵轴 `train_loss, val_loss` 及 `best_val_epoch` 垂直标记）。
 - **FS6 & Table S6｜合成几何探针、30 项推理时图特征干预与严格同组成结构对分析（支撑 SI S6、主文 Results 3.2、M5）**
-  - **FS6a（合成几何探针 $\alpha \in \{0, 0.5, 1.0\}$）：** 随几何权重 $\alpha$ 变化的分组折线/点图（Grouped Alpha-Response Curve），数据源 `S/phase3-synthetic-summary.csv`（18 行，键：`dataset in ("alpha_0", "alpha_0p5", "alpha_1"), model`，列：`raw_roc_auc_mean/sd, raw_accuracy_mean/sd`）。
+  - **FS6a（合成几何探针 $\alpha \in \{0, 0.5, 1.0\}$）：** 随组成类别项权重 $\alpha$ 变化的分组折线/点图（Grouped Alpha-Response Curve；$\alpha=0$ 时标签完全由几何决定），数据源 `S/phase3-synthetic-summary.csv`（18 行，键：`dataset in ("alpha_0", "alpha_0p5", "alpha_1"), model`，列：`raw_roc_auc_mean/sd, raw_accuracy_mean/sd`）。
   - **FS6b（30 项推理时图干预实验）：** 水平差值条形图（Horizontal Accuracy Drop Bar Chart），数据源 `S/phase3-mechanism-results.csv`（30 行，按干预类型展示 `accuracy_difference * 100` 百分点变化，并以不同形状区分 `protocol` 及种子基线状态）。
-  - **FS6c（严格同组成同原子数相反标签结构对排序）：** 分组点—误差棒图（Grouped Point-SD Plot），数据源 `X/main-strict-same-atom-pairs.csv`（18 行，列：`pair_ranking_mean, pair_ranking_seed_sd, both_correct_rate_mean, n_pairs_per_seed`）。
+  - **FS6c（严格同组成同原子数相反标签结构对排序）：** 分组点—误差棒图（Grouped Point-SD Plot），数据源 `X/main-strict-same-atom-pairs.csv`（18 行，列：`pair_ranking_mean, pair_ranking_seed_sd, n_pairs_per_seed, n_groups_with_opposite_labels`）。
   - **FS6d（同组成供体覆盖率统计）：** 分区堆叠比例条形图（Partition Coverage Bar Plot），数据源 `P0/same_composition_coverage.csv`（8 行，列：`task, partition, n, any_donor, same_atom_donor, same_atom_coverage`）。
 - **Table S7｜数据快照、253 个运行标识与后处理源表 SHA-256 溯源索引（支撑 SI S7、主文 Methods）**
   - **具体数据：** 汇总 `S/source-index.json`、`S/p0-source-map-20261117.json` 与 `S/pr5-20261117/p0-artifact-status.json` 中的文件路径、数据行数及 SHA-256 校验值。
