@@ -1,69 +1,52 @@
+English | [中文](README.zh-CN.md)
+
 <p align="center">
   <img src="assets/logo/matdecision-logo.png" alt="MatDecision logo" width="560">
 </p>
 
 # MatDecision
 
-面向自有材料数据，研究 GNN 与开源决策模型能否兼顾性质分类精度、推理效率和可靠不确定性。目标训练设备按 **单卡 48GB 显存**规划；此前 24GB 的假设已更正。实验顺序是先测试纯决策模型，再研究 GNN 特征拼接和图 token 融合。
+MatDecision studies whether open-weight decision models, alone or fused with graph neural networks (GNNs), can classify crystal properties accurately and efficiently while giving reliable uncertainty. Experiments run pure decision models first, then GNN feature concatenation and graph-token fusion.
 
-**当前状态（2026-11-10）：Phase 2 跨模型、跨任务结果与 Phase 3 的 LLM/GNN/融合对照报告已发布；当前使用已有结果开展论文写作，重点是决策模型用于材料性质预测，以及精度、效率和不确定性三个维度的表现。** [最新写作计划](docs/plans/2026-11-10-evidence-based-paper-writing.zh-CN.md)（[PDF](docs/plans/2026-11-10-evidence-based-paper-writing.zh-CN.pdf) / [HTML](docs/plans/2026-11-10-evidence-based-paper-writing.zh-CN.html)）、[Phase 2 报告](reports/phase2_20261030/phase2_report.pdf)、[Phase 3 报告](reports/phase3_20261109/README.md)。本轮写作计划不增加数据或训练任务。
+**Status (2026-11-10): the Phase 2 cross-model, cross-task results and the Phase 3 LLM/GNN/fusion comparison have been released. Current work uses these results to write the paper, focused on decision models for materials property prediction and their accuracy, efficiency and uncertainty.** See the [Phase 2 report](reports/phase2_20261030/phase2_report.pdf) and [Phase 3 report](reports/phase3_20261109/README.md).
 
-[Slurm GPU 验证报告](reports/slurm_validation_2026-10-02.md) 记录作业号、实测显存和适用边界。
+For running and extending the code, see the [implementation notes](docs/IMPLEMENTATION.zh-CN.md) (Chinese). Check your environment with `python -m pytest -q` and `python scripts/smoke_pipeline.py` first. These tests do not produce materials benchmark scores.
 
-代码运行与交接见 [模型实现说明](docs/IMPLEMENTATION.zh-CN.md)。先运行 `python -m pytest -q` 和 `python scripts/smoke_pipeline.py` 验证环境；测试结果不是材料基准成绩。
+## Research questions
 
-## 研究路线
+For property prediction on user-owned data, the project tests three linked questions: can open decision models handle materials classification at low adaptation cost; does the geometric representation from a GNN improve accuracy further; and once calibrated, can class probabilities support reliable risk screening?
 
-面向用户自有数据的性质预测，本项目检验三个相互关联的问题：开源决策模型能否以较低适配成本处理材料分类；GNN 提供的几何表示能否进一步提高准确率；类别概率经过校准后能否支持可靠的风险筛选。
-
-| 阶段 | 方案 | 主要验证内容 |
+| Stage | Approach | What it tests |
 |---|---|---|
-| A | 纯决策模型，先零样本、再微调 | 对比公开基准精度及传统分类器，记录自身时延和适配成本 |
-| B | GNN 向量拼接，再尝试图 token 融合 | 在相同数据划分和资源预算下检验几何信息的增益 |
-| C | 概率校准、分布外测试与性质扩展 | 检验概率可靠性、风险筛选及跨任务可迁移性 |
+| A | Pure decision model, zero-shot then fine-tuned | Accuracy against public benchmarks and conventional classifiers; latency and adaptation cost |
+| B | GNN vector concatenation, then graph-token fusion | Gain from geometric information under the same splits and compute budget |
+| C | Probability calibration, out-of-distribution tests, more properties | Probability reliability, risk screening and cross-task transfer |
 
-类别概率是研究不确定性的起点，其可靠性需要校准和验证；GNN 也可以输出概率和构建不确定性估计。本项目的目标是同时改善准确率、效率和可靠性，具体收益以实验结果为准。
+Class probabilities are a starting point for uncertainty and need calibration and validation; GNNs can also output probabilities and uncertainty estimates. The goal is to improve accuracy, efficiency and reliability together; actual gains are whatever the experiments show.
 
-## 研究计划
+## GNN baselines and public scores
 
-- **[决策模型用于材料性质预测：最新论文写作计划](docs/plans/2026-11-10-evidence-based-paper-writing.zh-CN.md)**：[PDF](docs/plans/2026-11-10-evidence-based-paper-writing.zh-CN.pdf) / [HTML](docs/plans/2026-11-10-evidence-based-paper-writing.zh-CN.html)。从 MatterChat 等 LLM 材料预测工作的背景出发，突出通用决策模型的材料域应用、纯模型与 GNN 融合，以及精度、效率和不确定性；附[三维性能证据](docs/research/evidence/2026-11-10/three-objective-summary.csv)和[新颖性检索记录](docs/research/evidence/2026-11-10/decision-model-novelty-check.md)。
-- [坐标信息与 GNN 互补性：当前进度及下一步计划](docs/plans/2026-10-30-coordinate-information-and-gnn-complementarity.zh-CN.md)：[PDF](docs/plans/2026-10-30-coordinate-information-and-gnn-complementarity.zh-CN.pdf) / [HTML](docs/plans/2026-10-30-coordinate-information-and-gnn-complementarity.zh-CN.html)。包含 NCS 全文解读、无/有逐原子坐标的决策模型对照、匹配 LLM、GNN/F1 和 MatText 格式实验，按优先级及 48GB 预算安排。
-- [MatText 接入与数据导出](docs/MATTEXT.zh-CN.md)：固定上游版本，支持五种表示，保留 ID/标签/划分并记录哈希；提供独立 CPU 环境、真实包集成测试和六条 JARVIS 样本的可复现转换记录。
-- [最新决策模型调研](docs/research/2026-10-26-decision-model-landscape.zh-CN.md)：[PDF](docs/research/2026-10-26-decision-model-landscape.zh-CN.pdf) / [HTML](docs/research/2026-10-26-decision-model-landscape.zh-CN.html)，13 个家族、24 个权重仓库，按 48GB 显存评估。
-- [下一阶段计划](docs/plans/2026-10-26-next-phase-material-decisions.zh-CN.md)：[PDF](docs/plans/2026-10-26-next-phase-material-decisions.zh-CN.pdf) / [HTML](docs/plans/2026-10-26-next-phase-material-decisions.zh-CN.html)，先比较纯决策模型，再做跨任务及 GNN 融合。
-- [新数据包说明](data/PHASE2_DATA.zh-CN.md)：100 个数据／缓存文件的完整清单、官方协议、结构绑定与恢复方法；附件见 [data-v2026.10.26](https://github.com/AI4QC/matdicision/releases/tag/data-v2026.10.26)。
+Public accuracy is quoted from existing reliable records (**the official per-task best scores for all 13 Matbench tasks and the official JARVIS classification records**, checked 2026-09-30). Local experiments add same-hardware efficiency, probability calibration and new tasks.
 
-当前论文写作以 2026-11-10 计划为准；早期计划保留研究背景、文献记录和实验设计历史，硬件预算已统一更正为单卡 48GB。
-
-- [计划 Markdown](docs/plans/2026-09-29-crystal-decision-models.zh-CN.md)
-- [计划 PDF](docs/plans/2026-09-29-crystal-decision-models.zh-CN.pdf)
-- [计划 HTML](docs/plans/2026-09-29-crystal-decision-models.zh-CN.html)
-- [首期模型调研（包含已更正的硬件假设）](docs/research/2026-09-29-decision-models-crystal-feasibility.zh-CN.md)
-- [MatterChat 全文阅读与研究定位](docs/research/2026-09-29-matterchat-reading-notes.zh-CN.md)
-
-## GNN 对照与公开成绩
-
-计划 4.2 节已列出具体对照模型，以及 **Matbench 全部 13 个任务的官方逐任务最佳成绩、JARVIS 官方分类记录和 10 个模型的文献 MAE 表**（2026-09-30 核对）。公开精度直接引用已有可靠记录，本地实验补充同机效率、概率校准与新增任务结果。
-
-| 本地对照 | 用途 |
+| Local baseline | Role |
 |---|---|
-| CGCNN | Matbench 金属性官方领先分类器 |
-| ALIGNN | JARVIS 分类基准及第二个融合骨干 |
-| CGTNet-R | 与 F1/F2 共用骨干，检验融合本身的增益 |
-| AtomNet（Simply） | 正式结果中的近期强 GNN 对照 |
+| CGCNN | Official leading classifier on Matbench metallicity |
+| ALIGNN | JARVIS classification baseline and second fusion backbone |
+| CGTNet-R | Shares the backbone with F1/F2, isolating the gain from fusion itself |
+| AtomNet (Simply) | Recent strong GNN baseline in the formal results |
 
-先完成 Matbench 金属性、JARVIS OPT 和 MBJ 官方二分类，再扩展到自有大快照和 MBJ 四档任务。[完整计划与表格](docs/plans/2026-09-29-crystal-decision-models.zh-CN.md)、[成绩与来源快照](docs/research/evidence/2026-09-30/gnn_benchmark_records.json)、[Matbench 最佳记录 CSV](docs/research/evidence/2026-09-30/matbench_official_best.csv)。
+Matbench metallicity and the official JARVIS OPT and MBJ binary tasks come first, followed by the larger in-house snapshot and the four-bin MBJ task. See the [score and source snapshot](docs/research/evidence/2026-09-30/gnn_benchmark_records.json) and the [Matbench best-score CSV](docs/research/evidence/2026-09-30/matbench_official_best.csv).
 
-## 获取项目与数据
+## Getting the code and data
 
 ```bash
 git clone https://github.com/AI4QC/matdicision.git
 cd matdicision
 ```
 
-数据包包含 Matbench v0.1 全部 13 个任务、JARVIS DFT 快照、5 个 Matbench Discovery 数据文件，以及 9 个结构任务的已有图缓存和折划分。共 82 个数据与缓存文件，解包后约 1.87 GiB；来源、相对路径、大小和 SHA-256 见 [数据清单](data/manifest.json)。
+The data bundle contains all 13 Matbench v0.1 tasks, a JARVIS DFT snapshot, 5 Matbench Discovery data files, and existing graph caches and fold splits for 9 structure tasks: 82 data and cache files, about 1.87 GiB unpacked. Sources, relative paths, sizes and SHA-256 hashes are in the [data manifest](data/manifest.json).
 
-完整数据以两个附件放在 [数据 Release](https://github.com/AI4QC/matdicision/releases/tag/data-v2026.09.29)，Git 保存清单与来源。以下命令在新克隆的仓库根目录运行；访问私有仓库需先使用有权限的 GitHub 账号登录 `gh`。
+The full data ships as two attachments on the [data release](https://github.com/AI4QC/matdicision/releases/tag/data-v2026.09.29); Git keeps the manifests and sources. Run the commands below from the root of a fresh clone. Access to a private repository requires `gh` to be logged in with an authorized GitHub account.
 
 ```bash
 mkdir -p artifacts/downloads
@@ -76,48 +59,35 @@ tar --keep-old-files -xzf artifacts/downloads/matdecision-prepared-data-2026-09-
 python scripts/manage_data.py verify --all
 ```
 
-数据使用普通文件副本，不依赖项目外的目录、符号链接或硬链接。已有原始文件未改动。四个此前缺少的组成任务从官方 registry 指向的来源补齐，按官方 SHA-256 校验。若工作区已有数据，直接运行校验即可，无需重新解包。
+Data are plain file copies with no dependence on directories outside the project, symlinks or hard links. Existing raw files are unmodified. Four previously missing composition tasks were restored from the sources the official registry points to and checked against the official SHA-256. If the data are already in place, just run the verification; there is no need to unpack again.
 
-也可以从上游恢复原始数据：
+Raw data can also be restored from upstream:
 
 ```bash
 python scripts/manage_data.py fetch
-# 也可仅恢复首轮需要的数据组：
+# or restore only the groups needed for the first round:
 python scripts/manage_data.py fetch --group matbench
 python scripts/manage_data.py fetch --group jarvis
 ```
 
-恢复命令依照固定 URL 和校验值下载，不覆盖不匹配的现有文件。图缓存是可选加速材料，通过上述 Release 附件交付；其来源参数和折信息已保留。现有折内验证集不能替代正式研究所需的独立校准集。详见 [数据说明](data/README.md)。
+Restoration downloads from pinned URLs with checksums and never overwrites a mismatching existing file. Graph caches are optional accelerators shipped with the release above; their source parameters and fold information are kept. The existing in-fold validation sets do not replace the independent calibration set a formal study needs. See the [data notes](data/README.md).
 
-## 文档导出
+Phase 2 data bundle: the [bundle notes](data/PHASE2_DATA.zh-CN.md) (Chinese) list all 100 data/cache files with official protocols, structure bindings and restore steps; attachments are on [data-v2026.10.26](https://github.com/AI4QC/matdicision/releases/tag/data-v2026.10.26). MatText text-representation export is described in the [MatText notes](docs/MATTEXT.zh-CN.md) (Chinese).
 
-使用 Python 3.11：
-
-```bash
-python -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements-docs.txt
-python scripts/export_plan.py docs/plans/2026-09-29-crystal-decision-models.zh-CN.md
-```
-
-PDF 使用 WeasyPrint，运行环境需要其系统依赖与中文字体，例如 Noto Sans CJK SC。HTML 内嵌样式和流程图，可以离线阅读。PDF 文本与文件链接均使用可移植路径。
-
-在同一文档环境重建 2026-10-30 坐标/MatText 计划：`python scripts/export_geometry_plan.py`。此入口的样式、目录和分页随仓库提供，不依赖外部临时文件。
-
-## 目录
+## Layout
 
 ```text
-configs/data/          数据入口配置
-data/manifest.json     数据来源、大小和 SHA-256
-data/metadata/         数据 registry 与检查记录
-data/raw/              原始数据副本（不进入 Git）
-data/prepared/         图缓存和现有折数据（不进入 Git）
-docs/plans/            Markdown / PDF / HTML 计划
-docs/research/         文献、调研及证据
-scripts/               数据校验、下载与文档导出
-vendor/cgtnet/         GNN 适配器开发所需的参考源码
+configs/data/          data source configuration
+data/manifest.json     data sources, sizes and SHA-256
+data/metadata/         data registries and audit records
+data/raw/              raw data copies (not in Git)
+data/prepared/         graph caches and existing folds (not in Git)
+docs/                  implementation and interface notes
+docs/research/evidence/ benchmark records and result evidence
+scripts/               data checks, download, validation and analysis
+vendor/cgtnet/         reference source for the GNN adapter
 ```
 
-`src/matdecision` 提供分类数据准备、训练、校准、预测及计时入口，`configs/experiments` 包含四条模型路径。`vendor/cgtnet` 来源快照通过只读适配器接入，训练依赖、MatText 预处理与文档导出环境分开处理。首期金属性训练与 F1/F2 融合已有完整结果；Phase 2 的跨任务结果和待完成项见 2026-10-30 进度核查。本仓库的代码（含 `vendor/cgtnet/`）按 [MIT 许可](LICENSE) 发布。第三方数据、论文和模型权重保留各自来源及许可。
+`src/matdecision` provides entry points for classification data preparation, training, calibration, prediction and timing; `configs/experiments` holds the four model paths. The `vendor/cgtnet` source snapshot is accessed through a read-only adapter, and training dependencies are kept separate from the MatText preprocessing environment. First-round metallicity training and F1/F2 fusion have complete results; Phase 2 cross-task results and open items are in the [2026-10-30 progress review](docs/research/evidence/2026-10-30/progress-review.json). The code in this repository (including `vendor/cgtnet/`) is released under the [MIT License](LICENSE). Third-party data, papers and model weights keep their own sources and licenses.
 
-模型、任务、数据和校准等扩展通过公共接口与注册表接入，详见 [接口与兼容性说明](docs/INTERFACES.zh-CN.md) 和 [独立扩展示例](examples/extension_demo.py)。旧配置与 v1 checkpoint 保留读取支持，新 checkpoint 写入 v2 并校验组件 API 版本。
+Models, tasks, data and calibration plug in through public interfaces and registries; see the [interface and compatibility notes](docs/INTERFACES.zh-CN.md) (Chinese) and the [standalone extension example](examples/extension_demo.py). Old configs and v1 checkpoints remain readable; new checkpoints are written as v2 and check component API versions.

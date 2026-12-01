@@ -1,6 +1,6 @@
 """Figure 1: which structural information each input carries, and which model reads it.
 
-Rows follow the 2026-10-30 plan (C0/C1/C2, docs/plans/...complementarity.zh-CN.md §5.1),
+Rows follow the C0/C1/C2 input conditions of the 2026-10-30 geometry plan,
 the historical `compact` text used by all phase-1/2 decision and F1 runs
 (src/matdecision/data/representations.py), and the periodic graph
 (src/matdecision/data/graphs.py). Run from the repository root:

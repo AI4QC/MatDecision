@@ -1,6 +1,6 @@
 # MatText 表示缓存接入
 
-MatText 用于把相同晶体转换成可比较的文本表示。当前交付实现的是离线数据准备；训练、模型 tokenizer 审计、结构扰动与新模型性能评测见[下一步计划](plans/2026-10-30-coordinate-information-and-gnn-complementarity.zh-CN.md)。
+MatText 用于把相同晶体转换成可比较的文本表示。当前交付实现的是离线数据准备；训练、模型 tokenizer 审计、结构扰动与新模型性能评测不在本次范围内。
 
 ## 已实现范围
 

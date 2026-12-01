@@ -12,8 +12,6 @@ __pycache__/
 /data/raw/
 /data/prepared/
 *.part
-docs/research/sources/**/*.png
-docs/research/sources/**/*.txt
-docs/research/sources/**/matterchat-arxiv.pdf
 *.egg-info/
 .venv-gpu/
+paper/overleaf_*/

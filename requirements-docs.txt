@@ -1,4 +1,0 @@
-Markdown==3.4.1
-beautifulsoup4==4.12.2
-WeasyPrint==68.1
-PyMuPDF==1.28.2
