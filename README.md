@@ -1,5 +1,3 @@
-English | [中文](README.zh-CN.md)
-
 <p align="center">
   <img src="assets/logo/matdecision-logo.png" alt="MatDecision logo" width="560">
 </p>

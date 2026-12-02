@@ -1,7 +1,11 @@
-# CGTNet 参考代码
+# CGTNet source snapshot
 
-此目录保存 `matdata` 项目中 `cgtnet_recovered/nextgen` 的 `cgtnet_next` Python 源码快照，供后续实现 GNN 适配器时查阅。文件哈希见 [source_manifest.json](source_manifest.json)。
+This directory holds a snapshot (2026-09-29) of the `cgtnet_next` Python source of CGTNet. File hashes are listed in [source_manifest.json](source_manifest.json).
 
-模型入口见 [cgtnet_next/models.py](cgtnet_next/models.py)。当前尚未接入 MatDecision 的训练流程，也未复制预训练权重。原环境记录保存在 [requirements-upstream.txt](requirements-upstream.txt)，其中 CUDA 扩展和 Python 版本是来源环境说明，不能作为当前决策模型训练环境直接安装。
+MatDecision uses it as the `cgtnet_r` graph encoder: [`src/matdecision/models/gnn.py`](../../src/matdecision/models/gnn.py) imports `CGTNetR` from [cgtnet_next/models.py](cgtnet_next/models.py) and reuses its `encode`, adding mean pooling and a classification head. The snapshot is read-only; it is not modified by MatDecision, and no pretrained weights are included. An editable install of the full repository is required, since the adapter loads this directory from the repository tree.
 
-CGTNet 是本项目团队自己的工作。本目录在 MatDecision 仓库中与其余代码一样按仓库根目录的 [MIT 许可](../../LICENSE) 发布。[SOURCE_REPOSITORY_LICENSE.txt](SOURCE_REPOSITORY_LICENSE.txt) 是 `matdata` 来源项目根目录的许可文本（CC BY-NC 4.0），仅作来源记录保留。
+[requirements-upstream.txt](requirements-upstream.txt) records the environment of the source project. Its CUDA extensions and Python version describe where the code came from and are not meant to be installed as the MatDecision training environment.
+
+## License
+
+CGTNet is the MatDecision team's own work. Like the rest of this repository, this directory is released under the [MIT License](../../LICENSE). [SOURCE_REPOSITORY_LICENSE.txt](SOURCE_REPOSITORY_LICENSE.txt) is the license text (CC BY-NC 4.0) found at the root of the source project and is kept only as a provenance record.

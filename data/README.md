@@ -1,5 +1,3 @@
-English | [中文](README.zh-CN.md)
-
 # Data directory
 
 **2026-10-26 next-stage delivery:** 100 data/cache files, including the complete Matbench, three JARVIS snapshots, five official classification protocols, and two sets of structure-bound data: one that keeps the official splits and one that removes cross-split duplicate IDs. Attachments are in [data-v2026.10.26](https://github.com/AI4QC/matdicision/releases/tag/data-v2026.10.26); see the [data delivery notes](PHASE2_DATA.md) and the [full manifest](phase2_manifest.json). The first-stage data description below remains valid.

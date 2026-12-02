@@ -1,5 +1,3 @@
-English | [中文](MATTEXT.zh-CN.md)
-
 # MatText Representation Cache Integration
 
 MatText is used to convert the same crystal into comparable text representations. The current delivery implements offline data preparation only; training, model tokenizer audits, structure perturbations and performance evaluation of new models are out of scope for this delivery.

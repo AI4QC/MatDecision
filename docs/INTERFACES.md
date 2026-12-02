@@ -1,5 +1,3 @@
-English | [中文](INTERFACES.zh-CN.md)
-
 # Interfaces, Extensions and Compatibility Conventions
 
 This round moves model- and task-specific decisions into component implementations. Training, evaluation, prediction and timing call components through public interfaces; new implementations are plugged in via registries, without adding model-name branches to the main loop. The current public interface API is 1, the config schema is 2, and the checkpoint write format is 2.

@@ -1,5 +1,3 @@
-English | [中文](IMPLEMENTATION.zh-CN.md)
-
 # Model Implementation and Run Handover
 
 The goal of this release is first-round **classification** code: the pure THIS/THAT decision model, a standalone CGTNet-R, F1 hidden-vector concatenation, and F2 graph-token fusion. Formal server training and five-fold, three-seed results are not products of local code testing. Continuous property regression is not part of this version's interface.

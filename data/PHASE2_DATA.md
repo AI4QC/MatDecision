@@ -1,5 +1,3 @@
-English | [中文](PHASE2_DATA.zh-CN.md)
-
 # Next-stage data delivery: 2026-10-26
 
 Delivery version: [`data-v2026.10.26`](https://github.com/AI4QC/matdicision/releases/tag/data-v2026.10.26). The data are delivered as GitHub Release attachments; Git holds the manifest, audits and restore scripts. No model training was started.
