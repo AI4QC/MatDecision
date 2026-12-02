@@ -1,0 +1,11 @@
+{
+  "id": "jv_opt_gap_zero",
+  "source_target": "optb88vdw_bandgap",
+  "target_kind": "classification",
+  "label_transform": "zero_gap",
+  "question": "Is the optB88-vdW DFT band gap zero or positive?",
+  "classes": ["zero band gap", "positive band gap"],
+  "metric": "roc_auc",
+  "input_modality": "structure",
+  "protocol": "custom_snapshot"
+}

@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-10-30",
+  "created_at_utc": "2026-10-30T05:34:39.943087+00:00",
+  "repository": "AI4QC/Matdicision",
+  "refs": {
+    "main": "11b64c6c553c1d7c8b13a72224baa28a412468e0",
+    "phase2-gnn-comparison-20261030": "19cb925660f078ed6bdad3d91966c293a4e335b7"
+  },
+  "branch_ahead_main": 2,
+  "delivery_name": "reports-final-20261030-r1",
+  "sources": [
+    {
+      "filename": "github-main-performance.csv",
+      "sha256": "cfaa64825d9efe3d56b23f13700d3ec36e9c4370bd34f097b31cd5ecbbef8955",
+      "bytes": 14126
+    },
+    {
+      "filename": "github-branch-performance.csv",
+      "sha256": "ce91aeb59f188a4738d71e4c906defa89982d270d54062b5d170cc9f887693cf",
+      "bytes": 22697
+    },
+    {
+      "filename": "github-branch-report.pdf",
+      "sha256": "e1d0c234a664a8e784b209cc85a4a5192615469f89feee9506634d6caf27faac",
+      "bytes": 115488
+    },
+    {
+      "filename": "phase2_performance.csv",
+      "sha256": "ce91aeb59f188a4738d71e4c906defa89982d270d54062b5d170cc9f887693cf",
+      "bytes": 22697
+    },
+    {
+      "filename": "phase2_report.pdf",
+      "sha256": "e1d0c234a664a8e784b209cc85a4a5192615469f89feee9506634d6caf27faac",
+      "bytes": 115488
+    },
+    {
+      "filename": "phase2_final_2026-10-30.md",
+      "sha256": "def26ce39aef658b59c2ccbb8222d3a07fcd8c901134810f327c683f718d0739",
+      "bytes": 20540
+    },
+    {
+      "filename": "phase2_final_2026-10-30.json",
+      "sha256": "a73c22547991570f1452b5af361b3df2bbd6f84990c7a7e8cc9dcbc550db355b",
+      "bytes": 331295
+    },
+    {
+      "filename": "master-runs.csv",
+      "sha256": "6e627cd12ca18b2e8659767b0078dfdc09e930e9796e1c8a17804ed3625254d2",
+      "bytes": 356640
+    },
+    {
+      "filename": "predictions-index.csv",
+      "sha256": "3108e8fb3f5255810fbc44c0e6aa0a3356a58d875ab91e995b98bb74ca1c5e12",
+      "bytes": 146293
+    },
+    {
+      "filename": "results-summary.csv",
+      "sha256": "8ce45671ab6e52ab9e59afef8e0af4293236b9fec92305e82b5d43d833ac092a",
+      "bytes": 34608
+    },
+    {
+      "filename": "version-ledger.json",
+      "sha256": "4ad775cc0b6b7a54b066e7388e59ed29030df258c08f61a865749518158ed8e2",
+      "bytes": 14524
+    }
+  ],
+  "github_and_cluster_filtered_report_bytes_identical": true,
+  "current_phase2_runs": 198,
+  "gpu_runs": 168,
+  "cpu_runs": 30,
+  "provider_counts": {
+    "gpu": 168,
+    "lightgbm": 30
+  },
+  "main_plan_complete": 192,
+  "main_plan_total": 210,
+  "additional_controls": 6,
+  "unintegrated_runs": 18,
+  "current_training_profile_gpu_hours": 45.79192988726172,
+  "aggregation_check": {
+    "runs": 198,
+    "groups": 26,
+    "checked_values": 468,
+    "errors": [],
+    "github_omitted_groups": [
+      [
+        "expt_is_metal",
+        "LightGBM"
+      ],
+      [
+        "expt_is_metal",
+        "Roost"
+      ],
+      [
+        "glass",
+        "LightGBM"
+      ],
+      [
+        "glass",
+        "Roost"
+      ]
+    ]
+  },
+  "prediction_check": {
+    "scope": "read-only current prediction hashes, order/labels, probabilities, test-cal ID disjointness, independent accuracy/AUROC/two-class Brier recomputation",
+    "runs": 198,
+    "files": 396,
+    "test_rows": 229863,
+    "cal_rows": 60219,
+    "metric_values_checked": 1188,
+    "errors": [],
+    "not_checked": [
+      "model tensor replay",
+      "temperature refitting",
+      "near-duplicate structure detection",
+      "all source dataset hashes",
+      "NLL/ECE/AURC recomputation"
+    ]
+  },
+  "input_audit": {
+    "source": "delivery snapshot configs plus repository and cluster experiment implementations",
+    "pure_compact_runs": 18,
+    "f1_compact_text_runs": 18,
+    "f2_compact_text_runs": 6,
+    "gnn_runs": 6,
+    "text_max_tokens": 512,
+    "compact_fields": [
+      "element fractions",
+      "lattice lengths",
+      "lattice angles",
+      "volume per atom",
+      "density"
+    ],
+    "compact_contains_per_atom_coordinates": false,
+    "coordinates_mode_adds": "atomic number and wrapped fractional coordinates for all atoms",
+    "graph_encoder": "cgtnet_r",
+    "graph_builder": "periodic",
+    "cutoff_angstrom": 6.0,
+    "hidden_dim": 128,
+    "num_layers": 4,
+    "num_heads": 4,
+    "num_radial": 32,
+    "implementation_hashes": {
+      "src/matdecision/data/representations.py": "e811e611649761bc3704737b82de1db36693197bba118d67eb3de3854d25f8ad",
+      "src/matdecision/data/graphs.py": "7852395ca9f283b4fc9b61c96fdbc5e1aadc1ed8eec286a54751a6df4eb6155b"
+    }
+  },
+  "existing_limitations": {
+    "cross_hardware_strict_matches": 27,
+    "cross_hardware_checked": 108,
+    "cross_hardware_decisions_agree": 857,
+    "cross_hardware_decisions_checked": 864,
+    "calibration_nll_improved_runs": 166,
+    "calibration_ece_improved_runs": 161,
+    "full_model_replay_performed_this_review": false,
+    "full_structure_deduplication_performed_this_review": false
+  },
+  "paper": {
+    "title": "Less can be more for predicting properties with large language models",
+    "doi": "10.1038/s43588-026-01045-2",
+    "publication_date": "2026-10-12",
+    "journal": "Nature Computational Science",
+    "volume": 6,
+    "pages": "1124-1132",
+    "local_pdf_filename": "s43588-026-01045-2.pdf",
+    "pdf_sha256": "bde766cfdf15599f55a9d7a81fedc3b21673da49b6425e09952da57d735172bf",
+    "pdf_pages_read": 10,
+    "supplementary_material_read": false
+  },
+  "new_experiments_started": false,
+  "published_summary": {
+    "filename": "phase2-current-summary.csv",
+    "sha256": "bd7827c16b1ee6df2a4e2086504bed769bb985951868e53a600a1ed71da57f82",
+    "rows": 26,
+    "line_endings": "LF",
+    "note": "review-derived full current summary; not a byte-for-byte copy of a remote source file"
+  },
+  "publication_sync": {
+    "main_after_pr3_merge": "70b2d2e5501f098bd507d0596680d504ae5a5a6d",
+    "merged_pull_request": "https://github.com/AI4QC/matdicision/pull/3",
+    "report_model_task_groups": 22,
+    "report_sha256": {
+      "phase2_performance.csv": "ce91aeb59f188a4738d71e4c906defa89982d270d54062b5d170cc9f887693cf",
+      "phase2_report.pdf": "e1d0c234a664a8e784b209cc85a4a5192615469f89feee9506634d6caf27faac"
+    },
+    "matches_previously_audited_branch": true,
+    "note": "Earlier refs and branch_ahead_main describe the initial review snapshot; main now includes the GNN report branch."
+  }
+}

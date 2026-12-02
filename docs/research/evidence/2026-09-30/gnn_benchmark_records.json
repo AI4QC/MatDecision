@@ -1,0 +1,1730 @@
+{
+  "accessed": "2026-09-30",
+  "matbench": {
+    "repository_commit": "936176db18ca4cd7b38cbd957c017a5bac770c6b",
+    "scope": "Individual task leaderboards including specialized algorithms",
+    "tasks": [
+      {
+        "task": "matbench_dielectric",
+        "metric": "MAE",
+        "n_samples": 4764,
+        "source_url": "https://github.com/materialsproject/matbench/blob/936176db18ca4cd7b38cbd957c017a5bac770c6b/docs_src/Leaderboards%20Per-Task/matbench_v0.1_matbench_dielectric.md",
+        "source_sha256": "fca4573ad6408e26738a185d920098193a1e561f58cc1db8c26677d4d13bbd44",
+        "best": {
+          "model": "MODNet (v0.1.12)",
+          "mean": 0.2711,
+          "std": 0.0714,
+          "mean_display": "0.2711",
+          "std_display": "0.0714"
+        },
+        "submissions": [
+          {
+            "model": "MODNet (v0.1.12)",
+            "mean": 0.2711,
+            "std": 0.0714,
+            "mean_display": "0.2711",
+            "std_display": "0.0714"
+          },
+          {
+            "model": "MODNet (v0.1.10)",
+            "mean": 0.297,
+            "std": 0.072,
+            "mean_display": "0.2970",
+            "std_display": "0.0720"
+          },
+          {
+            "model": "coGN",
+            "mean": 0.3088,
+            "std": 0.0859,
+            "mean_display": "0.3088",
+            "std_display": "0.0859"
+          },
+          {
+            "model": "coNGN",
+            "mean": 0.3142,
+            "std": 0.074,
+            "mean_display": "0.3142",
+            "std_display": "0.0740"
+          },
+          {
+            "model": "AMMExpress v2020",
+            "mean": 0.315,
+            "std": 0.0672,
+            "mean_display": "0.3150",
+            "std_display": "0.0672"
+          },
+          {
+            "model": "Finder_v1.2 structure-based version",
+            "mean": 0.3197,
+            "std": 0.0717,
+            "mean_display": "0.3197",
+            "std_display": "0.0717"
+          },
+          {
+            "model": "Finder_v1.2 composition-only version",
+            "mean": 0.3204,
+            "std": 0.0811,
+            "mean_display": "0.3204",
+            "std_display": "0.0811"
+          },
+          {
+            "model": "CrabNet",
+            "mean": 0.3234,
+            "std": 0.0714,
+            "mean_display": "0.3234",
+            "std_display": "0.0714"
+          },
+          {
+            "model": "SchNet (kgcnn v2.1.0)",
+            "mean": 0.3277,
+            "std": 0.0829,
+            "mean_display": "0.3277",
+            "std_display": "0.0829"
+          },
+          {
+            "model": "DeeperGATGNN",
+            "mean": 0.3355,
+            "std": 0.0839,
+            "mean_display": "0.3355",
+            "std_display": "0.0839"
+          },
+          {
+            "model": "MegNet (kgcnn v2.1.0)",
+            "mean": 0.3391,
+            "std": 0.0745,
+            "mean_display": "0.3391",
+            "std_display": "0.0745"
+          },
+          {
+            "model": "DimeNet++ (kgcnn v2.1.0)",
+            "mean": 0.34,
+            "std": 0.057,
+            "mean_display": "0.3400",
+            "std_display": "0.0570"
+          },
+          {
+            "model": "ALIGNN",
+            "mean": 0.3449,
+            "std": 0.0871,
+            "mean_display": "0.3449",
+            "std_display": "0.0871"
+          },
+          {
+            "model": "RF-SCM/Magpie",
+            "mean": 0.4196,
+            "std": 0.075,
+            "mean_display": "0.4196",
+            "std_display": "0.0750"
+          },
+          {
+            "model": "CGCNN v2019",
+            "mean": 0.5988,
+            "std": 0.0833,
+            "mean_display": "0.5988",
+            "std_display": "0.0833"
+          },
+          {
+            "model": "Dummy",
+            "mean": 0.8088,
+            "std": 0.0718,
+            "mean_display": "0.8088",
+            "std_display": "0.0718"
+          }
+        ]
+      },
+      {
+        "task": "matbench_expt_gap",
+        "metric": "MAE",
+        "n_samples": 4604,
+        "source_url": "https://github.com/materialsproject/matbench/blob/936176db18ca4cd7b38cbd957c017a5bac770c6b/docs_src/Leaderboards%20Per-Task/matbench_v0.1_matbench_expt_gap.md",
+        "source_sha256": "d6e37144eff63214ea7aed51322856ca23a2016fffeb0934f9ce109618a9c9ad",
+        "best": {
+          "model": "Darwin",
+          "mean": 0.2865,
+          "std": 0.0083,
+          "mean_display": "0.2865",
+          "std_display": "0.0083"
+        },
+        "submissions": [
+          {
+            "model": "Darwin",
+            "mean": 0.2865,
+            "std": 0.0083,
+            "mean_display": "0.2865",
+            "std_display": "0.0083"
+          },
+          {
+            "model": "Ax/SAASBO CrabNet v1.2.7",
+            "mean": 0.331,
+            "std": 0.0071,
+            "mean_display": "0.3310",
+            "std_display": "0.0071"
+          },
+          {
+            "model": "MODNet (v0.1.12)",
+            "mean": 0.3327,
+            "std": 0.0239,
+            "mean_display": "0.3327",
+            "std_display": "0.0239"
+          },
+          {
+            "model": "CrabNet",
+            "mean": 0.3463,
+            "std": 0.0088,
+            "mean_display": "0.3463",
+            "std_display": "0.0088"
+          },
+          {
+            "model": "MODNet (v0.1.10)",
+            "mean": 0.347,
+            "std": 0.0222,
+            "mean_display": "0.3470",
+            "std_display": "0.0222"
+          },
+          {
+            "model": "Ax+CrabNet v1.2.1",
+            "mean": 0.3566,
+            "std": 0.0248,
+            "mean_display": "0.3566",
+            "std_display": "0.0248"
+          },
+          {
+            "model": "Ax(10/90)+CrabNet v1.2.7",
+            "mean": 0.3632,
+            "std": 0.0196,
+            "mean_display": "0.3632",
+            "std_display": "0.0196"
+          },
+          {
+            "model": "CrabNet v1.2.1",
+            "mean": 0.3757,
+            "std": 0.0207,
+            "mean_display": "0.3757",
+            "std_display": "0.0207"
+          },
+          {
+            "model": "AMMExpress v2020",
+            "mean": 0.4161,
+            "std": 0.0194,
+            "mean_display": "0.4161",
+            "std_display": "0.0194"
+          },
+          {
+            "model": "RF-SCM/Magpie",
+            "mean": 0.4461,
+            "std": 0.0177,
+            "mean_display": "0.4461",
+            "std_display": "0.0177"
+          },
+          {
+            "model": "gptchem",
+            "mean": 0.4544,
+            "std": 0.0123,
+            "mean_display": "0.4544",
+            "std_display": "0.0123"
+          },
+          {
+            "model": "Dummy",
+            "mean": 1.1435,
+            "std": 0.031,
+            "mean_display": "1.1435",
+            "std_display": "0.0310"
+          }
+        ]
+      },
+      {
+        "task": "matbench_expt_is_metal",
+        "metric": "ROC-AUC",
+        "n_samples": 4921,
+        "source_url": "https://github.com/materialsproject/matbench/blob/936176db18ca4cd7b38cbd957c017a5bac770c6b/docs_src/Leaderboards%20Per-Task/matbench_v0.1_matbench_expt_is_metal.md",
+        "source_sha256": "6301791b9c8e1bc54b972ef779b8824a968891fa0babb523b499191213699c47",
+        "best": {
+          "model": "Darwin",
+          "mean": 0.9598,
+          "std": 0.0041,
+          "mean_display": "0.9598",
+          "std_display": "0.0041"
+        },
+        "submissions": [
+          {
+            "model": "Darwin",
+            "mean": 0.9598,
+            "std": 0.0041,
+            "mean_display": "0.9598",
+            "std_display": "0.0041"
+          },
+          {
+            "model": "AMMExpress v2020",
+            "mean": 0.9209,
+            "std": 0.0028,
+            "mean_display": "0.9209",
+            "std_display": "0.0028"
+          },
+          {
+            "model": "RF-SCM/Magpie",
+            "mean": 0.9167,
+            "std": 0.0064,
+            "mean_display": "0.9167",
+            "std_display": "0.0064"
+          },
+          {
+            "model": "MODNet (v0.1.12)",
+            "mean": 0.9161,
+            "std": 0.0072,
+            "mean_display": "0.9161",
+            "std_display": "0.0072"
+          },
+          {
+            "model": "MODNet (v0.1.10)",
+            "mean": 0.9161,
+            "std": 0.0072,
+            "mean_display": "0.9161",
+            "std_display": "0.0072"
+          },
+          {
+            "model": "gptchem",
+            "mean": 0.8965,
+            "std": 0.006,
+            "mean_display": "0.8965",
+            "std_display": "0.0060"
+          },
+          {
+            "model": "Dummy",
+            "mean": 0.4924,
+            "std": 0.0128,
+            "mean_display": "0.4924",
+            "std_display": "0.0128"
+          }
+        ]
+      },
+      {
+        "task": "matbench_glass",
+        "metric": "ROC-AUC",
+        "n_samples": 5680,
+        "source_url": "https://github.com/materialsproject/matbench/blob/936176db18ca4cd7b38cbd957c017a5bac770c6b/docs_src/Leaderboards%20Per-Task/matbench_v0.1_matbench_glass.md",
+        "source_sha256": "e43b74f39e9083ad79b1bcb7d03fe09e227db736eebb59639586c37e83d1a29b",
+        "best": {
+          "model": "MODNet (v0.1.12)",
+          "mean": 0.9603,
+          "std": 0.0075,
+          "mean_display": "0.9603",
+          "std_display": "0.0075"
+        },
+        "submissions": [
+          {
+            "model": "MODNet (v0.1.12)",
+            "mean": 0.9603,
+            "std": 0.0075,
+            "mean_display": "0.9603",
+            "std_display": "0.0075"
+          },
+          {
+            "model": "AMMExpress v2020",
+            "mean": 0.8607,
+            "std": 0.0199,
+            "mean_display": "0.8607",
+            "std_display": "0.0199"
+          },
+          {
+            "model": "RF-SCM/Magpie",
+            "mean": 0.8587,
+            "std": 0.0158,
+            "mean_display": "0.8587",
+            "std_display": "0.0158"
+          },
+          {
+            "model": "MODNet (v0.1.10)",
+            "mean": 0.8107,
+            "std": 0.0212,
+            "mean_display": "0.8107",
+            "std_display": "0.0212"
+          },
+          {
+            "model": "gptchem",
+            "mean": 0.7762,
+            "std": 0.0122,
+            "mean_display": "0.7762",
+            "std_display": "0.0122"
+          },
+          {
+            "model": "Darwin",
+            "mean": 0.7668,
+            "std": 0.0133,
+            "mean_display": "0.7668",
+            "std_display": "0.0133"
+          },
+          {
+            "model": "Dummy",
+            "mean": 0.5005,
+            "std": 0.0178,
+            "mean_display": "0.5005",
+            "std_display": "0.0178"
+          }
+        ]
+      },
+      {
+        "task": "matbench_jdft2d",
+        "metric": "MAE",
+        "n_samples": 636,
+        "source_url": "https://github.com/materialsproject/matbench/blob/936176db18ca4cd7b38cbd957c017a5bac770c6b/docs_src/Leaderboards%20Per-Task/matbench_v0.1_matbench_jdft2d.md",
+        "source_sha256": "e1a9cb09f035cb060dac9b8a743861cd16e115d12fc62586398a46142614f453",
+        "best": {
+          "model": "MODNet (v0.1.12)",
+          "mean": 33.1918,
+          "std": 7.3428,
+          "mean_display": "33.1918",
+          "std_display": "7.3428"
+        },
+        "submissions": [
+          {
+            "model": "MODNet (v0.1.12)",
+            "mean": 33.1918,
+            "std": 7.3428,
+            "mean_display": "33.1918",
+            "std_display": "7.3428"
+          },
+          {
+            "model": "MODNet (v0.1.10)",
+            "mean": 34.5368,
+            "std": 9.4959,
+            "mean_display": "34.5368",
+            "std_display": "9.4959"
+          },
+          {
+            "model": "coNGN",
+            "mean": 36.1698,
+            "std": 11.5972,
+            "mean_display": "36.1698",
+            "std_display": "11.5972"
+          },
+          {
+            "model": "coGN",
+            "mean": 37.1652,
+            "std": 13.6825,
+            "mean_display": "37.1652",
+            "std_display": "13.6825"
+          },
+          {
+            "model": "AMMExpress v2020",
+            "mean": 39.8497,
+            "std": 9.8835,
+            "mean_display": "39.8497",
+            "std_display": "9.8835"
+          },
+          {
+            "model": "SchNet (kgcnn v2.1.0)",
+            "mean": 42.6637,
+            "std": 13.7201,
+            "mean_display": "42.6637",
+            "std_display": "13.7201"
+          },
+          {
+            "model": "ALIGNN",
+            "mean": 43.4244,
+            "std": 8.9491,
+            "mean_display": "43.4244",
+            "std_display": "8.9491"
+          },
+          {
+            "model": "DeeperGATGNN",
+            "mean": 45.4611,
+            "std": 11.6819,
+            "mean_display": "45.4611",
+            "std_display": "11.6819"
+          },
+          {
+            "model": "CrabNet",
+            "mean": 45.6104,
+            "std": 12.2491,
+            "mean_display": "45.6104",
+            "std_display": "12.2491"
+          },
+          {
+            "model": "Finder_v1.2 structure-based version",
+            "mean": 46.1339,
+            "std": 11.4644,
+            "mean_display": "46.1339",
+            "std_display": "11.4644"
+          },
+          {
+            "model": "Finder_v1.2 composition-only version",
+            "mean": 47.9614,
+            "std": 11.668,
+            "mean_display": "47.9614",
+            "std_display": "11.6680"
+          },
+          {
+            "model": "DimeNet++ (kgcnn v2.1.0)",
+            "mean": 49.0243,
+            "std": 11.9027,
+            "mean_display": "49.0243",
+            "std_display": "11.9027"
+          },
+          {
+            "model": "CGCNN v2019",
+            "mean": 49.244,
+            "std": 11.5865,
+            "mean_display": "49.2440",
+            "std_display": "11.5865"
+          },
+          {
+            "model": "RF-SCM/Magpie",
+            "mean": 50.044,
+            "std": 8.6271,
+            "mean_display": "50.0440",
+            "std_display": "8.6271"
+          },
+          {
+            "model": "MegNet (kgcnn v2.1.0)",
+            "mean": 54.1719,
+            "std": 11.4299,
+            "mean_display": "54.1719",
+            "std_display": "11.4299"
+          },
+          {
+            "model": "Dummy",
+            "mean": 67.2851,
+            "std": 10.1832,
+            "mean_display": "67.2851",
+            "std_display": "10.1832"
+          }
+        ]
+      },
+      {
+        "task": "matbench_log_gvrh",
+        "metric": "MAE",
+        "n_samples": 10987,
+        "source_url": "https://github.com/materialsproject/matbench/blob/936176db18ca4cd7b38cbd957c017a5bac770c6b/docs_src/Leaderboards%20Per-Task/matbench_v0.1_matbench_log_gvrh.md",
+        "source_sha256": "f9005264ee4ca087b5d0032ebaef41ab3d774a622a336d03ecde9e74509e38b2",
+        "best": {
+          "model": "coNGN",
+          "mean": 0.067,
+          "std": 0.0006,
+          "mean_display": "0.0670",
+          "std_display": "0.0006"
+        },
+        "submissions": [
+          {
+            "model": "coNGN",
+            "mean": 0.067,
+            "std": 0.0006,
+            "mean_display": "0.0670",
+            "std_display": "0.0006"
+          },
+          {
+            "model": "coGN",
+            "mean": 0.0689,
+            "std": 0.0009,
+            "mean_display": "0.0689",
+            "std_display": "0.0009"
+          },
+          {
+            "model": "ALIGNN",
+            "mean": 0.0715,
+            "std": 0.0006,
+            "mean_display": "0.0715",
+            "std_display": "0.0006"
+          },
+          {
+            "model": "MODNet (v0.1.12)",
+            "mean": 0.0731,
+            "std": 0.0007,
+            "mean_display": "0.0731",
+            "std_display": "0.0007"
+          },
+          {
+            "model": "MODNet (v0.1.10)",
+            "mean": 0.0731,
+            "std": 0.0007,
+            "mean_display": "0.0731",
+            "std_display": "0.0007"
+          },
+          {
+            "model": "DimeNet++ (kgcnn v2.1.0)",
+            "mean": 0.0792,
+            "std": 0.0011,
+            "mean_display": "0.0792",
+            "std_display": "0.0011"
+          },
+          {
+            "model": "SchNet (kgcnn v2.1.0)",
+            "mean": 0.0796,
+            "std": 0.0022,
+            "mean_display": "0.0796",
+            "std_display": "0.0022"
+          },
+          {
+            "model": "MegNet (kgcnn v2.1.0)",
+            "mean": 0.0871,
+            "std": 0.0013,
+            "mean_display": "0.0871",
+            "std_display": "0.0013"
+          },
+          {
+            "model": "AMMExpress v2020",
+            "mean": 0.0874,
+            "std": 0.002,
+            "mean_display": "0.0874",
+            "std_display": "0.0020"
+          },
+          {
+            "model": "CGCNN v2019",
+            "mean": 0.0895,
+            "std": 0.0016,
+            "mean_display": "0.0895",
+            "std_display": "0.0016"
+          },
+          {
+            "model": "DeeperGATGNN",
+            "mean": 0.0903,
+            "std": 0.0025,
+            "mean_display": "0.0903",
+            "std_display": "0.0025"
+          },
+          {
+            "model": "Finder_v1.2 structure-based version",
+            "mean": 0.091,
+            "std": 0.0018,
+            "mean_display": "0.0910",
+            "std_display": "0.0018"
+          },
+          {
+            "model": "Finder_v1.2 composition-only version",
+            "mean": 0.0996,
+            "std": 0.0018,
+            "mean_display": "0.0996",
+            "std_display": "0.0018"
+          },
+          {
+            "model": "CrabNet",
+            "mean": 0.1014,
+            "std": 0.0017,
+            "mean_display": "0.1014",
+            "std_display": "0.0017"
+          },
+          {
+            "model": "RF-SCM/Magpie",
+            "mean": 0.104,
+            "std": 0.0016,
+            "mean_display": "0.1040",
+            "std_display": "0.0016"
+          },
+          {
+            "model": "Dummy",
+            "mean": 0.2931,
+            "std": 0.0031,
+            "mean_display": "0.2931",
+            "std_display": "0.0031"
+          }
+        ]
+      },
+      {
+        "task": "matbench_log_kvrh",
+        "metric": "MAE",
+        "n_samples": 10987,
+        "source_url": "https://github.com/materialsproject/matbench/blob/936176db18ca4cd7b38cbd957c017a5bac770c6b/docs_src/Leaderboards%20Per-Task/matbench_v0.1_matbench_log_kvrh.md",
+        "source_sha256": "37854451a996e070a22c543e547d74b143d65e7aaef340f7d8d36c2405fc5bc4",
+        "best": {
+          "model": "coNGN",
+          "mean": 0.0491,
+          "std": 0.0026,
+          "mean_display": "0.0491",
+          "std_display": "0.0026"
+        },
+        "submissions": [
+          {
+            "model": "coNGN",
+            "mean": 0.0491,
+            "std": 0.0026,
+            "mean_display": "0.0491",
+            "std_display": "0.0026"
+          },
+          {
+            "model": "coGN",
+            "mean": 0.0535,
+            "std": 0.0028,
+            "mean_display": "0.0535",
+            "std_display": "0.0028"
+          },
+          {
+            "model": "MODNet (v0.1.12)",
+            "mean": 0.0548,
+            "std": 0.0025,
+            "mean_display": "0.0548",
+            "std_display": "0.0025"
+          },
+          {
+            "model": "MODNet (v0.1.10)",
+            "mean": 0.0548,
+            "std": 0.0025,
+            "mean_display": "0.0548",
+            "std_display": "0.0025"
+          },
+          {
+            "model": "ALIGNN",
+            "mean": 0.0568,
+            "std": 0.0028,
+            "mean_display": "0.0568",
+            "std_display": "0.0028"
+          },
+          {
+            "model": "DimeNet++ (kgcnn v2.1.0)",
+            "mean": 0.0572,
+            "std": 0.0032,
+            "mean_display": "0.0572",
+            "std_display": "0.0032"
+          },
+          {
+            "model": "SchNet (kgcnn v2.1.0)",
+            "mean": 0.059,
+            "std": 0.0022,
+            "mean_display": "0.0590",
+            "std_display": "0.0022"
+          },
+          {
+            "model": "AMMExpress v2020",
+            "mean": 0.0647,
+            "std": 0.0015,
+            "mean_display": "0.0647",
+            "std_display": "0.0015"
+          },
+          {
+            "model": "MegNet (kgcnn v2.1.0)",
+            "mean": 0.0668,
+            "std": 0.0034,
+            "mean_display": "0.0668",
+            "std_display": "0.0034"
+          },
+          {
+            "model": "Finder_v1.2 structure-based version",
+            "mean": 0.0693,
+            "std": 0.0035,
+            "mean_display": "0.0693",
+            "std_display": "0.0035"
+          },
+          {
+            "model": "DeeperGATGNN",
+            "mean": 0.0698,
+            "std": 0.003,
+            "mean_display": "0.0698",
+            "std_display": "0.0030"
+          },
+          {
+            "model": "CGCNN v2019",
+            "mean": 0.0712,
+            "std": 0.0028,
+            "mean_display": "0.0712",
+            "std_display": "0.0028"
+          },
+          {
+            "model": "CrabNet",
+            "mean": 0.0758,
+            "std": 0.0034,
+            "mean_display": "0.0758",
+            "std_display": "0.0034"
+          },
+          {
+            "model": "Finder_v1.2 composition-only version",
+            "mean": 0.0764,
+            "std": 0.0025,
+            "mean_display": "0.0764",
+            "std_display": "0.0025"
+          },
+          {
+            "model": "RF-SCM/Magpie",
+            "mean": 0.082,
+            "std": 0.0027,
+            "mean_display": "0.0820",
+            "std_display": "0.0027"
+          },
+          {
+            "model": "Dummy",
+            "mean": 0.2897,
+            "std": 0.0043,
+            "mean_display": "0.2897",
+            "std_display": "0.0043"
+          }
+        ]
+      },
+      {
+        "task": "matbench_mp_e_form",
+        "metric": "MAE",
+        "n_samples": 132752,
+        "source_url": "https://github.com/materialsproject/matbench/blob/936176db18ca4cd7b38cbd957c017a5bac770c6b/docs_src/Leaderboards%20Per-Task/matbench_v0.1_matbench_mp_e_form.md",
+        "source_sha256": "f7c4c9f367220d6d07d81d5597d71e2eda9327634cfe25b92e42644b299c3777",
+        "best": {
+          "model": "coGN",
+          "mean": 0.017,
+          "std": 0.0003,
+          "mean_display": "0.0170",
+          "std_display": "0.0003"
+        },
+        "submissions": [
+          {
+            "model": "coGN",
+            "mean": 0.017,
+            "std": 0.0003,
+            "mean_display": "0.0170",
+            "std_display": "0.0003"
+          },
+          {
+            "model": "coNGN",
+            "mean": 0.0178,
+            "std": 0.0004,
+            "mean_display": "0.0178",
+            "std_display": "0.0004"
+          },
+          {
+            "model": "ALIGNN",
+            "mean": 0.0215,
+            "std": 0.0005,
+            "mean_display": "0.0215",
+            "std_display": "0.0005"
+          },
+          {
+            "model": "SchNet (kgcnn v2.1.0)",
+            "mean": 0.0218,
+            "std": 0.0004,
+            "mean_display": "0.0218",
+            "std_display": "0.0004"
+          },
+          {
+            "model": "DimeNet++ (kgcnn v2.1.0)",
+            "mean": 0.0235,
+            "std": 0.0004,
+            "mean_display": "0.0235",
+            "std_display": "0.0004"
+          },
+          {
+            "model": "GN-OA v1",
+            "mean": 0.0248,
+            "std": 0.0002,
+            "mean_display": "0.0248",
+            "std_display": "0.0002"
+          },
+          {
+            "model": "MegNet (kgcnn v2.1.0)",
+            "mean": 0.0252,
+            "std": 0.0003,
+            "mean_display": "0.0252",
+            "std_display": "0.0003"
+          },
+          {
+            "model": "CGCNN v2019",
+            "mean": 0.0337,
+            "std": 0.0006,
+            "mean_display": "0.0337",
+            "std_display": "0.0006"
+          },
+          {
+            "model": "DeeperGATGNN",
+            "mean": 0.034,
+            "std": 0.0023,
+            "mean_display": "0.0340",
+            "std_display": "0.0023"
+          },
+          {
+            "model": "Finder_v1.2 structure-based version",
+            "mean": 0.0343,
+            "std": 0.0012,
+            "mean_display": "0.0343",
+            "std_display": "0.0012"
+          },
+          {
+            "model": "MODNet (v0.1.10)",
+            "mean": 0.0448,
+            "std": 0.0039,
+            "mean_display": "0.0448",
+            "std_display": "0.0039"
+          },
+          {
+            "model": "MODNet (v0.1.12)",
+            "mean": 0.0448,
+            "std": 0.0039,
+            "mean_display": "0.0448",
+            "std_display": "0.0039"
+          },
+          {
+            "model": "Finder_v1.2 composition-only version",
+            "mean": 0.0839,
+            "std": 0.0011,
+            "mean_display": "0.0839",
+            "std_display": "0.0011"
+          },
+          {
+            "model": "CrabNet",
+            "mean": 0.0862,
+            "std": 0.001,
+            "mean_display": "0.0862",
+            "std_display": "0.0010"
+          },
+          {
+            "model": "RF-SCM/Magpie",
+            "mean": 0.1165,
+            "std": 0.0008,
+            "mean_display": "0.1165",
+            "std_display": "0.0008"
+          },
+          {
+            "model": "AMMExpress v2020",
+            "mean": 0.1726,
+            "std": 0.027,
+            "mean_display": "0.1726",
+            "std_display": "0.0270"
+          },
+          {
+            "model": "Lattice-XGBoost",
+            "mean": 0.7515,
+            "std": 0.0042,
+            "mean_display": "0.7515",
+            "std_display": "0.0042"
+          },
+          {
+            "model": "Dummy",
+            "mean": 1.0059,
+            "std": 0.003,
+            "mean_display": "1.0059",
+            "std_display": "0.0030"
+          }
+        ]
+      },
+      {
+        "task": "matbench_mp_gap",
+        "metric": "MAE",
+        "n_samples": 106113,
+        "source_url": "https://github.com/materialsproject/matbench/blob/936176db18ca4cd7b38cbd957c017a5bac770c6b/docs_src/Leaderboards%20Per-Task/matbench_v0.1_matbench_mp_gap.md",
+        "source_sha256": "0b2022a955c225b3cdf38a78a9d0e03f53d8fc6740738d3840773775790c6cc2",
+        "best": {
+          "model": "coGN",
+          "mean": 0.1559,
+          "std": 0.0017,
+          "mean_display": "0.1559",
+          "std_display": "0.0017"
+        },
+        "submissions": [
+          {
+            "model": "coGN",
+            "mean": 0.1559,
+            "std": 0.0017,
+            "mean_display": "0.1559",
+            "std_display": "0.0017"
+          },
+          {
+            "model": "DeeperGATGNN",
+            "mean": 0.1694,
+            "std": 0.0047,
+            "mean_display": "0.1694",
+            "std_display": "0.0047"
+          },
+          {
+            "model": "coNGN",
+            "mean": 0.1697,
+            "std": 0.0035,
+            "mean_display": "0.1697",
+            "std_display": "0.0035"
+          },
+          {
+            "model": "ALIGNN",
+            "mean": 0.1861,
+            "std": 0.003,
+            "mean_display": "0.1861",
+            "std_display": "0.0030"
+          },
+          {
+            "model": "MegNet (kgcnn v2.1.0)",
+            "mean": 0.1934,
+            "std": 0.0087,
+            "mean_display": "0.1934",
+            "std_display": "0.0087"
+          },
+          {
+            "model": "DimeNet++ (kgcnn v2.1.0)",
+            "mean": 0.1993,
+            "std": 0.0058,
+            "mean_display": "0.1993",
+            "std_display": "0.0058"
+          },
+          {
+            "model": "Finder_v1.2 structure-based version",
+            "mean": 0.2193,
+            "std": 0.0012,
+            "mean_display": "0.2193",
+            "std_display": "0.0012"
+          },
+          {
+            "model": "MODNet (v0.1.12)",
+            "mean": 0.2199,
+            "std": 0.0059,
+            "mean_display": "0.2199",
+            "std_display": "0.0059"
+          },
+          {
+            "model": "MODNet (v0.1.10)",
+            "mean": 0.2199,
+            "std": 0.0059,
+            "mean_display": "0.2199",
+            "std_display": "0.0059"
+          },
+          {
+            "model": "Finder_v1.2 composition-only version",
+            "mean": 0.2308,
+            "std": 0.0029,
+            "mean_display": "0.2308",
+            "std_display": "0.0029"
+          },
+          {
+            "model": "SchNet (kgcnn v2.1.0)",
+            "mean": 0.2352,
+            "std": 0.0034,
+            "mean_display": "0.2352",
+            "std_display": "0.0034"
+          },
+          {
+            "model": "CrabNet",
+            "mean": 0.2655,
+            "std": 0.0029,
+            "mean_display": "0.2655",
+            "std_display": "0.0029"
+          },
+          {
+            "model": "AMMExpress v2020",
+            "mean": 0.2824,
+            "std": 0.0061,
+            "mean_display": "0.2824",
+            "std_display": "0.0061"
+          },
+          {
+            "model": "CGCNN v2019",
+            "mean": 0.2972,
+            "std": 0.0035,
+            "mean_display": "0.2972",
+            "std_display": "0.0035"
+          },
+          {
+            "model": "RF-SCM/Magpie",
+            "mean": 0.3452,
+            "std": 0.0033,
+            "mean_display": "0.3452",
+            "std_display": "0.0033"
+          },
+          {
+            "model": "Dummy",
+            "mean": 1.3272,
+            "std": 0.006,
+            "mean_display": "1.3272",
+            "std_display": "0.0060"
+          }
+        ]
+      },
+      {
+        "task": "matbench_mp_is_metal",
+        "metric": "ROC-AUC",
+        "n_samples": 106113,
+        "source_url": "https://github.com/materialsproject/matbench/blob/936176db18ca4cd7b38cbd957c017a5bac770c6b/docs_src/Leaderboards%20Per-Task/matbench_v0.1_matbench_mp_is_metal.md",
+        "source_sha256": "d44de3fbc4ea8c22fbcc34e1e5c335f5e5ae8722d3ea001503b0b4622958d0a3",
+        "best": {
+          "model": "CGCNN v2019",
+          "mean": 0.952,
+          "std": 0.0074,
+          "mean_display": "0.9520",
+          "std_display": "0.0074"
+        },
+        "submissions": [
+          {
+            "model": "CGCNN v2019",
+            "mean": 0.952,
+            "std": 0.0074,
+            "mean_display": "0.9520",
+            "std_display": "0.0074"
+          },
+          {
+            "model": "ALIGNN",
+            "mean": 0.9128,
+            "std": 0.0015,
+            "mean_display": "0.9128",
+            "std_display": "0.0015"
+          },
+          {
+            "model": "coGN",
+            "mean": 0.9124,
+            "std": 0.0023,
+            "mean_display": "0.9124",
+            "std_display": "0.0023"
+          },
+          {
+            "model": "AMMExpress v2020",
+            "mean": 0.9093,
+            "std": 0.0008,
+            "mean_display": "0.9093",
+            "std_display": "0.0008"
+          },
+          {
+            "model": "coNGN",
+            "mean": 0.9089,
+            "std": 0.0019,
+            "mean_display": "0.9089",
+            "std_display": "0.0019"
+          },
+          {
+            "model": "MODNet (v0.1.12)",
+            "mean": 0.9038,
+            "std": 0.0106,
+            "mean_display": "0.9038",
+            "std_display": "0.0106"
+          },
+          {
+            "model": "DimeNet++ (kgcnn v2.1.0)",
+            "mean": 0.9032,
+            "std": 0.0036,
+            "mean_display": "0.9032",
+            "std_display": "0.0036"
+          },
+          {
+            "model": "MegNet (kgcnn v2.1.0)",
+            "mean": 0.9021,
+            "std": 0.0018,
+            "mean_display": "0.9021",
+            "std_display": "0.0018"
+          },
+          {
+            "model": "RF-SCM/Magpie",
+            "mean": 0.8992,
+            "std": 0.0019,
+            "mean_display": "0.8992",
+            "std_display": "0.0019"
+          },
+          {
+            "model": "SchNet (kgcnn v2.1.0)",
+            "mean": 0.8907,
+            "std": 0.0018,
+            "mean_display": "0.8907",
+            "std_display": "0.0018"
+          },
+          {
+            "model": "Matformer",
+            "mean": 0.8117,
+            "std": 0.0455,
+            "mean_display": "0.8117",
+            "std_display": "0.0455"
+          },
+          {
+            "model": "MODNet (v0.1.10)",
+            "mean": 0.7805,
+            "std": 0.1406,
+            "mean_display": "0.7805",
+            "std_display": "0.1406"
+          },
+          {
+            "model": "Dummy",
+            "mean": 0.5012,
+            "std": 0.0043,
+            "mean_display": "0.5012",
+            "std_display": "0.0043"
+          }
+        ]
+      },
+      {
+        "task": "matbench_perovskites",
+        "metric": "MAE",
+        "n_samples": 18928,
+        "source_url": "https://github.com/materialsproject/matbench/blob/936176db18ca4cd7b38cbd957c017a5bac770c6b/docs_src/Leaderboards%20Per-Task/matbench_v0.1_matbench_perovskites.md",
+        "source_sha256": "24f3436e7ef4ace7ad57ef82608cae0386bbbb22bd8d3cc3b960d27e88929c65",
+        "best": {
+          "model": "coGN",
+          "mean": 0.0269,
+          "std": 0.0008,
+          "mean_display": "0.0269",
+          "std_display": "0.0008"
+        },
+        "submissions": [
+          {
+            "model": "coGN",
+            "mean": 0.0269,
+            "std": 0.0008,
+            "mean_display": "0.0269",
+            "std_display": "0.0008"
+          },
+          {
+            "model": "ALIGNN",
+            "mean": 0.0288,
+            "std": 0.0009,
+            "mean_display": "0.0288",
+            "std_display": "0.0009"
+          },
+          {
+            "model": "DeeperGATGNN",
+            "mean": 0.0288,
+            "std": 0.0011,
+            "mean_display": "0.0288",
+            "std_display": "0.0011"
+          },
+          {
+            "model": "coNGN",
+            "mean": 0.029,
+            "std": 0.0011,
+            "mean_display": "0.0290",
+            "std_display": "0.0011"
+          },
+          {
+            "model": "Finder_v1.2 structure-based version",
+            "mean": 0.032,
+            "std": 0.0012,
+            "mean_display": "0.0320",
+            "std_display": "0.0012"
+          },
+          {
+            "model": "SchNet (kgcnn v2.1.0)",
+            "mean": 0.0342,
+            "std": 0.0005,
+            "mean_display": "0.0342",
+            "std_display": "0.0005"
+          },
+          {
+            "model": "MegNet (kgcnn v2.1.0)",
+            "mean": 0.0352,
+            "std": 0.0016,
+            "mean_display": "0.0352",
+            "std_display": "0.0016"
+          },
+          {
+            "model": "DimeNet++ (kgcnn v2.1.0)",
+            "mean": 0.0376,
+            "std": 0.0011,
+            "mean_display": "0.0376",
+            "std_display": "0.0011"
+          },
+          {
+            "model": "CGCNN v2019",
+            "mean": 0.0452,
+            "std": 0.0007,
+            "mean_display": "0.0452",
+            "std_display": "0.0007"
+          },
+          {
+            "model": "MODNet (v0.1.12)",
+            "mean": 0.0908,
+            "std": 0.0028,
+            "mean_display": "0.0908",
+            "std_display": "0.0028"
+          },
+          {
+            "model": "MODNet (v0.1.10)",
+            "mean": 0.0908,
+            "std": 0.0028,
+            "mean_display": "0.0908",
+            "std_display": "0.0028"
+          },
+          {
+            "model": "AMMExpress v2020",
+            "mean": 0.2005,
+            "std": 0.0085,
+            "mean_display": "0.2005",
+            "std_display": "0.0085"
+          },
+          {
+            "model": "RF-SCM/Magpie",
+            "mean": 0.2355,
+            "std": 0.0034,
+            "mean_display": "0.2355",
+            "std_display": "0.0034"
+          },
+          {
+            "model": "CrabNet",
+            "mean": 0.4065,
+            "std": 0.0069,
+            "mean_display": "0.4065",
+            "std_display": "0.0069"
+          },
+          {
+            "model": "Dummy",
+            "mean": 0.566,
+            "std": 0.0048,
+            "mean_display": "0.5660",
+            "std_display": "0.0048"
+          },
+          {
+            "model": "Finder_v1.2 composition-only version",
+            "mean": 0.645,
+            "std": 0.0167,
+            "mean_display": "0.6450",
+            "std_display": "0.0167"
+          }
+        ]
+      },
+      {
+        "task": "matbench_phonons",
+        "metric": "MAE",
+        "n_samples": 1265,
+        "source_url": "https://github.com/materialsproject/matbench/blob/936176db18ca4cd7b38cbd957c017a5bac770c6b/docs_src/Leaderboards%20Per-Task/matbench_v0.1_matbench_phonons.md",
+        "source_sha256": "5577226b14173f49a3fc512ad7f09a95294f41ab2882b97082bd0218d014631a",
+        "best": {
+          "model": "MegNet (kgcnn v2.1.0)",
+          "mean": 28.7606,
+          "std": 2.5767,
+          "mean_display": "28.7606",
+          "std_display": "2.5767"
+        },
+        "submissions": [
+          {
+            "model": "MegNet (kgcnn v2.1.0)",
+            "mean": 28.7606,
+            "std": 2.5767,
+            "mean_display": "28.7606",
+            "std_display": "2.5767"
+          },
+          {
+            "model": "coNGN",
+            "mean": 28.8874,
+            "std": 3.284,
+            "mean_display": "28.8874",
+            "std_display": "3.2840"
+          },
+          {
+            "model": "ALIGNN",
+            "mean": 29.5385,
+            "std": 2.1148,
+            "mean_display": "29.5385",
+            "std_display": "2.1148"
+          },
+          {
+            "model": "coGN",
+            "mean": 29.7117,
+            "std": 1.9968,
+            "mean_display": "29.7117",
+            "std_display": "1.9968"
+          },
+          {
+            "model": "DeeperGATGNN",
+            "mean": 33.1211,
+            "std": 1.453,
+            "mean_display": "33.1211",
+            "std_display": "1.4530"
+          },
+          {
+            "model": "MODNet (v0.1.12)",
+            "mean": 34.2751,
+            "std": 2.0781,
+            "mean_display": "34.2751",
+            "std_display": "2.0781"
+          },
+          {
+            "model": "DimeNet++ (kgcnn v2.1.0)",
+            "mean": 37.4619,
+            "std": 2.1934,
+            "mean_display": "37.4619",
+            "std_display": "2.1934"
+          },
+          {
+            "model": "MODNet (v0.1.10)",
+            "mean": 38.7524,
+            "std": 1.7732,
+            "mean_display": "38.7524",
+            "std_display": "1.7732"
+          },
+          {
+            "model": "SchNet (kgcnn v2.1.0)",
+            "mean": 38.9636,
+            "std": 1.976,
+            "mean_display": "38.9636",
+            "std_display": "1.9760"
+          },
+          {
+            "model": "Finder_v1.2 composition-only version",
+            "mean": 46.5751,
+            "std": 3.7415,
+            "mean_display": "46.5751",
+            "std_display": "3.7415"
+          },
+          {
+            "model": "Finder_v1.2 structure-based version",
+            "mean": 50.7406,
+            "std": 5.4036,
+            "mean_display": "50.7406",
+            "std_display": "5.4036"
+          },
+          {
+            "model": "CrabNet",
+            "mean": 55.1114,
+            "std": 5.7317,
+            "mean_display": "55.1114",
+            "std_display": "5.7317"
+          },
+          {
+            "model": "AMMExpress v2020",
+            "mean": 56.1706,
+            "std": 6.7981,
+            "mean_display": "56.1706",
+            "std_display": "6.7981"
+          },
+          {
+            "model": "CGCNN v2019",
+            "mean": 57.7635,
+            "std": 12.3109,
+            "mean_display": "57.7635",
+            "std_display": "12.3109"
+          },
+          {
+            "model": "RF-SCM/Magpie",
+            "mean": 67.6126,
+            "std": 8.99,
+            "mean_display": "67.6126",
+            "std_display": "8.9900"
+          },
+          {
+            "model": "Dummy",
+            "mean": 323.9822,
+            "std": 17.7269,
+            "mean_display": "323.9822",
+            "std_display": "17.7269"
+          }
+        ]
+      },
+      {
+        "task": "matbench_steels",
+        "metric": "MAE",
+        "n_samples": 312,
+        "source_url": "https://github.com/materialsproject/matbench/blob/936176db18ca4cd7b38cbd957c017a5bac770c6b/docs_src/Leaderboards%20Per-Task/matbench_v0.1_matbench_steels.md",
+        "source_sha256": "45e4910fea881692e79fa45a756de3d20b2c971fb509fddc8cfb2a80a09aa405",
+        "best": {
+          "model": "TPOT-Mat",
+          "mean": 79.9468,
+          "std": 13.5883,
+          "mean_display": "79.9468",
+          "std_display": "13.5883"
+        },
+        "submissions": [
+          {
+            "model": "TPOT-Mat",
+            "mean": 79.9468,
+            "std": 13.5883,
+            "mean_display": "79.9468",
+            "std_display": "13.5883"
+          },
+          {
+            "model": "AutoML-Mat",
+            "mean": 82.3043,
+            "std": 8.8565,
+            "mean_display": "82.3043",
+            "std_display": "8.8565"
+          },
+          {
+            "model": "MODNet (v0.1.12)",
+            "mean": 87.7627,
+            "std": 12.2188,
+            "mean_display": "87.7627",
+            "std_display": "12.2188"
+          },
+          {
+            "model": "RF-Regex Steels",
+            "mean": 90.5896,
+            "std": 6.7138,
+            "mean_display": "90.5896",
+            "std_display": "6.7138"
+          },
+          {
+            "model": "MODNet (v0.1.10)",
+            "mean": 96.2139,
+            "std": 9.8352,
+            "mean_display": "96.2139",
+            "std_display": "9.8352"
+          },
+          {
+            "model": "AMMExpress v2020",
+            "mean": 97.4929,
+            "std": 13.7919,
+            "mean_display": "97.4929",
+            "std_display": "13.7919"
+          },
+          {
+            "model": "RF-SCM/Magpie",
+            "mean": 103.5125,
+            "std": 11.0368,
+            "mean_display": "103.5125",
+            "std_display": "11.0368"
+          },
+          {
+            "model": "CrabNet",
+            "mean": 107.316,
+            "std": 18.9057,
+            "mean_display": "107.3160",
+            "std_display": "18.9057"
+          },
+          {
+            "model": "Darwin",
+            "mean": 123.2932,
+            "std": 13.9542,
+            "mean_display": "123.2932",
+            "std_display": "13.9542"
+          },
+          {
+            "model": "gptchem",
+            "mean": 143.0028,
+            "std": 16.9642,
+            "mean_display": "143.0028",
+            "std_display": "16.9642"
+          },
+          {
+            "model": "Dummy",
+            "mean": 229.7445,
+            "std": 9.6958,
+            "mean_display": "229.7445",
+            "std_display": "9.6958"
+          }
+        ]
+      }
+    ]
+  },
+  "jarvis_classification": [
+    {
+      "task": "dft_3d_optb88vdw_bandgap",
+      "metric": "ACC",
+      "source_url": "https://pages.nist.gov/jarvis_leaderboard/AI/SinglePropertyClass/dft_3d_optb88vdw_bandgap/",
+      "submissions": [
+        {
+          "model": "alignn_model",
+          "accuracy": 0.9327,
+          "n_samples": 55713
+        },
+        {
+          "model": "matminer_rf",
+          "accuracy": 0.9318,
+          "n_samples": 55713
+        },
+        {
+          "model": "matminer_xgboost",
+          "accuracy": 0.9361,
+          "n_samples": 55713
+        }
+      ]
+    },
+    {
+      "task": "dft_3d_mbj_bandgap",
+      "metric": "ACC",
+      "source_url": "https://pages.nist.gov/jarvis_leaderboard/AI/SinglePropertyClass/dft_3d_mbj_bandgap/",
+      "submissions": [
+        {
+          "model": "alignn_model",
+          "accuracy": 0.9229,
+          "n_samples": 18167
+        },
+        {
+          "model": "matminer_rf",
+          "accuracy": 0.9328,
+          "n_samples": 18167
+        },
+        {
+          "model": "matminer_xgboost",
+          "accuracy": 0.9399,
+          "n_samples": 18167
+        }
+      ]
+    }
+  ],
+  "jarvis_classification_protocols": {
+    "mbj_bandgap": {
+      "repository_commit": "57afc55f94c8a6f4562f73a3173968cd4b2f83b1",
+      "source_url": "https://raw.githubusercontent.com/usnistgov/jarvis_leaderboard/57afc55f94c8a6f4562f73a3173968cd4b2f83b1/jarvis_leaderboard/benchmarks/AI/SinglePropertyClass/dft_3d_mbj_bandgap.json.zip",
+      "sha256": "4f33586b528b85092f030945c1bd9df5df4752f301bb73dc3e40ae5e7c363aee",
+      "bytes": 60075,
+      "splits": {
+        "train": 14535,
+        "val": 1817,
+        "test": 1815
+      }
+    },
+    "optb88vdw_bandgap": {
+      "repository_commit": "57afc55f94c8a6f4562f73a3173968cd4b2f83b1",
+      "source_url": "https://raw.githubusercontent.com/usnistgov/jarvis_leaderboard/57afc55f94c8a6f4562f73a3173968cd4b2f83b1/jarvis_leaderboard/benchmarks/AI/SinglePropertyClass/dft_3d_optb88vdw_bandgap.json.zip",
+      "sha256": "06d490bfb03c9326a46281506f28421f8e0f88ce250248751f4eaeae938c7782",
+      "bytes": 179046,
+      "splits": {
+        "train": 44569,
+        "val": 5572,
+        "test": 5572
+      }
+    }
+  },
+  "jarvis_literature": {
+    "units": {
+      "formation_energy_peratom": "eV/atom",
+      "total_energy_peratom": "eV/atom",
+      "opt_gap": "eV",
+      "mbj_gap": "eV",
+      "ehull": "eV (as labeled in source tables)"
+    },
+    "atomnet": {
+      "source_url": "https://www.nature.com/articles/s41524-026-02131-9/tables/1",
+      "doi": "10.1038/s41524-026-02131-9",
+      "rows": [
+        {
+          "model": "Matformer",
+          "formation_energy_peratom": 0.0325,
+          "total_energy_peratom": 0.035,
+          "opt_gap": 0.137,
+          "mbj_gap": 0.3,
+          "ehull": 0.064
+        },
+        {
+          "model": "PotNet",
+          "formation_energy_peratom": 0.0294,
+          "total_energy_peratom": 0.032,
+          "opt_gap": 0.127,
+          "mbj_gap": 0.27,
+          "ehull": 0.055
+        },
+        {
+          "model": "eComFormer",
+          "formation_energy_peratom": 0.0284,
+          "total_energy_peratom": 0.032,
+          "opt_gap": 0.124,
+          "mbj_gap": 0.28,
+          "ehull": 0.044
+        },
+        {
+          "model": "iComFormer",
+          "formation_energy_peratom": 0.0272,
+          "total_energy_peratom": 0.0288,
+          "opt_gap": 0.122,
+          "mbj_gap": 0.26,
+          "ehull": 0.047
+        },
+        {
+          "model": "Crystalformer",
+          "formation_energy_peratom": 0.0263,
+          "total_energy_peratom": 0.0279,
+          "opt_gap": 0.117,
+          "mbj_gap": 0.242,
+          "ehull": 0.0444
+        },
+        {
+          "model": "CrystalFramer",
+          "formation_energy_peratom": 0.0263,
+          "total_energy_peratom": 0.0279,
+          "opt_gap": 0.117,
+          "mbj_gap": 0.242,
+          "ehull": 0.0467
+        },
+        {
+          "model": "Cartnet",
+          "formation_energy_peratom": 0.0271,
+          "total_energy_peratom": 0.0266,
+          "opt_gap": 0.115,
+          "mbj_gap": 0.253,
+          "ehull": 0.0439
+        },
+        {
+          "model": "AtomNet(Simply)",
+          "formation_energy_peratom": 0.025,
+          "total_energy_peratom": 0.0258,
+          "opt_gap": 0.107,
+          "mbj_gap": 0.235,
+          "ehull": 0.035
+        },
+        {
+          "model": "AtomNet(Cubic Smooth)",
+          "formation_energy_peratom": 0.0253,
+          "total_energy_peratom": 0.0257,
+          "opt_gap": 0.107,
+          "mbj_gap": 0.237,
+          "ehull": 0.0351
+        }
+      ],
+      "statistic": "AtomNet: mean after excluding the highest and lowest scores among ten seeds; baseline rows quoted by the paper"
+    },
+    "mgt": {
+      "source_url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41467-026-73627-7/MediaObjects/41467_2026_73627_MOESM1_ESM.pdf",
+      "doi": "10.1038/s41467-026-73627-7",
+      "source_sha256": "d7cd87de2de54e6215a7f38169fd2aba70ffb5b0568760e506583272bba9a5b3",
+      "table": "Supplementary Table 2, PDF page 5",
+      "rows": [
+        {
+          "model": "CGCNN",
+          "formation_energy_peratom": 0.063,
+          "opt_gap": 0.2,
+          "total_energy_peratom": 0.078,
+          "mbj_gap": 0.41,
+          "ehull": 0.17
+        },
+        {
+          "model": "ALIGNN",
+          "formation_energy_peratom": 0.0331,
+          "opt_gap": 0.142,
+          "total_energy_peratom": 0.037,
+          "mbj_gap": 0.31,
+          "ehull": 0.076
+        },
+        {
+          "model": "Matformer",
+          "formation_energy_peratom": 0.0325,
+          "opt_gap": 0.137,
+          "total_energy_peratom": 0.035,
+          "mbj_gap": 0.3,
+          "ehull": 0.064
+        },
+        {
+          "model": "PotNet",
+          "formation_energy_peratom": 0.0294,
+          "opt_gap": 0.127,
+          "total_energy_peratom": 0.032,
+          "mbj_gap": 0.27,
+          "ehull": 0.055
+        },
+        {
+          "model": "ComFormer (as reported)",
+          "formation_energy_peratom": 0.0272,
+          "opt_gap": 0.122,
+          "total_energy_peratom": 0.0288,
+          "mbj_gap": 0.26,
+          "ehull": 0.044
+        },
+        {
+          "model": "ReGNet",
+          "formation_energy_peratom": 0.027,
+          "opt_gap": 0.126,
+          "total_energy_peratom": 0.0268,
+          "mbj_gap": 0.24,
+          "ehull": 0.043
+        },
+        {
+          "model": "MGT without pretraining",
+          "formation_energy_peratom": 0.0269,
+          "opt_gap": 0.118,
+          "total_energy_peratom": 0.0282,
+          "mbj_gap": 0.23,
+          "ehull": 0.043
+        },
+        {
+          "model": "MGT",
+          "formation_energy_peratom": 0.0261,
+          "opt_gap": 0.114,
+          "total_energy_peratom": 0.0273,
+          "mbj_gap": 0.19,
+          "ehull": 0.038
+        }
+      ],
+      "statistic": "MGT Table S2 uses seed 123; ten-seed means/std in Table S10",
+      "mgt_ten_seed_mean_std": {
+        "formation_energy_peratom": [
+          0.0264,
+          0.0004
+        ],
+        "total_energy_peratom": [
+          0.0273,
+          0.0005
+        ],
+        "opt_gap": [
+          0.115,
+          0.005
+        ],
+        "mbj_gap": [
+          0.2,
+          0.02
+        ],
+        "ehull": [
+          0.039,
+          0.002
+        ]
+      }
+    }
+  }
+}

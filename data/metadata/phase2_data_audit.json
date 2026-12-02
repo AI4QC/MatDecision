@@ -1,0 +1,329 @@
+{
+  "schema_version": 1,
+  "prepared_on": "2026-10-26",
+  "status": "passed",
+  "selected_structure_snapshot": "jdft_3d-12-12-2022.json.zip",
+  "benchmark_commit": "57afc55f94c8a6f4562f73a3173968cd4b2f83b1",
+  "snapshots": {
+    "8-18-2021": {
+      "raw_rows": 55723,
+      "unique_ids": 55712,
+      "duplicate_extra_rows": 11,
+      "duplicate_ids": {
+        "JVASP-96735": 5,
+        "JVASP-97311": 2,
+        "JVASP-113961": 1,
+        "JVASP-116461": 2,
+        "JVASP-100669": 1
+      },
+      "atoms_hash_changes_vs_2021": 0,
+      "tasks": {
+        "mbj_bandgap": {
+          "missing_ids": [],
+          "nonfinite_ids": [],
+          "label_mismatches": []
+        },
+        "spillage": {
+          "missing_ids": [],
+          "nonfinite_ids": [],
+          "label_mismatches": []
+        },
+        "magmom_oszicar": {
+          "missing_ids": [],
+          "nonfinite_ids": [],
+          "label_mismatches": []
+        },
+        "slme": {
+          "missing_ids": [],
+          "nonfinite_ids": [],
+          "label_mismatches": []
+        },
+        "optb88vdw_bandgap": {
+          "missing_ids": [],
+          "nonfinite_ids": [],
+          "label_mismatches": []
+        }
+      }
+    },
+    "12-12-2022": {
+      "raw_rows": 75993,
+      "unique_ids": 75993,
+      "duplicate_extra_rows": 0,
+      "duplicate_ids": {},
+      "atoms_hash_changes_vs_2021": 0,
+      "tasks": {
+        "mbj_bandgap": {
+          "missing_ids": [],
+          "nonfinite_ids": [],
+          "label_mismatches": []
+        },
+        "spillage": {
+          "missing_ids": [],
+          "nonfinite_ids": [],
+          "label_mismatches": []
+        },
+        "magmom_oszicar": {
+          "missing_ids": [],
+          "nonfinite_ids": [],
+          "label_mismatches": []
+        },
+        "slme": {
+          "missing_ids": [],
+          "nonfinite_ids": [],
+          "label_mismatches": []
+        },
+        "optb88vdw_bandgap": {
+          "missing_ids": [],
+          "nonfinite_ids": [],
+          "label_mismatches": []
+        }
+      }
+    },
+    "9-24-2025": {
+      "raw_rows": 93902,
+      "unique_ids": 93902,
+      "duplicate_extra_rows": 0,
+      "duplicate_ids": {},
+      "atoms_hash_changes_vs_2021": 0,
+      "tasks": {
+        "mbj_bandgap": {
+          "missing_ids": [],
+          "nonfinite_ids": [],
+          "label_mismatches": []
+        },
+        "spillage": {
+          "missing_ids": [],
+          "nonfinite_ids": [],
+          "label_mismatches": []
+        },
+        "magmom_oszicar": {
+          "missing_ids": [],
+          "nonfinite_ids": [],
+          "label_mismatches": []
+        },
+        "slme": {
+          "missing_ids": [],
+          "nonfinite_ids": [],
+          "label_mismatches": []
+        },
+        "optb88vdw_bandgap": {
+          "missing_ids": [],
+          "nonfinite_ids": [],
+          "label_mismatches": []
+        }
+      }
+    }
+  },
+  "tasks": {
+    "mbj_bandgap": {
+      "official_counts": {
+        "train": 14535,
+        "val": 1817,
+        "test": 1815
+      },
+      "unique_material_ids": 18166,
+      "official_cross_partition_ids": {
+        "train_val": [],
+        "train_test": [
+          "JVASP-96735"
+        ],
+        "val_test": []
+      },
+      "label_rule": "class 1 iff raw mbj_bandgap > 0.01; labels are copied from the benchmark",
+      "threshold_source": "https://github.com/usnistgov/jarvis_leaderboard/blob/57afc55f94c8a6f4562f73a3173968cd4b2f83b1/jarvis_leaderboard/contributions/alignn_model/transform_from_figshare.py",
+      "official": {
+        "path": "data/prepared/phase2/jarvis/mbj_bandgap/official.jsonl.gz",
+        "counts": {
+          "train": 14535,
+          "val": 1817,
+          "test": 1815
+        },
+        "removed_ids": {}
+      },
+      "id_disjoint": {
+        "path": "data/prepared/phase2/jarvis/mbj_bandgap/id_disjoint.jsonl.gz",
+        "counts": {
+          "train": 14534,
+          "val": 1817,
+          "test": 1815
+        },
+        "removed_ids": {
+          "train": [
+            "JVASP-96735"
+          ]
+        }
+      }
+    },
+    "spillage": {
+      "official_counts": {
+        "train": 9101,
+        "val": 1137,
+        "test": 1137
+      },
+      "unique_material_ids": 11375,
+      "official_cross_partition_ids": {
+        "train_val": [],
+        "train_test": [],
+        "val_test": []
+      },
+      "label_rule": "class 1 iff raw spillage > 0.1; labels are copied from the benchmark",
+      "threshold_source": "https://github.com/usnistgov/jarvis_leaderboard/blob/57afc55f94c8a6f4562f73a3173968cd4b2f83b1/jarvis_leaderboard/contributions/alignn_model/transform_from_figshare.py",
+      "official": {
+        "path": "data/prepared/phase2/jarvis/spillage/official.jsonl.gz",
+        "counts": {
+          "train": 9101,
+          "val": 1137,
+          "test": 1137
+        },
+        "removed_ids": {}
+      },
+      "id_disjoint": {
+        "path": "data/prepared/phase2/jarvis/spillage/id_disjoint.jsonl.gz",
+        "counts": {
+          "train": 9101,
+          "val": 1137,
+          "test": 1137
+        },
+        "removed_ids": {}
+      }
+    },
+    "magmom_oszicar": {
+      "official_counts": {
+        "train": 41766,
+        "val": 5222,
+        "test": 5222
+      },
+      "unique_material_ids": 52209,
+      "official_cross_partition_ids": {
+        "train_val": [
+          "JVASP-113961"
+        ],
+        "train_test": [],
+        "val_test": []
+      },
+      "label_rule": "class 1 iff raw magmom_oszicar > 0.05; labels are copied from the benchmark",
+      "threshold_source": "https://github.com/usnistgov/jarvis_leaderboard/blob/57afc55f94c8a6f4562f73a3173968cd4b2f83b1/jarvis_leaderboard/contributions/alignn_model/transform_from_figshare.py",
+      "official": {
+        "path": "data/prepared/phase2/jarvis/magmom_oszicar/official.jsonl.gz",
+        "counts": {
+          "train": 41766,
+          "val": 5222,
+          "test": 5222
+        },
+        "removed_ids": {}
+      },
+      "id_disjoint": {
+        "path": "data/prepared/phase2/jarvis/magmom_oszicar/id_disjoint.jsonl.gz",
+        "counts": {
+          "train": 41765,
+          "val": 5222,
+          "test": 5222
+        },
+        "removed_ids": {
+          "train": [
+            "JVASP-113961"
+          ]
+        }
+      }
+    },
+    "slme": {
+      "official_counts": {
+        "train": 7250,
+        "val": 906,
+        "test": 906
+      },
+      "unique_material_ids": 9061,
+      "official_cross_partition_ids": {
+        "train_val": [
+          "JVASP-96735"
+        ],
+        "train_test": [],
+        "val_test": []
+      },
+      "label_rule": "class 1 iff raw slme > 10.0; labels are copied from the benchmark",
+      "threshold_source": "https://github.com/usnistgov/jarvis_leaderboard/blob/57afc55f94c8a6f4562f73a3173968cd4b2f83b1/jarvis_leaderboard/contributions/alignn_model/transform_from_figshare.py",
+      "official": {
+        "path": "data/prepared/phase2/jarvis/slme/official.jsonl.gz",
+        "counts": {
+          "train": 7250,
+          "val": 906,
+          "test": 906
+        },
+        "removed_ids": {}
+      },
+      "id_disjoint": {
+        "path": "data/prepared/phase2/jarvis/slme/id_disjoint.jsonl.gz",
+        "counts": {
+          "train": 7249,
+          "val": 906,
+          "test": 906
+        },
+        "removed_ids": {
+          "train": [
+            "JVASP-96735"
+          ]
+        }
+      }
+    },
+    "optb88vdw_bandgap": {
+      "official_counts": {
+        "train": 44569,
+        "val": 5572,
+        "test": 5572
+      },
+      "unique_material_ids": 55711,
+      "official_cross_partition_ids": {
+        "train_val": [],
+        "train_test": [
+          "JVASP-113961",
+          "JVASP-116461"
+        ],
+        "val_test": []
+      },
+      "label_rule": "class 1 iff raw optb88vdw_bandgap > 0.01; labels are copied from the benchmark",
+      "threshold_source": "https://github.com/usnistgov/jarvis_leaderboard/blob/57afc55f94c8a6f4562f73a3173968cd4b2f83b1/jarvis_leaderboard/contributions/alignn_model/transform_from_figshare.py",
+      "official": {
+        "path": "data/prepared/phase2/jarvis/optb88vdw_bandgap/official.jsonl.gz",
+        "counts": {
+          "train": 44569,
+          "val": 5572,
+          "test": 5572
+        },
+        "removed_ids": {}
+      },
+      "id_disjoint": {
+        "path": "data/prepared/phase2/jarvis/optb88vdw_bandgap/id_disjoint.jsonl.gz",
+        "counts": {
+          "train": 44567,
+          "val": 5572,
+          "test": 5572
+        },
+        "removed_ids": {
+          "train": [
+            "JVASP-113961",
+            "JVASP-116461"
+          ]
+        }
+      }
+    }
+  },
+  "source_sha256": {
+    "data/raw/jarvis/jdft_3d-8-18-2021.json.zip": "03e5af365067117d97c73b83fc74b86f79cdba4cc592b346f5aa2209a24c3925",
+    "data/raw/jarvis/jdft_3d-12-12-2022.json.zip": "d4c64660e9e1fa45c82bd8868a96ec10162195eed69636445972c05550d8d0d6",
+    "data/raw/jarvis/jdft_3d-9-24-2025.json.zip": "f9e0a3309f0000d5de1ec9e49c93963109ea45e63f451103f8f6595d2eabf7f5",
+    "data/raw/jarvis/benchmarks/57afc55f94c8a6f4562f73a3173968cd4b2f83b1/dft_3d_mbj_bandgap.json.zip": "4f33586b528b85092f030945c1bd9df5df4752f301bb73dc3e40ae5e7c363aee",
+    "data/raw/jarvis/benchmarks/57afc55f94c8a6f4562f73a3173968cd4b2f83b1/dft_3d_spillage.json.zip": "596b55ce0486b645556b93a3b07434f07fe47220392a84294340d287ab25971f",
+    "data/raw/jarvis/benchmarks/57afc55f94c8a6f4562f73a3173968cd4b2f83b1/dft_3d_magmom_oszicar.json.zip": "72f69295a471e0bae0adce23831cafc731a0ae1a1df5ec5c52f645ea98e913eb",
+    "data/raw/jarvis/benchmarks/57afc55f94c8a6f4562f73a3173968cd4b2f83b1/dft_3d_slme.json.zip": "ffa80aa48dedef3deb8a5834b0b9fef74b029263a7e2233efdbba5b23b79c141",
+    "data/raw/jarvis/benchmarks/57afc55f94c8a6f4562f73a3173968cd4b2f83b1/dft_3d_optb88vdw_bandgap.json.zip": "06d490bfb03c9326a46281506f28421f8e0f88ce250248751f4eaeae938c7782"
+  },
+  "input_fields": [
+    "formula",
+    "atoms.lattice_mat",
+    "atoms.coords",
+    "atoms.elements",
+    "atoms.cartesian"
+  ],
+  "id_disjoint_rule": "Preserve test; remove test IDs from val; remove all original val/test IDs from train. Do not claim this is composition/structure OOD.",
+  "scope": "Data integrity and explicit snapshot binding, not trained-model evaluation. Does not establish undocumented structures used by every historical leaderboard submission. Inner training/calibration partitions are to be frozen before experiments."
+}

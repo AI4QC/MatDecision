@@ -1,0 +1,38 @@
+{
+  "source_release": "https://github.com/AI4QC/matdicision/releases/tag/data-v2026.10.26",
+  "source_path": "data/prepared/phase2/jarvis/mbj_bandgap/id_disjoint.jsonl.gz",
+  "source_sha256": "4845d3c3118d62e2dc70318b12e3369e9b62f35e9af25894ed8536772bfcf046",
+  "selection": "first two records in each existing split, retained in original order; conversion smoke only",
+  "records": [
+    {
+      "id": "JVASP-10",
+      "split": "train",
+      "original_line": 1
+    },
+    {
+      "id": "JVASP-64664",
+      "split": "train",
+      "original_line": 2
+    },
+    {
+      "id": "JVASP-18912",
+      "split": "val",
+      "original_line": 14535
+    },
+    {
+      "id": "JVASP-64512",
+      "split": "val",
+      "original_line": 14536
+    },
+    {
+      "id": "JVASP-1372",
+      "split": "test",
+      "original_line": 16352
+    },
+    {
+      "id": "JVASP-21210",
+      "split": "test",
+      "original_line": 16353
+    }
+  ]
+}

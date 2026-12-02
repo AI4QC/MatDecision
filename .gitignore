@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.env
+.env.*
+!.env.example
+.codegraph/
+/artifacts/
+/outputs/
+/checkpoints/
+/data/raw/
+/data/prepared/
+*.part
+*.egg-info/
+.venv-gpu/
+paper/overleaf_*/

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <title>MatDecision mark</title>
+  <rect width="512" height="512" rx="96" fill="#FFFFFF"/>
+  <g stroke="#2B2D6E" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- crystal: hexagonal cell with a centre atom -->
+    <polygon points="290,256 240,342.6 140,342.6 90,256 140,169.4 240,169.4"/>
+    <path d="M190,256 L290,256 M190,256 L240,342.6 M190,256 L140,342.6 M190,256 L90,256 M190,256 L140,169.4 M190,256 L240,169.4" stroke-opacity="0.35" stroke-width="10"/>
+  </g>
+  <!-- decision: graph edge splits into two branches -->
+  <g stroke="#14A3A3" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M290,256 L352,256 L424,180"/>
+    <path d="M352,256 L424,332"/>
+  </g>
+  <g fill="#2B2D6E">
+    <circle cx="290" cy="256" r="22"/><circle cx="240" cy="342.6" r="22"/>
+    <circle cx="140" cy="342.6" r="22"/><circle cx="90" cy="256" r="22"/>
+    <circle cx="140" cy="169.4" r="22"/><circle cx="240" cy="169.4" r="22"/>
+    <circle cx="190" cy="256" r="16"/>
+  </g>
+  <circle cx="352" cy="256" r="11" fill="#14A3A3"/>
+  <circle cx="430" cy="174" r="30" fill="#14A3A3"/>
+  <circle cx="430" cy="338" r="24" fill="#FFFFFF" stroke="#14A3A3" stroke-width="12"/>
+</svg>
