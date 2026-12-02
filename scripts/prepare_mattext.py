@@ -86,7 +86,7 @@ def package_provenance(name, expected_commit):
     commit = origin.get('vcs_info', {}).get('commit_id')
     if commit != expected_commit:
         raise ValueError(f'{name} must be installed from pinned git commit {expected_commit}; '
-                         'see docs/MATTEXT.zh-CN.md')
+                         'see docs/MATTEXT.md')
     return {'version': dist.version, 'commit': commit, 'url': origin.get('url')}
 
 

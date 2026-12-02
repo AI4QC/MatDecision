@@ -141,14 +141,14 @@ python -m matdecision.benchmark --checkpoint outputs/d1/best.pt --device cuda:0 
 
 `evaluate` fits the temperature on the calibration split only. Predictions contain both raw and calibrated class probabilities.
 
-[`docs/IMPLEMENTATION.zh-CN.md`](docs/IMPLEMENTATION.zh-CN.md) (in Chinese) documents the input formats, split rules and checkpoint contents.
+[`docs/IMPLEMENTATION.md`](docs/IMPLEMENTATION.md) documents the input formats, split rules and checkpoint contents.
 
 ## Extending
 
 Models, graph encoders, representations, fusion strategies, data sources, splitters and calibrators are registered through public interfaces in [`src/matdecision/core/`](src/matdecision/core/).
 - [`examples/extension_demo.py`](examples/extension_demo.py) adds a new component without modifying the package.
-- [`docs/INTERFACES.zh-CN.md`](docs/INTERFACES.zh-CN.md) (in Chinese) describes the interfaces and checkpoint compatibility.
-- [`docs/MATTEXT.zh-CN.md`](docs/MATTEXT.zh-CN.md) (in Chinese) covers exporting MatText text representations.
+- [`docs/INTERFACES.md`](docs/INTERFACES.md) describes the interfaces and checkpoint compatibility.
+- [`docs/MATTEXT.md`](docs/MATTEXT.md) covers exporting MatText text representations.
 
 ## Repository layout
 

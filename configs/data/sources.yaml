@@ -1,7 +1,7 @@
 # Paths are relative to the repository root.
 manifest: data/manifest.json
 phase2_manifest: data/phase2_manifest.json
-phase2_delivery: data/PHASE2_DATA.zh-CN.md
+phase2_delivery: data/PHASE2_DATA.md
 matbench:
   version: v0.1
   raw_dir: data/raw/matbench

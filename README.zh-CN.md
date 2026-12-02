@@ -100,7 +100,7 @@ python scripts/manage_data.py fetch            # 从上游来源下载原始数�
 python scripts/manage_data.py verify --all     # 按清单逐个校验文件
 ```
 
-`fetch --group matbench` 或 `fetch --group jarvis` 只恢复对应子集。下载使用固定 URL 和校验值，不会覆盖校验不通过的已有文件。完整清单与 Release 附件见 [`data/README.md`](data/README.md)。
+`fetch --group matbench` 或 `fetch --group jarvis` 只恢复对应子集。下载使用固定 URL 和校验值，不会覆盖校验不通过的已有文件。完整清单与 Release 附件见 [`data/README.md`](data/README.zh-CN.md)。
 
 ## 使用
 

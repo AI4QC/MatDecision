@@ -1,3 +1,5 @@
+[English](PHASE2_DATA.md) | 中文
+
 # 下一阶段数据交付：2026-10-26
 
 交付版本：[`data-v2026.10.26`](https://github.com/AI4QC/matdicision/releases/tag/data-v2026.10.26)。数据通过 GitHub Release 附件交付，Git 保存清单、审计和恢复脚本。没有启动模型训练。
