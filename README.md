@@ -12,13 +12,13 @@ MatDecision asks what each model contributes when a language model and a graph n
 
 **Text inputs as an information ladder.** The same crystal is written at three levels of detail:
 
-| Level | Representation | Information in the text |
+| Level | Information in the text (Phase 3) | Closest built-in representation |
 |---|---|---|
-| C0 | `composition` | Element fractions |
-| C1 | `compact` | C0 + lattice lengths and angles, volume per atom, density |
-| C2 | `coordinates` | C1 + fractional coordinates of every atom |
+| C0 | Element fractions and number of atoms | `composition`: element fractions only |
+| C1 | C0 + lattice parameters and density | `compact`: element fractions, lattice lengths and angles, volume per atom, density |
+| C2 | C1 + fractional coordinates of every atom | `coordinates`: `compact` + fractional coordinates of every atom |
 
-Identifiers, labels and source text never enter the model input.
+The Phase 3 results below used the text formats `geometry_c0_v1`, `geometry_c1_v1` and `geometry_c2_v1` (the `representation` column of [`model_runs.csv`](reports/phase3_20261109/model_runs.csv)). This package ships the closely related `composition`, `compact` and `coordinates` representations; they are not byte-identical to the Phase 3 formats, and in particular `composition` does not include the number of atoms. Identifiers, labels and source text never enter the model input.
 
 **Models.**
 
@@ -38,7 +38,7 @@ Splits are grouped by composition or by structure matching, so near-duplicates d
 
 ## Key results
 
-Phase 3 compares the models on two JARVIS-DFT binary tasks: MBJ band gap and spin–orbit spillage. All language-model inputs use the C1 representation. Values are means over three training seeds on one fixed test split. NLL is computed after temperature scaling, and throughput is measured on the MBJ task at batch size 1.
+Phase 3 compares the models on two JARVIS-DFT binary tasks: MBJ band gap and spin–orbit spillage. All language-model inputs use the C1 format. AtomNet, ALIGNN and the Qwen baselines are not part of this package; they were run on the same data split (identical split and row hashes in the CSVs). Values are means over three training seeds on one fixed test split. NLL is computed after temperature scaling, and throughput is measured on the MBJ task at batch size 1.
 
 | Model | MBJ AUROC | MBJ NLL | Spillage AUROC | Spillage NLL | Materials / s |
 |---|---:|---:|---:|---:|---:|
