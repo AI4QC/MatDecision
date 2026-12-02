@@ -1,0 +1,19 @@
+dataset,model,npairs,ngroups,ranking
+JARVIS MBJ,THIS-THAT C1,74,32,$0.6577 \pm 0.0372$
+,Qwen classifier C1,74,32,$0.5901 \pm 0.1367$
+,Qwen generation C1,74,32,$0.6126 \pm 0.0103$
+,CGTNet-R,74,32,$0.4730 \pm 0.0000$
+,THIS-THAT + CGTNet-R,74,32,$0.6622 \pm 0.0405$
+,AtomNet,74,32,$0.5991 \pm 0.0680$
+,THIS-THAT + AtomNet,74,32,$0.6667 \pm 0.0206$
+,ALIGNN,74,32,$0.5541 \pm 0.0619$
+,THIS-THAT + ALIGNN,74,32,$0.6261 \pm 0.0475$
+JARVIS Spillage,THIS-THAT C1,66,32,$0.6515 \pm 0.0200$
+,Qwen classifier C1,66,32,$0.5505 \pm 0.0778$
+,Qwen generation C1,66,32,$0.4899 \pm 0.0087$
+,CGTNet-R,66,32,$0.4293 \pm 0.0231$
+,THIS-THAT + CGTNet-R,66,32,$0.5556 \pm 0.1009$
+,AtomNet,66,32,$0.5404 \pm 0.1324$
+,THIS-THAT + AtomNet,66,32,$0.6566 \pm 0.0315$
+,ALIGNN,66,32,$0.5404 \pm 0.0747$
+,THIS-THAT + ALIGNN,66,32,$0.6465 \pm 0.0700$

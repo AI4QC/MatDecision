@@ -1,0 +1,5 @@
+task,model,source_model,true_class,pred_class,true_label_name,pred_label_name,count_mean,count_sd,row_norm_pct_mean,row_norm_pct_sd,accuracy_mean,accuracy_sd
+jarvis_spillage,THIS-THAT C1,THIS-THAT C1,0,0,spillage_le_0.1,spillage_le_0.1,394.6667,35.9073,60.4390,5.4988,0.77175339,0.01628441
+jarvis_spillage,THIS-THAT C1,THIS-THAT C1,0,1,spillage_le_0.1,spillage_gt_0.1,258.3333,35.9073,39.5610,5.4988,0.77175339,0.01628441
+jarvis_spillage,THIS-THAT C1,THIS-THAT C1,1,0,spillage_gt_0.1,spillage_le_0.1,263.6667,15.0444,16.1363,0.9207,0.77175339,0.01628441
+jarvis_spillage,THIS-THAT C1,THIS-THAT C1,1,1,spillage_gt_0.1,spillage_gt_0.1,1370.3333,15.0444,83.8637,0.9207,0.77175339,0.01628441

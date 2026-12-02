@@ -1,0 +1,5 @@
+task,protocol,train,val,cal,test,total,notes
+Expt-is-metal,Composition (5-fold CV),{3,936--3,937},---,197,{984--985},{4,921},{2,451/4,921 (49.8\% pos)}
+Glass,Composition (5-fold CV),{4,544},---,228,{1,136},{5,680},{4,035/5,680 (71.0\% pos)}
+JARVIS MBJ,Structure (Cluster Holdout),{10,767},{1,890},{1,870},{3,639},{18,166},{test 1,665/3,639 (45.8\% pos); 2,824 clusters}
+JARVIS Spillage,Structure (Cluster Holdout),{6,807},{1,153},{1,128},{2,287},{11,375},{test 1,634/2,287 (71.4\% pos); 1,951 clusters}

@@ -1,0 +1,7 @@
+family,encoder,mode,batch,accum,warmup,nruns
+qwen35\_classifier,---,pure,1/8,32/4,20,42
+qwen35\_generation,---,pure,1/8,32/4,20,42
+this\_that,---,pure,1/16/32/8,1/2/32/4,20,46
+this\_that,alignn\_official,f1,8,4,20,6
+this\_that,atomnet\_simply,f1,8,4,20,6
+this\_that,cgtnet\_r,f1,8,4,20,18

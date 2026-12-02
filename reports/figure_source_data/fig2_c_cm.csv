@@ -1,0 +1,5 @@
+task,model,source_model,true_class,pred_class,true_label_name,pred_label_name,count_mean,count_sd,row_norm_pct_mean,row_norm_pct_sd,accuracy_mean,accuracy_sd
+jarvis_mbj,THIS-THAT C1,THIS-THAT C1,0,0,gap_le_0.01_eV,gap_le_0.01_eV,1772.3333,44.8590,89.7839,2.2725,0.90024732,0.00675362
+jarvis_mbj,THIS-THAT C1,THIS-THAT C1,0,1,gap_le_0.01_eV,gap_gt_0.01_eV,201.6667,44.8590,10.2161,2.2725,0.90024732,0.00675362
+jarvis_mbj,THIS-THAT C1,THIS-THAT C1,1,0,gap_gt_0.01_eV,gap_le_0.01_eV,161.3333,38.1881,9.6897,2.2936,0.90024732,0.00675362
+jarvis_mbj,THIS-THAT C1,THIS-THAT C1,1,1,gap_gt_0.01_eV,gap_gt_0.01_eV,1503.6667,38.1881,90.3103,2.2936,0.90024732,0.00675362

@@ -1,0 +1,3 @@
+key,repo,date,sha,scope
+D7,\texttt{Mapika/decider-4b},2026-11-17,\texttt{397960fc63df1346...},{Model-card metadata and configuration/decision-interface passages, not checkpoint identity audit}
+D8,\texttt{HIT-TMG/JevEmbed-Qwen3-Embedding-0.6B},2026-11-17,\texttt{5a3b9dd5352fdd98...},{Model-card metadata and configuration/decision-interface passages, not checkpoint identity audit}

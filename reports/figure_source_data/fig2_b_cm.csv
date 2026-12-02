@@ -1,0 +1,5 @@
+task,model,source_model,true_class,pred_class,true_label_name,pred_label_name,count_mean,count_sd,row_norm_pct_mean,row_norm_pct_sd,accuracy_mean,accuracy_sd
+glass,Decider 4B v3,D7,0,0,nonglass_forming,nonglass_forming,1107.6667,13.0512,67.3354,0.7934,0.83080986,0.00070423
+glass,Decider 4B v3,D7,0,1,nonglass_forming,glass_forming,537.3333,13.0512,32.6646,0.7934,0.83080986,0.00070423
+glass,Decider 4B v3,D7,1,0,glass_forming,nonglass_forming,423.6667,14.5029,10.4998,0.3594,0.83080986,0.00070423
+glass,Decider 4B v3,D7,1,1,glass_forming,glass_forming,3611.3333,14.5029,89.5002,0.3594,0.83080986,0.00070423

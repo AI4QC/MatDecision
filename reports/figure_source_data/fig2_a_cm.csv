@@ -1,0 +1,5 @@
+task,model,source_model,true_class,pred_class,true_label_name,pred_label_name,count_mean,count_sd,row_norm_pct_mean,row_norm_pct_sd,accuracy_mean,accuracy_sd
+expt_is_metal,Decider 4B v3,D7,0,0,nonmetal,nonmetal,2217.0000,26.6271,89.7571,1.0780,0.89771691,0.00084467
+expt_is_metal,Decider 4B v3,D7,0,1,nonmetal,metal,253.0000,26.6271,10.2429,1.0780,0.89771691,0.00084467
+expt_is_metal,Decider 4B v3,D7,1,0,metal,nonmetal,250.3333,30.5341,10.2135,1.2458,0.89771691,0.00084467
+expt_is_metal,Decider 4B v3,D7,1,1,metal,metal,2200.6667,30.5341,89.7865,1.2458,0.89771691,0.00084467

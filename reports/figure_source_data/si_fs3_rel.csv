@@ -1,0 +1,417 @@
+dataset,model,phase,bin,confidence,accuracy,source_model
+jarvis_mbj,ALIGNN,raw,7,0.517044720487319,0.516778523489933,ALIGNN
+jarvis_mbj,ALIGNN,raw,8,0.568149028983244,0.578082191780822,ALIGNN
+jarvis_mbj,ALIGNN,raw,9,0.635575397240394,0.687960687960688,ALIGNN
+jarvis_mbj,ALIGNN,raw,10,0.701648546854398,0.726605504587156,ALIGNN
+jarvis_mbj,ALIGNN,raw,11,0.768373341237912,0.76969696969697,ALIGNN
+jarvis_mbj,ALIGNN,raw,12,0.835540445982574,0.859039836567927,ALIGNN
+jarvis_mbj,ALIGNN,raw,13,0.904529376395618,0.898781134075252,ALIGNN
+jarvis_mbj,ALIGNN,raw,14,0.977456733740147,0.968776371308017,ALIGNN
+jarvis_mbj,ALIGNN,calibrated,7,0.516353735359516,0.506756756756757,ALIGNN
+jarvis_mbj,ALIGNN,calibrated,8,0.567602578446067,0.611253196930946,ALIGNN
+jarvis_mbj,ALIGNN,calibrated,9,0.635947530756403,0.667431192660551,ALIGNN
+jarvis_mbj,ALIGNN,calibrated,10,0.702473586232152,0.717314487632509,ALIGNN
+jarvis_mbj,ALIGNN,calibrated,11,0.769822305803626,0.780525502318393,ALIGNN
+jarvis_mbj,ALIGNN,calibrated,12,0.83686944106434,0.870496592015579,ALIGNN
+jarvis_mbj,ALIGNN,calibrated,13,0.904659146531744,0.889408099688474,ALIGNN
+jarvis_mbj,ALIGNN,calibrated,14,0.973734236194065,0.974030470914127,ALIGNN
+jarvis_spillage,ALIGNN,raw,7,0.517202517876253,0.54949494949495,ALIGNN
+jarvis_spillage,ALIGNN,raw,8,0.565808129168135,0.594989561586639,ALIGNN
+jarvis_spillage,ALIGNN,raw,9,0.631939161756319,0.630382775119617,ALIGNN
+jarvis_spillage,ALIGNN,raw,10,0.698621608078637,0.680998613037448,ALIGNN
+jarvis_spillage,ALIGNN,raw,11,0.766260008559983,0.75037147102526,ALIGNN
+jarvis_spillage,ALIGNN,raw,12,0.834065930718963,0.837931034482759,ALIGNN
+jarvis_spillage,ALIGNN,raw,13,0.903562147029129,0.911111111111111,ALIGNN
+jarvis_spillage,ALIGNN,raw,14,0.976091287091747,0.977119084763391,ALIGNN
+jarvis_spillage,ALIGNN,calibrated,7,0.516894495507254,0.555335968379447,ALIGNN
+jarvis_spillage,ALIGNN,calibrated,8,0.565102820105842,0.58592132505176,ALIGNN
+jarvis_spillage,ALIGNN,calibrated,9,0.631979078775814,0.64406779661017,ALIGNN
+jarvis_spillage,ALIGNN,calibrated,10,0.69940152057025,0.692413793103448,ALIGNN
+jarvis_spillage,ALIGNN,calibrated,11,0.764567120331341,0.748807631160572,ALIGNN
+jarvis_spillage,ALIGNN,calibrated,12,0.833028577936838,0.821678321678322,ALIGNN
+jarvis_spillage,ALIGNN,calibrated,13,0.901244018758019,0.920937042459737,ALIGNN
+jarvis_spillage,ALIGNN,calibrated,14,0.973849755816535,0.979419525065963,ALIGNN
+jarvis_mbj,AtomNet,raw,7,0.517863004323497,0.60377358490566,AtomNet
+jarvis_mbj,AtomNet,raw,8,0.56885331737226,0.559077809798271,AtomNet
+jarvis_mbj,AtomNet,raw,9,0.635229040302591,0.590476190476191,AtomNet
+jarvis_mbj,AtomNet,raw,10,0.701166462202275,0.693735498839907,AtomNet
+jarvis_mbj,AtomNet,raw,11,0.767569091119513,0.754158964879852,AtomNet
+jarvis_mbj,AtomNet,raw,12,0.837181844576561,0.843137254901961,AtomNet
+jarvis_mbj,AtomNet,raw,13,0.904502237867238,0.897582697201018,AtomNet
+jarvis_mbj,AtomNet,raw,14,0.979280925729603,0.974164133738602,AtomNet
+jarvis_mbj,AtomNet,calibrated,7,0.517209449751868,0.580246913580247,AtomNet
+jarvis_mbj,AtomNet,calibrated,8,0.568733008144856,0.566929133858268,AtomNet
+jarvis_mbj,AtomNet,calibrated,9,0.635394026246003,0.609756097560976,AtomNet
+jarvis_mbj,AtomNet,calibrated,10,0.70211355937165,0.691648822269807,AtomNet
+jarvis_mbj,AtomNet,calibrated,11,0.769571474163861,0.778151260504202,AtomNet
+jarvis_mbj,AtomNet,calibrated,12,0.836248805709643,0.863202545068929,AtomNet
+jarvis_mbj,AtomNet,calibrated,13,0.903800800112507,0.908838243468594,AtomNet
+jarvis_mbj,AtomNet,calibrated,14,0.977065578711254,0.976793593724465,AtomNet
+jarvis_spillage,AtomNet,raw,7,0.516955656100392,0.501089324618736,AtomNet
+jarvis_spillage,AtomNet,raw,8,0.567048169876664,0.580232558139535,AtomNet
+jarvis_spillage,AtomNet,raw,9,0.633819671575493,0.633294528521537,AtomNet
+jarvis_spillage,AtomNet,raw,10,0.699308754582386,0.632467532467533,AtomNet
+jarvis_spillage,AtomNet,raw,11,0.764463926600983,0.738601823708207,AtomNet
+jarvis_spillage,AtomNet,raw,12,0.833734429437604,0.790123456790123,AtomNet
+jarvis_spillage,AtomNet,raw,13,0.900513944953003,0.858851674641148,AtomNet
+jarvis_spillage,AtomNet,raw,14,0.973582103583128,0.96781479390175,AtomNet
+jarvis_spillage,AtomNet,calibrated,7,0.516456494066892,0.518867924528302,AtomNet
+jarvis_spillage,AtomNet,calibrated,8,0.566535907517882,0.573929961089494,AtomNet
+jarvis_spillage,AtomNet,calibrated,9,0.632173968195491,0.632352941176471,AtomNet
+jarvis_spillage,AtomNet,calibrated,10,0.698918448607869,0.688701923076923,AtomNet
+jarvis_spillage,AtomNet,calibrated,11,0.767086776641821,0.769716088328076,AtomNet
+jarvis_spillage,AtomNet,calibrated,12,0.834464665455124,0.82972972972973,AtomNet
+jarvis_spillage,AtomNet,calibrated,13,0.901205829432361,0.918114143920596,AtomNet
+jarvis_spillage,AtomNet,calibrated,14,0.967720622433303,0.976848394324123,AtomNet
+jarvis_mbj,THIS-THAT C1,raw,7,0.519600976096052,0.575342465753425,THIS-THAT C1
+jarvis_mbj,THIS-THAT C1,raw,8,0.571166080658218,0.635294117647059,THIS-THAT C1
+jarvis_mbj,THIS-THAT C1,raw,9,0.638491733892242,0.598684210526316,THIS-THAT C1
+jarvis_mbj,THIS-THAT C1,raw,10,0.703805656050589,0.725941422594142,THIS-THAT C1
+jarvis_mbj,THIS-THAT C1,raw,11,0.772054918862274,0.763610315186246,THIS-THAT C1
+jarvis_mbj,THIS-THAT C1,raw,12,0.834838286637296,0.854625550660793,THIS-THAT C1
+jarvis_mbj,THIS-THAT C1,raw,13,0.903119005689276,0.918356734269371,THIS-THAT C1
+jarvis_mbj,THIS-THAT C1,raw,14,0.976896745511278,0.982357930449533,THIS-THAT C1
+jarvis_mbj,THIS-THAT C1,calibrated,7,0.516958016248197,0.578378378378378,THIS-THAT C1
+jarvis_mbj,THIS-THAT C1,calibrated,8,0.566282755968713,0.601626016260163,THIS-THAT C1
+jarvis_mbj,THIS-THAT C1,calibrated,9,0.635214317950972,0.616091954022989,THIS-THAT C1
+jarvis_mbj,THIS-THAT C1,calibrated,10,0.702288227721565,0.714828897338403,THIS-THAT C1
+jarvis_mbj,THIS-THAT C1,calibrated,11,0.769993944548843,0.773722627737226,THIS-THAT C1
+jarvis_mbj,THIS-THAT C1,calibrated,12,0.837571395805268,0.846693386773547,THIS-THAT C1
+jarvis_mbj,THIS-THAT C1,calibrated,13,0.904778865246443,0.918023582257159,THIS-THAT C1
+jarvis_mbj,THIS-THAT C1,calibrated,14,0.975171760440705,0.984338160996969,THIS-THAT C1
+jarvis_spillage,THIS-THAT C1,raw,7,0.519395345257123,0.540415704387991,THIS-THAT C1
+jarvis_spillage,THIS-THAT C1,raw,8,0.569806616770414,0.54337899543379,THIS-THAT C1
+jarvis_spillage,THIS-THAT C1,raw,9,0.63591973495133,0.600508905852417,THIS-THAT C1
+jarvis_spillage,THIS-THAT C1,raw,10,0.703878039221564,0.675111773472429,THIS-THAT C1
+jarvis_spillage,THIS-THAT C1,raw,11,0.769849482111694,0.668091168091168,THIS-THAT C1
+jarvis_spillage,THIS-THAT C1,raw,12,0.833549549638655,0.789137380191693,THIS-THAT C1
+jarvis_spillage,THIS-THAT C1,raw,13,0.901138290349061,0.88,THIS-THAT C1
+jarvis_spillage,THIS-THAT C1,raw,14,0.979093970564049,0.970278044103548,THIS-THAT C1
+jarvis_spillage,THIS-THAT C1,calibrated,7,0.516374998519833,0.540415704387991,THIS-THAT C1
+jarvis_spillage,THIS-THAT C1,calibrated,8,0.567918176531506,0.560488346281909,THIS-THAT C1
+jarvis_spillage,THIS-THAT C1,calibrated,9,0.634625803011985,0.597686375321337,THIS-THAT C1
+jarvis_spillage,THIS-THAT C1,calibrated,10,0.700158139439813,0.686868686868687,THIS-THAT C1
+jarvis_spillage,THIS-THAT C1,calibrated,11,0.767867243671519,0.732686980609418,THIS-THAT C1
+jarvis_spillage,THIS-THAT C1,calibrated,12,0.833924057639981,0.84051724137931,THIS-THAT C1
+jarvis_spillage,THIS-THAT C1,calibrated,13,0.901288396057743,0.91497005988024,THIS-THAT C1
+jarvis_spillage,THIS-THAT C1,calibrated,14,0.974736183218151,0.979460093896714,THIS-THAT C1
+jarvis_mbj,THIS-THAT + ALIGNN,raw,7,0.518129625649798,0.556338028169014,THIS-THAT + ALIGNN
+jarvis_mbj,THIS-THAT + ALIGNN,raw,8,0.567776924203671,0.575438596491228,THIS-THAT + ALIGNN
+jarvis_mbj,THIS-THAT + ALIGNN,raw,9,0.63349106401291,0.680981595092025,THIS-THAT + ALIGNN
+jarvis_mbj,THIS-THAT + ALIGNN,raw,10,0.701756815501719,0.66189111747851,THIS-THAT + ALIGNN
+jarvis_mbj,THIS-THAT + ALIGNN,raw,11,0.768420027091308,0.748427672955975,THIS-THAT + ALIGNN
+jarvis_mbj,THIS-THAT + ALIGNN,raw,12,0.836822698441776,0.822866344605475,THIS-THAT + ALIGNN
+jarvis_mbj,THIS-THAT + ALIGNN,raw,13,0.903292681060353,0.878326996197719,THIS-THAT + ALIGNN
+jarvis_mbj,THIS-THAT + ALIGNN,raw,14,0.984696685172993,0.975994781474234,THIS-THAT + ALIGNN
+jarvis_mbj,THIS-THAT + ALIGNN,calibrated,7,0.517588506134007,0.582822085889571,THIS-THAT + ALIGNN
+jarvis_mbj,THIS-THAT + ALIGNN,calibrated,8,0.568118580577577,0.588571428571429,THIS-THAT + ALIGNN
+jarvis_mbj,THIS-THAT + ALIGNN,calibrated,9,0.634529708573554,0.656836461126005,THIS-THAT + ALIGNN
+jarvis_mbj,THIS-THAT + ALIGNN,calibrated,10,0.701350093416957,0.696969696969697,THIS-THAT + ALIGNN
+jarvis_mbj,THIS-THAT + ALIGNN,calibrated,11,0.769356985771373,0.79491833030853,THIS-THAT + ALIGNN
+jarvis_mbj,THIS-THAT + ALIGNN,calibrated,12,0.835860319182113,0.850632911392405,THIS-THAT + ALIGNN
+jarvis_mbj,THIS-THAT + ALIGNN,calibrated,13,0.904888662623691,0.916666666666667,THIS-THAT + ALIGNN
+jarvis_mbj,THIS-THAT + ALIGNN,calibrated,14,0.978989342802335,0.980372348102179,THIS-THAT + ALIGNN
+jarvis_spillage,THIS-THAT + ALIGNN,raw,7,0.516709494823275,0.424657534246575,THIS-THAT + ALIGNN
+jarvis_spillage,THIS-THAT + ALIGNN,raw,8,0.565094681754164,0.525083612040134,THIS-THAT + ALIGNN
+jarvis_spillage,THIS-THAT + ALIGNN,raw,9,0.631520938943649,0.585951940850277,THIS-THAT + ALIGNN
+jarvis_spillage,THIS-THAT + ALIGNN,raw,10,0.698344625889286,0.658662092624357,THIS-THAT + ALIGNN
+jarvis_spillage,THIS-THAT + ALIGNN,raw,11,0.766301242697999,0.687719298245614,THIS-THAT + ALIGNN
+jarvis_spillage,THIS-THAT + ALIGNN,raw,12,0.835059403217975,0.76158940397351,THIS-THAT + ALIGNN
+jarvis_spillage,THIS-THAT + ALIGNN,raw,13,0.900900799935082,0.807637906647808,THIS-THAT + ALIGNN
+jarvis_spillage,THIS-THAT + ALIGNN,raw,14,0.984655351348883,0.952124072825354,THIS-THAT + ALIGNN
+jarvis_spillage,THIS-THAT + ALIGNN,calibrated,7,0.517047728773606,0.440281030444965,THIS-THAT + ALIGNN
+jarvis_spillage,THIS-THAT + ALIGNN,calibrated,8,0.565454206669949,0.539722572509458,THIS-THAT + ALIGNN
+jarvis_spillage,THIS-THAT + ALIGNN,calibrated,9,0.634524761287045,0.63768115942029,THIS-THAT + ALIGNN
+jarvis_spillage,THIS-THAT + ALIGNN,calibrated,10,0.699851894561371,0.707492795389049,THIS-THAT + ALIGNN
+jarvis_spillage,THIS-THAT + ALIGNN,calibrated,11,0.76749737757027,0.761750405186386,THIS-THAT + ALIGNN
+jarvis_spillage,THIS-THAT + ALIGNN,calibrated,12,0.833205990159188,0.818181818181818,THIS-THAT + ALIGNN
+jarvis_spillage,THIS-THAT + ALIGNN,calibrated,13,0.902760172635887,0.872561768530559,THIS-THAT + ALIGNN
+jarvis_spillage,THIS-THAT + ALIGNN,calibrated,14,0.977390392923132,0.986065954482118,THIS-THAT + ALIGNN
+jarvis_mbj,THIS-THAT + AtomNet,raw,7,0.516121828220825,0.52212389380531,THIS-THAT + AtomNet
+jarvis_mbj,THIS-THAT + AtomNet,raw,8,0.566719717117269,0.580786026200873,THIS-THAT + AtomNet
+jarvis_mbj,THIS-THAT + AtomNet,raw,9,0.63328754605211,0.621212121212121,THIS-THAT + AtomNet
+jarvis_mbj,THIS-THAT + AtomNet,raw,10,0.700704952724433,0.686956521739131,THIS-THAT + AtomNet
+jarvis_mbj,THIS-THAT + AtomNet,raw,11,0.765986101288986,0.718987341772152,THIS-THAT + AtomNet
+jarvis_mbj,THIS-THAT + AtomNet,raw,12,0.835833531746433,0.769503546099291,THIS-THAT + AtomNet
+jarvis_mbj,THIS-THAT + AtomNet,raw,13,0.904438633484099,0.858947368421053,THIS-THAT + AtomNet
+jarvis_mbj,THIS-THAT + AtomNet,raw,14,0.986268669696901,0.973315129700881,THIS-THAT + AtomNet
+jarvis_mbj,THIS-THAT + AtomNet,calibrated,7,0.516971912967151,0.544827586206897,THIS-THAT + AtomNet
+jarvis_mbj,THIS-THAT + AtomNet,calibrated,8,0.568454645434586,0.59106529209622,THIS-THAT + AtomNet
+jarvis_mbj,THIS-THAT + AtomNet,calibrated,9,0.633755967415474,0.638968481375358,THIS-THAT + AtomNet
+jarvis_mbj,THIS-THAT + AtomNet,calibrated,10,0.701327193475105,0.691566265060241,THIS-THAT + AtomNet
+jarvis_mbj,THIS-THAT + AtomNet,calibrated,11,0.768610169659509,0.763500931098696,THIS-THAT + AtomNet
+jarvis_mbj,THIS-THAT + AtomNet,calibrated,12,0.836635855103795,0.825105782792666,THIS-THAT + AtomNet
+jarvis_mbj,THIS-THAT + AtomNet,calibrated,13,0.903999502192528,0.902891030392884,THIS-THAT + AtomNet
+jarvis_mbj,THIS-THAT + AtomNet,calibrated,14,0.978328497497824,0.982167930356641,THIS-THAT + AtomNet
+jarvis_spillage,THIS-THAT + AtomNet,raw,7,0.517065780476654,0.53030303030303,THIS-THAT + AtomNet
+jarvis_spillage,THIS-THAT + AtomNet,raw,8,0.566641112819175,0.513651877133106,THIS-THAT + AtomNet
+jarvis_spillage,THIS-THAT + AtomNet,raw,9,0.634003663852358,0.573355817875211,THIS-THAT + AtomNet
+jarvis_spillage,THIS-THAT + AtomNet,raw,10,0.699603262676538,0.649006622516556,THIS-THAT + AtomNet
+jarvis_spillage,THIS-THAT + AtomNet,raw,11,0.766493127211435,0.652317880794702,THIS-THAT + AtomNet
+jarvis_spillage,THIS-THAT + AtomNet,raw,12,0.833680438687589,0.73644578313253,THIS-THAT + AtomNet
+jarvis_spillage,THIS-THAT + AtomNet,raw,13,0.902226121571293,0.796428571428571,THIS-THAT + AtomNet
+jarvis_spillage,THIS-THAT + AtomNet,raw,14,0.97957224396517,0.956023651145602,THIS-THAT + AtomNet
+jarvis_spillage,THIS-THAT + AtomNet,calibrated,7,0.517064234259705,0.516216216216216,THIS-THAT + AtomNet
+jarvis_spillage,THIS-THAT + AtomNet,calibrated,8,0.565960004200144,0.530379746835443,THIS-THAT + AtomNet
+jarvis_spillage,THIS-THAT + AtomNet,calibrated,9,0.633334030228405,0.621523579201935,THIS-THAT + AtomNet
+jarvis_spillage,THIS-THAT + AtomNet,calibrated,10,0.700711880015015,0.668493150684932,THIS-THAT + AtomNet
+jarvis_spillage,THIS-THAT + AtomNet,calibrated,11,0.767549955751331,0.735054347826087,THIS-THAT + AtomNet
+jarvis_spillage,THIS-THAT + AtomNet,calibrated,12,0.835100286370075,0.81267217630854,THIS-THAT + AtomNet
+jarvis_spillage,THIS-THAT + AtomNet,calibrated,13,0.902593085946856,0.909378292939937,THIS-THAT + AtomNet
+jarvis_spillage,THIS-THAT + AtomNet,calibrated,14,0.969169817145382,0.984420080784766,THIS-THAT + AtomNet
+jarvis_mbj,THIS-THAT + CGTNet-R,raw,7,0.517064778687141,0.496124031007752,THIS-THAT + CGTNet
+jarvis_mbj,THIS-THAT + CGTNet-R,raw,8,0.566201727836563,0.586080586080586,THIS-THAT + CGTNet
+jarvis_mbj,THIS-THAT + CGTNet-R,raw,9,0.634457453022923,0.599388379204893,THIS-THAT + CGTNet
+jarvis_mbj,THIS-THAT + CGTNet-R,raw,10,0.700530217371895,0.654986522911051,THIS-THAT + CGTNet
+jarvis_mbj,THIS-THAT + CGTNet-R,raw,11,0.767558600072865,0.736961451247166,THIS-THAT + CGTNet
+jarvis_mbj,THIS-THAT + CGTNet-R,raw,12,0.836411772213943,0.804140127388535,THIS-THAT + CGTNet
+jarvis_mbj,THIS-THAT + CGTNet-R,raw,13,0.905437711638907,0.856209150326797,THIS-THAT + CGTNet
+jarvis_mbj,THIS-THAT + CGTNet-R,raw,14,0.984219600459877,0.972089314194577,THIS-THAT + CGTNet
+jarvis_mbj,THIS-THAT + CGTNet-R,calibrated,7,0.51724220916601,0.511764705882353,THIS-THAT + CGTNet
+jarvis_mbj,THIS-THAT + CGTNet-R,calibrated,8,0.567569180357665,0.601092896174863,THIS-THAT + CGTNet
+jarvis_mbj,THIS-THAT + CGTNet-R,calibrated,9,0.633581795676572,0.640186915887851,THIS-THAT + CGTNet
+jarvis_mbj,THIS-THAT + CGTNet-R,calibrated,10,0.700415132593749,0.684989429175476,THIS-THAT + CGTNet
+jarvis_mbj,THIS-THAT + CGTNet-R,calibrated,11,0.769349724265032,0.79126213592233,THIS-THAT + CGTNet
+jarvis_mbj,THIS-THAT + CGTNet-R,calibrated,12,0.83606825296366,0.849944008958567,THIS-THAT + CGTNet
+jarvis_mbj,THIS-THAT + CGTNet-R,calibrated,13,0.902921836551962,0.904389657245941,THIS-THAT + CGTNet
+jarvis_mbj,THIS-THAT + CGTNet-R,calibrated,14,0.975026243430577,0.982873453853473,THIS-THAT + CGTNet
+jarvis_spillage,THIS-THAT + CGTNet-R,raw,7,0.516634982444459,0.506944444444445,THIS-THAT + CGTNet
+jarvis_spillage,THIS-THAT + CGTNet-R,raw,8,0.567738871502225,0.515202702702703,THIS-THAT + CGTNet
+jarvis_spillage,THIS-THAT + CGTNet-R,raw,9,0.633748984430568,0.594982078853047,THIS-THAT + CGTNet
+jarvis_spillage,THIS-THAT + CGTNet-R,raw,10,0.700366691493375,0.616071428571429,THIS-THAT + CGTNet
+jarvis_spillage,THIS-THAT + CGTNet-R,raw,11,0.767447777858428,0.680635838150289,THIS-THAT + CGTNet
+jarvis_spillage,THIS-THAT + CGTNet-R,raw,12,0.83365635624632,0.760217983651226,THIS-THAT + CGTNet
+jarvis_spillage,THIS-THAT + CGTNet-R,raw,13,0.902393107628029,0.837408312958435,THIS-THAT + CGTNet
+jarvis_spillage,THIS-THAT + CGTNet-R,raw,14,0.979297895921461,0.95492620662146,THIS-THAT + CGTNet
+jarvis_spillage,THIS-THAT + CGTNet-R,calibrated,7,0.516600100278017,0.505208333333333,THIS-THAT + CGTNet
+jarvis_spillage,THIS-THAT + CGTNet-R,calibrated,8,0.566108254055532,0.545691906005222,THIS-THAT + CGTNet
+jarvis_spillage,THIS-THAT + CGTNet-R,calibrated,9,0.634745160330613,0.606922126081582,THIS-THAT + CGTNet
+jarvis_spillage,THIS-THAT + CGTNet-R,calibrated,10,0.699789051884019,0.668373879641485,THIS-THAT + CGTNet
+jarvis_spillage,THIS-THAT + CGTNet-R,calibrated,11,0.765580915790839,0.75094816687737,THIS-THAT + CGTNet
+jarvis_spillage,THIS-THAT + CGTNet-R,calibrated,12,0.833986352582763,0.834042553191489,THIS-THAT + CGTNet
+jarvis_spillage,THIS-THAT + CGTNet-R,calibrated,13,0.903111030032255,0.88962472406181,THIS-THAT + CGTNet
+jarvis_spillage,THIS-THAT + CGTNet-R,calibrated,14,0.971386472863622,0.984293193717278,THIS-THAT + CGTNet
+jarvis_mbj,CGTNet-R,raw,7,0.517400051206019,0.50952380952381,CGTNet
+jarvis_mbj,CGTNet-R,raw,8,0.565900112748945,0.566326530612245,CGTNet
+jarvis_mbj,CGTNet-R,raw,9,0.634674353203346,0.644736842105263,CGTNet
+jarvis_mbj,CGTNet-R,raw,10,0.701564905429733,0.705202312138728,CGTNet
+jarvis_mbj,CGTNet-R,raw,11,0.769396059342819,0.739067055393586,CGTNet
+jarvis_mbj,CGTNet-R,raw,12,0.836210108703445,0.840038314176245,CGTNet
+jarvis_mbj,CGTNet-R,raw,13,0.904637145142662,0.897239263803681,CGTNet
+jarvis_mbj,CGTNet-R,raw,14,0.968732977392977,0.960558896356562,CGTNet
+jarvis_mbj,CGTNet-R,calibrated,7,0.517380969124248,0.527196652719665,CGTNet
+jarvis_mbj,CGTNet-R,calibrated,8,0.567145719075692,0.557235421166307,CGTNet
+jarvis_mbj,CGTNet-R,calibrated,9,0.635226615764174,0.673228346456693,CGTNet
+jarvis_mbj,CGTNet-R,calibrated,10,0.70047144277544,0.709090909090909,CGTNet
+jarvis_mbj,CGTNet-R,calibrated,11,0.771179101593507,0.789232531500573,CGTNet
+jarvis_mbj,CGTNet-R,calibrated,12,0.835359207670572,0.851698425849213,CGTNet
+jarvis_mbj,CGTNet-R,calibrated,13,0.904562285608203,0.922185430463576,CGTNet
+jarvis_mbj,CGTNet-R,calibrated,14,0.961481638426135,0.968085106382979,CGTNet
+jarvis_spillage,CGTNet-R,raw,7,0.516153484150577,0.455072463768116,CGTNet
+jarvis_spillage,CGTNet-R,raw,8,0.566474356681665,0.546407185628743,CGTNet
+jarvis_spillage,CGTNet-R,raw,9,0.633061288996731,0.604379562043796,CGTNet
+jarvis_spillage,CGTNet-R,raw,10,0.699942692551953,0.628698224852071,CGTNet
+jarvis_spillage,CGTNet-R,raw,11,0.766099244390203,0.710164835164835,CGTNet
+jarvis_spillage,CGTNet-R,raw,12,0.834129801598689,0.774936061381074,CGTNet
+jarvis_spillage,CGTNet-R,raw,13,0.900289108626605,0.85979381443299,CGTNet
+jarvis_spillage,CGTNet-R,raw,14,0.976316443694114,0.960139511709018,CGTNet
+jarvis_spillage,CGTNet-R,calibrated,7,0.516106483541804,0.474418604651163,CGTNet
+jarvis_spillage,CGTNet-R,calibrated,8,0.566249288702633,0.56140350877193,CGTNet
+jarvis_spillage,CGTNet-R,calibrated,9,0.633264981857087,0.611708482676225,CGTNet
+jarvis_spillage,CGTNet-R,calibrated,10,0.70019767794299,0.695812807881773,CGTNet
+jarvis_spillage,CGTNet-R,calibrated,11,0.767174905806628,0.761138613861386,CGTNet
+jarvis_spillage,CGTNet-R,calibrated,12,0.834097857189924,0.830034924330617,CGTNet
+jarvis_spillage,CGTNet-R,calibrated,13,0.901313925767541,0.907494145199063,CGTNet
+jarvis_spillage,CGTNet-R,calibrated,14,0.969396729010001,0.98221906116643,CGTNet
+jarvis_mbj,Qwen classifier C1,raw,7,0.51589697983432,0.516014234875445,Qwen classifier C1
+jarvis_mbj,Qwen classifier C1,raw,8,0.566386819421508,0.591800356506239,Qwen classifier C1
+jarvis_mbj,Qwen classifier C1,raw,9,0.634625442638292,0.62956204379562,Qwen classifier C1
+jarvis_mbj,Qwen classifier C1,raw,10,0.702911319072085,0.711615487316422,Qwen classifier C1
+jarvis_mbj,Qwen classifier C1,raw,11,0.767482197593716,0.80064308681672,Qwen classifier C1
+jarvis_mbj,Qwen classifier C1,raw,12,0.836332165510021,0.857983193277311,Qwen classifier C1
+jarvis_mbj,Qwen classifier C1,raw,13,0.903396598917057,0.93921568627451,Qwen classifier C1
+jarvis_mbj,Qwen classifier C1,raw,14,0.971234370061784,0.972697724810401,Qwen classifier C1
+jarvis_mbj,Qwen classifier C1,calibrated,7,0.516684315468869,0.512544802867383,Qwen classifier C1
+jarvis_mbj,Qwen classifier C1,calibrated,8,0.567142050992015,0.579654510556622,Qwen classifier C1
+jarvis_mbj,Qwen classifier C1,calibrated,9,0.634142800620066,0.642578125,Qwen classifier C1
+jarvis_mbj,Qwen classifier C1,calibrated,10,0.701223995306965,0.675757575757576,Qwen classifier C1
+jarvis_mbj,Qwen classifier C1,calibrated,11,0.767681261763562,0.801324503311258,Qwen classifier C1
+jarvis_mbj,Qwen classifier C1,calibrated,12,0.834856480844431,0.848375451263538,Qwen classifier C1
+jarvis_mbj,Qwen classifier C1,calibrated,13,0.90363541017538,0.919371727748691,Qwen classifier C1
+jarvis_mbj,Qwen classifier C1,calibrated,14,0.971395879785959,0.97311292571201,Qwen classifier C1
+jarvis_spillage,Qwen classifier C1,raw,7,0.51642109380478,0.520504731861199,Qwen classifier C1
+jarvis_spillage,Qwen classifier C1,raw,8,0.566912022645786,0.536115569823435,Qwen classifier C1
+jarvis_spillage,Qwen classifier C1,raw,9,0.633782887425546,0.601719197707736,Qwen classifier C1
+jarvis_spillage,Qwen classifier C1,raw,10,0.70031637277219,0.644508670520231,Qwen classifier C1
+jarvis_spillage,Qwen classifier C1,raw,11,0.766025170359312,0.679841897233202,Qwen classifier C1
+jarvis_spillage,Qwen classifier C1,raw,12,0.833987178148099,0.783006535947712,Qwen classifier C1
+jarvis_spillage,Qwen classifier C1,raw,13,0.90222674047167,0.844181459566075,Qwen classifier C1
+jarvis_spillage,Qwen classifier C1,raw,14,0.972746323565354,0.97491219267436,Qwen classifier C1
+jarvis_spillage,Qwen classifier C1,calibrated,7,0.515966815478909,0.516666666666667,Qwen classifier C1
+jarvis_spillage,Qwen classifier C1,calibrated,8,0.56635191940997,0.552845528455285,Qwen classifier C1
+jarvis_spillage,Qwen classifier C1,calibrated,9,0.632972421015042,0.612658227848101,Qwen classifier C1
+jarvis_spillage,Qwen classifier C1,calibrated,10,0.699592449830787,0.656210790464241,Qwen classifier C1
+jarvis_spillage,Qwen classifier C1,calibrated,11,0.766634474190221,0.74234693877551,Qwen classifier C1
+jarvis_spillage,Qwen classifier C1,calibrated,12,0.833452608048461,0.784104389086596,Qwen classifier C1
+jarvis_spillage,Qwen classifier C1,calibrated,13,0.902435906395122,0.9068673565381,Qwen classifier C1
+jarvis_spillage,Qwen classifier C1,calibrated,14,0.968513437114958,0.989905787348587,Qwen classifier C1
+jarvis_mbj,Qwen 1-tok. C1,raw,7,0.514035961570208,0.507936507936508,Qwen generation C1
+jarvis_mbj,Qwen 1-tok. C1,raw,8,0.571684166186657,0.577060931899642,Qwen generation C1
+jarvis_mbj,Qwen 1-tok. C1,raw,9,0.631423909354904,0.653614457831325,Qwen generation C1
+jarvis_mbj,Qwen 1-tok. C1,raw,10,0.70499166804571,0.700361010830325,Qwen generation C1
+jarvis_mbj,Qwen 1-tok. C1,raw,11,0.77806343599472,0.76039603960396,Qwen generation C1
+jarvis_mbj,Qwen 1-tok. C1,raw,12,0.835955782504799,0.822981366459627,Qwen generation C1
+jarvis_mbj,Qwen 1-tok. C1,raw,13,0.90321047192988,0.883777239709443,Qwen generation C1
+jarvis_mbj,Qwen 1-tok. C1,raw,14,0.981978872755262,0.974711623779947,Qwen generation C1
+jarvis_mbj,Qwen 1-tok. C1,calibrated,7,0.512899689622417,0.507936507936508,Qwen generation C1
+jarvis_mbj,Qwen 1-tok. C1,calibrated,8,0.56521648625203,0.577060931899642,Qwen generation C1
+jarvis_mbj,Qwen 1-tok. C1,calibrated,9,0.624506597892133,0.651741293532338,Qwen generation C1
+jarvis_mbj,Qwen 1-tok. C1,calibrated,10,0.694183742529688,0.707364341085271,Qwen generation C1
+jarvis_mbj,Qwen 1-tok. C1,calibrated,11,0.764478525181101,0.771285475792988,Qwen generation C1
+jarvis_mbj,Qwen 1-tok. C1,calibrated,12,0.835922872922432,0.840537944284342,Qwen generation C1
+jarvis_mbj,Qwen 1-tok. C1,calibrated,13,0.903728492052812,0.907936507936508,Qwen generation C1
+jarvis_mbj,Qwen 1-tok. C1,calibrated,14,0.977663733313477,0.977834072197594,Qwen generation C1
+jarvis_spillage,Qwen 1-tok. C1,raw,7,0.520502157585529,0.513846153846154,Qwen generation C1
+jarvis_spillage,Qwen 1-tok. C1,raw,8,0.577688383258921,0.553092182030338,Qwen generation C1
+jarvis_spillage,Qwen 1-tok. C1,raw,9,0.636386283912904,0.578104138851803,Qwen generation C1
+jarvis_spillage,Qwen 1-tok. C1,raw,10,0.703261446274556,0.670378619153675,Qwen generation C1
+jarvis_spillage,Qwen 1-tok. C1,raw,11,0.774334202952332,0.76793893129771,Qwen generation C1
+jarvis_spillage,Qwen 1-tok. C1,raw,12,0.833025722908048,0.830434782608696,Qwen generation C1
+jarvis_spillage,Qwen 1-tok. C1,raw,13,0.899003502401697,0.893530997304582,Qwen generation C1
+jarvis_spillage,Qwen 1-tok. C1,raw,14,0.979719355783946,0.968648648648649,Qwen generation C1
+jarvis_spillage,Qwen 1-tok. C1,calibrated,7,0.513188509478885,0.50418410041841,Qwen generation C1
+jarvis_spillage,Qwen 1-tok. C1,calibrated,8,0.563732980311288,0.549812030075188,Qwen generation C1
+jarvis_spillage,Qwen 1-tok. C1,calibrated,9,0.635090199370027,0.605698529411765,Qwen generation C1
+jarvis_spillage,Qwen 1-tok. C1,calibrated,10,0.701437039816364,0.687593423019432,Qwen generation C1
+jarvis_spillage,Qwen 1-tok. C1,calibrated,11,0.767495358298173,0.771695594125501,Qwen generation C1
+jarvis_spillage,Qwen 1-tok. C1,calibrated,12,0.837976667483517,0.871212121212121,Qwen generation C1
+jarvis_spillage,Qwen 1-tok. C1,calibrated,13,0.902056943865586,0.930197268588771,Qwen generation C1
+jarvis_spillage,Qwen 1-tok. C1,calibrated,14,0.97146278642327,0.976014760147601,Qwen generation C1
+jarvis_mbj,Qwen unconst. gen. C1,raw,7,0.5127212119729982,0.4891304347826087,lora_unconstrained
+jarvis_mbj,Qwen unconst. gen. C1,raw,8,0.5721405855486343,0.5980392156862745,lora_unconstrained
+jarvis_mbj,Qwen unconst. gen. C1,raw,9,0.6314031867979173,0.6360544217687075,lora_unconstrained
+jarvis_mbj,Qwen unconst. gen. C1,raw,10,0.7036268502873426,0.6909413854351687,lora_unconstrained
+jarvis_mbj,Qwen unconst. gen. C1,raw,11,0.7773156618342547,0.7725490196078432,lora_unconstrained
+jarvis_mbj,Qwen unconst. gen. C1,raw,12,0.8359790476186485,0.8114374034003091,lora_unconstrained
+jarvis_mbj,Qwen unconst. gen. C1,raw,13,0.9027281295151154,0.8794587945879458,lora_unconstrained
+jarvis_mbj,Qwen unconst. gen. C1,raw,14,0.9819378096536971,0.9758361573596581,lora_unconstrained
+jarvis_mbj,Qwen unconst. gen. C1,calibrated,7,0.5116925410952986,0.4891304347826087,lora_unconstrained
+jarvis_mbj,Qwen unconst. gen. C1,calibrated,8,0.5716373683206212,0.6166219839142091,lora_unconstrained
+jarvis_mbj,Qwen unconst. gen. C1,calibrated,9,0.6301476844870342,0.5959595959595959,lora_unconstrained
+jarvis_mbj,Qwen unconst. gen. C1,calibrated,10,0.6978726004032486,0.7304492512479202,lora_unconstrained
+jarvis_mbj,Qwen unconst. gen. C1,calibrated,11,0.7673621032947902,0.7705544933078394,lora_unconstrained
+jarvis_mbj,Qwen unconst. gen. C1,calibrated,12,0.8346606081942282,0.8246628131021194,lora_unconstrained
+jarvis_mbj,Qwen unconst. gen. C1,calibrated,13,0.9050382981867792,0.9126040428061831,lora_unconstrained
+jarvis_mbj,Qwen unconst. gen. C1,calibrated,14,0.9783096749551196,0.9794179128477247,lora_unconstrained
+jarvis_mbj,Qwen clf. + CGTNet-R,raw,7,0.5178203776601606,0.5089820359281437,Qwen classifier + CGTNet
+jarvis_mbj,Qwen clf. + CGTNet-R,raw,8,0.5667242850172819,0.5464190981432361,Qwen classifier + CGTNet
+jarvis_mbj,Qwen clf. + CGTNet-R,raw,9,0.6328758490279809,0.6462765957446809,Qwen classifier + CGTNet
+jarvis_mbj,Qwen clf. + CGTNet-R,raw,10,0.7009793991315492,0.7414529914529915,Qwen classifier + CGTNet
+jarvis_mbj,Qwen clf. + CGTNet-R,raw,11,0.7676417222112026,0.7516447368421053,Qwen classifier + CGTNet
+jarvis_mbj,Qwen clf. + CGTNet-R,raw,12,0.8363116110897866,0.8072033898305084,Qwen classifier + CGTNet
+jarvis_mbj,Qwen clf. + CGTNet-R,raw,13,0.9050854113544157,0.9040728831725616,Qwen classifier + CGTNet
+jarvis_mbj,Qwen clf. + CGTNet-R,raw,14,0.9702388886106592,0.9733267877597774,Qwen classifier + CGTNet
+jarvis_mbj,Qwen clf. + CGTNet-R,calibrated,7,0.5174000479694897,0.5114942528735632,Qwen classifier + CGTNet
+jarvis_mbj,Qwen clf. + CGTNet-R,calibrated,8,0.5670192700944491,0.5493975903614458,Qwen classifier + CGTNet
+jarvis_mbj,Qwen clf. + CGTNet-R,calibrated,9,0.6335655505340722,0.6570680628272252,Qwen classifier + CGTNet
+jarvis_mbj,Qwen clf. + CGTNet-R,calibrated,10,0.7006957553889255,0.7466666666666667,Qwen classifier + CGTNet
+jarvis_mbj,Qwen clf. + CGTNet-R,calibrated,11,0.7688340267371907,0.76103500761035,Qwen classifier + CGTNet
+jarvis_mbj,Qwen clf. + CGTNet-R,calibrated,12,0.8362564055142708,0.8281853281853282,Qwen classifier + CGTNet
+jarvis_mbj,Qwen clf. + CGTNet-R,calibrated,13,0.9049454217577257,0.9177489177489178,Qwen classifier + CGTNet
+jarvis_mbj,Qwen clf. + CGTNet-R,calibrated,14,0.9668543895739665,0.9752168525402726,Qwen classifier + CGTNet
+jarvis_mbj,Qwen clf. + AtomNet,raw,7,0.5162497018865441,0.5416666666666666,Qwen classifier + AtomNet
+jarvis_mbj,Qwen clf. + AtomNet,raw,8,0.5665562491390849,0.574750830564784,Qwen classifier + AtomNet
+jarvis_mbj,Qwen clf. + AtomNet,raw,9,0.6350748742460715,0.617363344051447,Qwen classifier + AtomNet
+jarvis_mbj,Qwen clf. + AtomNet,raw,10,0.7024080609248002,0.6968911917098446,Qwen classifier + AtomNet
+jarvis_mbj,Qwen clf. + AtomNet,raw,11,0.7674770009567635,0.7807692307692308,Qwen classifier + AtomNet
+jarvis_mbj,Qwen clf. + AtomNet,raw,12,0.8376842389053449,0.8472418670438473,Qwen classifier + AtomNet
+jarvis_mbj,Qwen clf. + AtomNet,raw,13,0.9039367420644535,0.8760129659643436,Qwen classifier + AtomNet
+jarvis_mbj,Qwen clf. + AtomNet,raw,14,0.9833981302808422,0.9759365600218759,Qwen classifier + AtomNet
+jarvis_mbj,Qwen clf. + AtomNet,calibrated,7,0.5160652226977078,0.5483870967741935,Qwen classifier + AtomNet
+jarvis_mbj,Qwen clf. + AtomNet,calibrated,8,0.5662056421451598,0.5825825825825826,Qwen classifier + AtomNet
+jarvis_mbj,Qwen clf. + AtomNet,calibrated,9,0.6349005703999647,0.6182336182336182,Qwen classifier + AtomNet
+jarvis_mbj,Qwen clf. + AtomNet,calibrated,10,0.7017691147675658,0.7120535714285714,Qwen classifier + AtomNet
+jarvis_mbj,Qwen clf. + AtomNet,calibrated,11,0.7673585281406854,0.8157894736842105,Qwen classifier + AtomNet
+jarvis_mbj,Qwen clf. + AtomNet,calibrated,12,0.8357715532042221,0.8461538461538461,Qwen classifier + AtomNet
+jarvis_mbj,Qwen clf. + AtomNet,calibrated,13,0.9038536819341814,0.8952991452991453,Qwen classifier + AtomNet
+jarvis_mbj,Qwen clf. + AtomNet,calibrated,14,0.9804469407378075,0.9805839416058394,Qwen classifier + AtomNet
+jarvis_mbj,Qwen clf. + ALIGNN,raw,7,0.5167102821388948,0.48717948717948717,Qwen classifier + ALIGNN
+jarvis_mbj,Qwen clf. + ALIGNN,raw,8,0.5683111208220393,0.5851393188854489,Qwen classifier + ALIGNN
+jarvis_mbj,Qwen clf. + ALIGNN,raw,9,0.6348840007198078,0.6329479768786127,Qwen classifier + ALIGNN
+jarvis_mbj,Qwen clf. + ALIGNN,raw,10,0.6990372137377369,0.6817155756207675,Qwen classifier + ALIGNN
+jarvis_mbj,Qwen clf. + ALIGNN,raw,11,0.7687497088844389,0.7464285714285714,Qwen classifier + ALIGNN
+jarvis_mbj,Qwen clf. + ALIGNN,raw,12,0.8349981274211372,0.8239355581127733,Qwen classifier + ALIGNN
+jarvis_mbj,Qwen clf. + ALIGNN,raw,13,0.9040330946457898,0.9166666666666666,Qwen classifier + ALIGNN
+jarvis_mbj,Qwen clf. + ALIGNN,raw,14,0.9802519436908448,0.9779151943462897,Qwen classifier + ALIGNN
+jarvis_mbj,Qwen clf. + ALIGNN,calibrated,7,0.5166319574354102,0.49079754601226994,Qwen classifier + ALIGNN
+jarvis_mbj,Qwen clf. + ALIGNN,calibrated,8,0.5673805761708887,0.5880597014925373,Qwen classifier + ALIGNN
+jarvis_mbj,Qwen clf. + ALIGNN,calibrated,9,0.6349839797707619,0.6511627906976745,Qwen classifier + ALIGNN
+jarvis_mbj,Qwen clf. + ALIGNN,calibrated,10,0.699066926642597,0.6695842450765864,Qwen classifier + ALIGNN
+jarvis_mbj,Qwen clf. + ALIGNN,calibrated,11,0.7694918144129995,0.7523659305993691,Qwen classifier + ALIGNN
+jarvis_mbj,Qwen clf. + ALIGNN,calibrated,12,0.8352593061878875,0.8546059933407325,Qwen classifier + ALIGNN
+jarvis_mbj,Qwen clf. + ALIGNN,calibrated,13,0.9040907412400083,0.9240180296200902,Qwen classifier + ALIGNN
+jarvis_mbj,Qwen clf. + ALIGNN,calibrated,14,0.9786902191610487,0.9794974564513642,Qwen classifier + ALIGNN
+jarvis_spillage,Qwen unconst. gen. C1,raw,7,0.5206369673048413,0.5044378698224852,lora_unconstrained
+jarvis_spillage,Qwen unconst. gen. C1,raw,8,0.5776921726010127,0.5443786982248521,lora_unconstrained
+jarvis_spillage,Qwen unconst. gen. C1,raw,9,0.6367880229334237,0.5824175824175825,lora_unconstrained
+jarvis_spillage,Qwen unconst. gen. C1,raw,10,0.7041626342308392,0.6603351955307263,lora_unconstrained
+jarvis_spillage,Qwen unconst. gen. C1,raw,11,0.7746938964633705,0.7676282051282052,lora_unconstrained
+jarvis_spillage,Qwen unconst. gen. C1,raw,12,0.8338617976175756,0.8405797101449275,lora_unconstrained
+jarvis_spillage,Qwen unconst. gen. C1,raw,13,0.8995713706391516,0.900398406374502,lora_unconstrained
+jarvis_spillage,Qwen unconst. gen. C1,raw,14,0.9793321865264585,0.968228325255789,lora_unconstrained
+jarvis_spillage,Qwen unconst. gen. C1,calibrated,7,0.518504175223746,0.5044378698224852,lora_unconstrained
+jarvis_spillage,Qwen unconst. gen. C1,calibrated,8,0.571200608737185,0.5462184873949579,lora_unconstrained
+jarvis_spillage,Qwen unconst. gen. C1,calibrated,9,0.6329875646663711,0.5997693194925029,lora_unconstrained
+jarvis_spillage,Qwen unconst. gen. C1,calibrated,10,0.6959885051687814,0.6789808917197452,lora_unconstrained
+jarvis_spillage,Qwen unconst. gen. C1,calibrated,11,0.7628258005389427,0.7674772036474165,lora_unconstrained
+jarvis_spillage,Qwen unconst. gen. C1,calibrated,12,0.8348018793486508,0.88,lora_unconstrained
+jarvis_spillage,Qwen unconst. gen. C1,calibrated,13,0.904327128307506,0.9271623672230652,lora_unconstrained
+jarvis_spillage,Qwen unconst. gen. C1,calibrated,14,0.9713445890284076,0.9758364312267658,lora_unconstrained
+jarvis_spillage,Qwen clf. + CGTNet-R,raw,7,0.5168257337821185,0.5484949832775919,Qwen classifier + CGTNet
+jarvis_spillage,Qwen clf. + CGTNet-R,raw,8,0.5686166929678554,0.5131782945736434,Qwen classifier + CGTNet
+jarvis_spillage,Qwen clf. + CGTNet-R,raw,9,0.6334516896949529,0.6385135135135135,Qwen classifier + CGTNet
+jarvis_spillage,Qwen clf. + CGTNet-R,raw,10,0.6999138677005,0.6453804347826086,Qwen classifier + CGTNet
+jarvis_spillage,Qwen clf. + CGTNet-R,raw,11,0.7675297374910128,0.6543046357615894,Qwen classifier + CGTNet
+jarvis_spillage,Qwen clf. + CGTNet-R,raw,12,0.8350320988571447,0.7785547785547785,Qwen classifier + CGTNet
+jarvis_spillage,Qwen clf. + CGTNet-R,raw,13,0.90227608618493,0.8616024973985432,Qwen classifier + CGTNet
+jarvis_spillage,Qwen clf. + CGTNet-R,raw,14,0.9728685703146793,0.9781637717121588,Qwen classifier + CGTNet
+jarvis_spillage,Qwen clf. + CGTNet-R,calibrated,7,0.5169380438677673,0.5397727272727273,Qwen classifier + CGTNet
+jarvis_spillage,Qwen clf. + CGTNet-R,calibrated,8,0.5677702490285894,0.5313351498637602,Qwen classifier + CGTNet
+jarvis_spillage,Qwen clf. + CGTNet-R,calibrated,9,0.6340337952232605,0.6334716459197787,Qwen classifier + CGTNet
+jarvis_spillage,Qwen clf. + CGTNet-R,calibrated,10,0.7003351276251422,0.6598984771573604,Qwen classifier + CGTNet
+jarvis_spillage,Qwen clf. + CGTNet-R,calibrated,11,0.7667748729506549,0.6966824644549763,Qwen classifier + CGTNet
+jarvis_spillage,Qwen clf. + CGTNet-R,calibrated,12,0.8347808476589206,0.8303769401330376,Qwen classifier + CGTNet
+jarvis_spillage,Qwen clf. + CGTNet-R,calibrated,13,0.902552812564031,0.9054325955734407,Qwen classifier + CGTNet
+jarvis_spillage,Qwen clf. + CGTNet-R,calibrated,14,0.9677747678761566,0.9934383202099738,Qwen classifier + CGTNet
+jarvis_spillage,Qwen clf. + AtomNet,raw,7,0.5155038545159467,0.5028248587570622,Qwen classifier + AtomNet
+jarvis_spillage,Qwen clf. + AtomNet,raw,8,0.5670651905958111,0.5497237569060773,Qwen classifier + AtomNet
+jarvis_spillage,Qwen clf. + AtomNet,raw,9,0.6332731014802272,0.6133333333333333,Qwen classifier + AtomNet
+jarvis_spillage,Qwen clf. + AtomNet,raw,10,0.6997685926515054,0.6525198938992043,Qwen classifier + AtomNet
+jarvis_spillage,Qwen clf. + AtomNet,raw,11,0.7680375941359556,0.7275031685678074,Qwen classifier + AtomNet
+jarvis_spillage,Qwen clf. + AtomNet,raw,12,0.8330839031760278,0.7858136300417247,Qwen classifier + AtomNet
+jarvis_spillage,Qwen clf. + AtomNet,raw,13,0.902542873362286,0.8907035175879398,Qwen classifier + AtomNet
+jarvis_spillage,Qwen clf. + AtomNet,raw,14,0.9771955659497364,0.9767088607594937,Qwen classifier + AtomNet
+jarvis_spillage,Qwen clf. + AtomNet,calibrated,7,0.5158306319816982,0.5139240506329114,Qwen classifier + AtomNet
+jarvis_spillage,Qwen clf. + AtomNet,calibrated,8,0.5670011293355787,0.5502577319587629,Qwen classifier + AtomNet
+jarvis_spillage,Qwen clf. + AtomNet,calibrated,9,0.6331311533337954,0.6130177514792899,Qwen classifier + AtomNet
+jarvis_spillage,Qwen clf. + AtomNet,calibrated,10,0.6999574542043011,0.672209026128266,Qwen classifier + AtomNet
+jarvis_spillage,Qwen clf. + AtomNet,calibrated,11,0.7640910283215652,0.7369077306733167,Qwen classifier + AtomNet
+jarvis_spillage,Qwen clf. + AtomNet,calibrated,12,0.8324752752969212,0.8297258297258298,Qwen classifier + AtomNet
+jarvis_spillage,Qwen clf. + AtomNet,calibrated,13,0.9020747940549866,0.9317073170731708,Qwen classifier + AtomNet
+jarvis_spillage,Qwen clf. + AtomNet,calibrated,14,0.9727738861778308,0.9840047393364929,Qwen classifier + AtomNet
+jarvis_spillage,Qwen clf. + ALIGNN,raw,7,0.5170459643568646,0.4773413897280967,Qwen classifier + ALIGNN
+jarvis_spillage,Qwen clf. + ALIGNN,raw,8,0.5663393417097232,0.5145161290322581,Qwen classifier + ALIGNN
+jarvis_spillage,Qwen clf. + ALIGNN,raw,9,0.6330625513854697,0.6045751633986928,Qwen classifier + ALIGNN
+jarvis_spillage,Qwen clf. + ALIGNN,raw,10,0.6991701666813943,0.643344709897611,Qwen classifier + ALIGNN
+jarvis_spillage,Qwen clf. + ALIGNN,raw,11,0.7680090489971455,0.7166666666666667,Qwen classifier + ALIGNN
+jarvis_spillage,Qwen clf. + ALIGNN,raw,12,0.8333167959337376,0.7486263736263736,Qwen classifier + ALIGNN
+jarvis_spillage,Qwen clf. + ALIGNN,raw,13,0.9022773422184954,0.849942726231386,Qwen classifier + ALIGNN
+jarvis_spillage,Qwen clf. + ALIGNN,raw,14,0.9796069841406807,0.9796001631986944,Qwen classifier + ALIGNN
+jarvis_spillage,Qwen clf. + ALIGNN,calibrated,7,0.5172676137766886,0.47002398081534774,Qwen classifier + ALIGNN
+jarvis_spillage,Qwen clf. + ALIGNN,calibrated,8,0.5668104710855536,0.5317997293640054,Qwen classifier + ALIGNN
+jarvis_spillage,Qwen clf. + ALIGNN,calibrated,9,0.6333302217863475,0.6220689655172413,Qwen classifier + ALIGNN
+jarvis_spillage,Qwen clf. + ALIGNN,calibrated,10,0.700444099106278,0.7013372956909361,Qwen classifier + ALIGNN
+jarvis_spillage,Qwen clf. + ALIGNN,calibrated,11,0.7659739094161317,0.7361477572559367,Qwen classifier + ALIGNN
+jarvis_spillage,Qwen clf. + ALIGNN,calibrated,12,0.8341921386779431,0.8085399449035813,Qwen classifier + ALIGNN
+jarvis_spillage,Qwen clf. + ALIGNN,calibrated,13,0.9004073236250904,0.9079254079254079,Qwen classifier + ALIGNN
+jarvis_spillage,Qwen clf. + ALIGNN,calibrated,14,0.9741978751281214,0.9918575063613232,Qwen classifier + ALIGNN

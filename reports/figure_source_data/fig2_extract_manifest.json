@@ -1,0 +1,43 @@
+{
+  "extraction_date": "2026-11-24",
+  "remote_host": "slurm-hkust",
+  "phase2_files_read": 150,
+  "phase3_files_read": 18,
+  "max_abs_diff_vs_published_summaries": 3.885780586188048e-15,
+  "roc_aggregation": "Exact tie-aware ROC per (seed, fold) interpolated onto 201-point FPR grid (0.000..1.000 step 0.005, origin anchored at 0.0); equal-fold arithmetic mean within seed for Phase 2; mean and sample SD (ddof=1) across 3 seeds.",
+  "cm_aggregation": "Sum of outer-fold test confusion counts per seed for Phase 2 (covering N=4,921 Expt-is-metal, N=5,680 Glass) or single test split per seed for Phase 3 (N=3,639 MBJ, N=2,287 Spillage); row-normalized percentages and accuracy mean/SD across 3 seeds.",
+  "files": {
+    "figures/source_data/fig2_a_roc.csv": {
+      "sha256": "dda3d5e2bc8a177a5ed8ca78754f7f6290a37459932b60c04c6b1cad5aec6bfc",
+      "rows": 1005
+    },
+    "figures/source_data/fig2_a_cm.csv": {
+      "sha256": "7b14119c52608c63b6742d1859832e055cd4b73daa2b5cf7390d7da281bcc9e0",
+      "rows": 4
+    },
+    "figures/source_data/fig2_b_roc.csv": {
+      "sha256": "3c780314cff637d380d0f4fe27e0413a8eb94cb1b710d863e2c56130d9150b74",
+      "rows": 1005
+    },
+    "figures/source_data/fig2_b_cm.csv": {
+      "sha256": "f01ae6f7bf01f3123ab28aaaec2ea29722dd5fb4016d7cac17a2ddf75bd4d91e",
+      "rows": 4
+    },
+    "figures/source_data/fig2_c_roc.csv": {
+      "sha256": "81474ee888b8759363e6766499303cc092de2538190bc39002976d90dce1aa28",
+      "rows": 603
+    },
+    "figures/source_data/fig2_c_cm.csv": {
+      "sha256": "a71d1f92cacc0dde789ab3ccd5aafc656043487d11c5335752b53daef4e730ed",
+      "rows": 4
+    },
+    "figures/source_data/fig2_d_roc.csv": {
+      "sha256": "e3a8c81d939301592b503ccb5300f5bd6cd21864afb5e2bcd589c16d04d4b898",
+      "rows": 603
+    },
+    "figures/source_data/fig2_d_cm.csv": {
+      "sha256": "3e62966356d6a73ff593677b4ac925d9b92a77459beb33fef838e82d7dbde494",
+      "rows": 4
+    }
+  }
+}

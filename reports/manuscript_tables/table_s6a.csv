@@ -1,0 +1,31 @@
+dataset,seed,intervention,n,refacc,acc,dacc,protocol
+$\alpha=0.0$,17,Mismatch graph,{2,000},$0.9605$,$0.5085$,$-0.4520$,Strict saved baseline
+$\alpha=0.0$,17,Zero graph emb.,{2,000},$0.9605$,$0.5320$,$-0.4285$,Strict saved baseline
+$\alpha=0.0$,2026,Mismatch graph,{2,000},$0.9360$,$0.5120$,$-0.4240$,Strict saved baseline
+$\alpha=0.0$,2026,Zero graph emb.,{2,000},$0.9360$,$0.4680$,$-0.4680$,Strict saved baseline
+$\alpha=0.0$,42,Mismatch graph,{2,000},$0.9790$,$0.5150$,$-0.4640$,Strict saved baseline
+$\alpha=0.0$,42,Zero graph emb.,{2,000},$0.9790$,$0.5320$,$-0.4470$,Strict saved baseline
+$\alpha=0.5$,17,Mismatch graph,{2,000},$0.9780$,$0.4950$,$-0.4830$,Strict saved baseline
+$\alpha=0.5$,17,Zero graph emb.,{2,000},$0.9780$,$0.5325$,$-0.4455$,Strict saved baseline
+$\alpha=0.5$,2026,Mismatch graph,{2,000},$0.9895$,$0.4995$,$-0.4900$,Strict saved baseline
+$\alpha=0.5$,2026,Zero graph emb.,{2,000},$0.9895$,$0.5325$,$-0.4570$,Strict saved baseline
+$\alpha=0.5$,42,Mismatch graph,{2,000},$0.9880$,$0.4995$,$-0.4885$,Strict saved baseline
+$\alpha=0.5$,42,Zero graph emb.,{2,000},$0.9880$,$0.6800$,$-0.3080$,Strict saved baseline
+$\alpha=1.0$,17,Mismatch graph,{2,000},$1.0000$,$1.0000$,$+0.0000$,Strict saved baseline
+$\alpha=1.0$,17,Zero graph emb.,{2,000},$1.0000$,$1.0000$,$+0.0000$,Strict saved baseline
+$\alpha=1.0$,2026,Mismatch graph,{2,000},$1.0000$,$1.0000$,$+0.0000$,Strict saved baseline
+$\alpha=1.0$,2026,Zero graph emb.,{2,000},$1.0000$,$1.0000$,$+0.0000$,Strict saved baseline
+$\alpha=1.0$,42,Mismatch graph,{2,000},$1.0000$,$1.0000$,$+0.0000$,Strict saved baseline
+$\alpha=1.0$,42,Zero graph emb.,{2,000},$1.0000$,$1.0000$,$+0.0000$,Strict saved baseline
+JARVIS MBJ,17,Mismatch graph,{3,639},$0.8991$,$0.7535$,$-0.1456$,Strict saved baseline
+JARVIS MBJ,17,Zero graph emb.,{3,639},$0.8991$,$0.8948$,$-0.0044$,Strict saved baseline
+JARVIS MBJ,2026,Mismatch graph,{3,639},$0.9033$,$0.8978$,$-0.0055$,Strict saved baseline
+JARVIS MBJ,2026,Zero graph emb.,{3,639},$0.9033$,$0.9011$,$-0.0022$,Strict saved baseline
+JARVIS MBJ,42,Mismatch graph,{3,639},$0.9057$,$0.8912$,$-0.0146$,Strict saved baseline
+JARVIS MBJ,42,Zero graph emb.,{3,639},$0.9057$,$0.9027$,$-0.0030$,Indep. paired diagnostic
+JARVIS Spillage,17,Mismatch graph,{2,287},$0.7814$,$0.7827$,$+0.0013$,Strict saved baseline
+JARVIS Spillage,17,Zero graph emb.,{2,287},$0.7814$,$0.7818$,$+0.0004$,Strict saved baseline
+JARVIS Spillage,2026,Mismatch graph,{2,287},$0.7630$,$0.6467$,$-0.1163$,Strict saved baseline
+JARVIS Spillage,2026,Zero graph emb.,{2,287},$0.7630$,$0.7486$,$-0.0144$,Strict saved baseline
+JARVIS Spillage,42,Mismatch graph,{2,287},$0.7753$,$0.7376$,$-0.0376$,Strict saved baseline
+JARVIS Spillage,42,Zero graph emb.,{2,287},$0.7753$,$0.7534$,$-0.0219$,Strict saved baseline

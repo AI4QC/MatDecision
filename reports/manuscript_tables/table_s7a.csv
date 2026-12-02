@@ -1,0 +1,6 @@
+task,nruns,train,test,splithash,rowshash
+\texttt{geometry\_probe\_alpha\_0},21,{5,000},{2,000},\texttt{ecd0370f1e07...},\texttt{d8b0abb2af1d...}
+\texttt{geometry\_probe\_alpha\_0p5},21,{5,000},{2,000},\texttt{ecd0370f1e07...},\texttt{ee693c767609...}
+\texttt{geometry\_probe\_alpha\_1},21,{5,000},{2,000},\texttt{ecd0370f1e07...},\texttt{4b939ec2e07c...}
+\texttt{phase2\_jarvis\_mbj},94,{10,767/1,077/108},{3,639},\texttt{0e7132ca73af/83afaebd28ec/d817d4032f3d...},\texttt{2329d66d7334/2bb78aa603ef/65cb4be78f7d...}
+\texttt{phase2\_jarvis\_spillage},96,{6,807/681/69},{2,287},\texttt{38e744ab80c3/4646eee0dd3d/a075c467f55e...},\texttt{0486288f48af/5e33b323acdc/876eb507e994...}

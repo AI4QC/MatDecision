@@ -1,0 +1,5 @@
+task,display,stage,train_n,val_n,cal_n,test_n,total_n,pos_frac_note,clusters_test
+expt_is_metal,Expt-is-metal,Composition (5-fold CV),3937,0,197,984,4921,2451/4921 (49.8% pos),
+glass,Glass,Composition (5-fold CV),4544,0,228,1136,5680,4035/5680 (71.0% pos),
+jarvis_mbj,JARVIS MBJ,Structure (Cluster Holdout),10767,1890,1870,3639,18166,test 1665/3639 (45.8% pos),2824.0
+jarvis_spillage,JARVIS Spillage,Structure (Cluster Holdout),6807,1153,1128,2287,11375,test 1634/2287 (71.4% pos),1951.0
