@@ -160,7 +160,6 @@ tests/             单元测试与集成测试
 vendor/cgtnet/     图适配器使用的 CGTNet 源码快照
 data/              数据清单与审计记录（原始数据不进入 Git）
 reports/           第二、三阶段结果表与报告
-paper/             论文大纲与作图脚本
 docs/              实现与接口说明；docs/research/evidence 存放基准记录
 ```
 

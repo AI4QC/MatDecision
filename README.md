@@ -160,7 +160,6 @@ tests/             unit and integration tests
 vendor/cgtnet/     vendored CGTNet source used by the graph adapter
 data/              data manifests and audits (raw data is not in Git)
 reports/           Phase 2 and Phase 3 result tables and reports
-paper/             manuscript outlines and figure scripts
 docs/              implementation and interface notes; docs/research/evidence holds benchmark records
 ```
 
