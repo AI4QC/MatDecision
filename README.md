@@ -153,11 +153,11 @@ Models, graph encoders, representations, fusion strategies, data sources, splitt
 ```text
 src/matdecision/   package: data preparation, models, training, calibration, evaluation
 configs/           experiment, task and data-source configurations
-scripts/           data management, validation and analysis scripts
+scripts/           data management, baselines, experiments, controls and analysis
 tests/             unit and integration tests
 vendor/cgtnet/     vendored CGTNet source used by the graph adapter
 data/              data manifests and audits (raw data is not in Git)
-reports/           Phase 2 and Phase 3 result tables (CSV)
+reports/           result tables: Phase 2, Phase 3, controls and statistics (CSV)
 docs/              implementation and interface notes; docs/research/evidence holds benchmark records
 ```
 
