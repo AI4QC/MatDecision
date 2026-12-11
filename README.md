@@ -10,61 +10,82 @@
 
 Paper: [Semantic Decision Models Fused with Crystal Graphs for Materials Property Prediction](https://arxiv.org/abs/2612.11173) (arXiv:2612.11173).
 
-MatDecision asks what each model contributes when a language model and a graph neural network (GNN) are combined to classify crystals. A decision-tuned language model reads a text description of the material and returns a probability for each class. A periodic GNN reads the crystal graph. The project controls how much structural information the text carries and fuses the two models in different ways. This separates the contributions of **composition**, **lattice** and **atomic geometry**. Accuracy, calibrated uncertainty and inference cost are reported side by side.
+MatDecision is the code and result tables for the paper. It tests compact **semantic decision models** (0.6B–4B parameters) as materials property classifiers. A decision model reads a text prompt describing the material, plus a property question with candidate labels. It returns class probabilities in a single forward pass, without generating any text. The paper fuses this text branch with **3D crystal graph neural networks (GNNs)** and evaluates every model on accuracy, inference cost and temperature-calibrated probability quality.
 
 ## Approach
 
-**Text inputs as an information ladder.** The same crystal is written at three levels of detail:
+**Tasks.** Four binary classification tasks:
 
-| Level | Information in the text (Phase 3) | Closest built-in representation |
-|---|---|---|
-| C0 | Element fractions and number of atoms | `composition`: element fractions only |
-| C1 | C0 + lattice parameters and density | `compact`: element fractions, lattice lengths and angles, volume per atom, density |
-| C2 | C1 + fractional coordinates of every atom | `coordinates`: `compact` + fractional coordinates of every atom |
+| Task | Source | Input | Protocol |
+|---|---|---|---|
+| Expt-is-metal | Matbench v0.1 (4,921 compositions) | composition | five-fold cross-validation |
+| Glass | Matbench v0.1 (5,680 compositions) | composition | five-fold cross-validation |
+| JARVIS MBJ (band gap > 0.01 eV) | JARVIS-DFT, 2022-12-12 snapshot (18,166 crystals) | 3D crystal | one fixed split grouped by reduced formula |
+| JARVIS Spillage (spillage > 0.1) | JARVIS-DFT, 2022-12-12 snapshot (11,375 crystals) | 3D crystal | one fixed split grouped by reduced formula |
 
-The Phase 3 results below used the text formats `geometry_c0_v1`, `geometry_c1_v1` and `geometry_c2_v1` (the `representation` column of [`model_runs.csv`](reports/phase3_20261109/model_runs.csv)). This package ships the closely related `composition`, `compact` and `coordinates` representations; they are not byte-identical to the Phase 3 formats, and in particular `composition` does not include the number of atoms. Identifiers, labels and source text never enter the model input.
+Each task has separate train, validation, calibration and test partitions. Grouping the crystal splits by reduced formula keeps polymorphs in the same partition. Entry IDs, labels and source metadata never enter the model input.
+
+**Text views.** The language-model prompt describes the material at one of three levels of detail:
+
+| View | Content |
+|---|---|
+| C0 | Normalised element fractions, ordered by atomic number (composition tasks) |
+| C1 | C0 + unit-cell lengths and angles, volume per atom and mass density (default for crystal tasks) |
+| C2 | C1 + atomic number and wrapped fractional coordinates of every site (input-view ablation) |
+
+On crystal tasks, every view also gives the total number of atoms in the unit cell.
 
 **Models.**
+- **Decision models:** JevEmbed 0.6B, [THIS-THAT 1.0 (2B)](https://huggingface.co/flock-io/this-that-model-1.0) and Decider 4B v3, fine-tuned with LoRA. THIS-THAT and Decider project the final hidden state onto the candidate-label token embeddings and apply a restricted softmax. JevEmbed scores each class by cosine similarity between the prompt and the label embedding.
+- **Crystal GNNs:** CGTNet-R (periodic cutoff 6.0 Å), AtomNet and ALIGNN, trained from scratch.
+- **Frozen fusion:** the fine-tuned THIS-THAT model and a GNN trained on the same split and seed are both frozen. Each branch embedding passes through LayerNorm, a linear layer and SiLU into 128 dimensions. A linear head classifies the concatenated embeddings.
+- **Baselines:** Roost and LightGBM on composition tasks. On crystal tasks, three parameter-matched Qwen3.5-2B baselines: a linear-head classifier (Qwen-clf), constrained single-token scoring (Qwen-tok) and LoRA free-text generation (Qwen-gen). Qwen-clf is also fused with each GNN.
 
-| Mode | Model | Description |
-|---|---|---|
-| `pure` | Decision model | [THIS-THAT](https://huggingface.co/flock-io/this-that-model-1.0), zero-shot or LoRA fine-tuned. Class probabilities come from the candidate-answer tokens through a restricted softmax, keeping the pretrained decision readout instead of a new random head. |
-| `gnn` | CGTNet-R | Periodic crystal graph network over all periodic neighbours within the cutoff. |
-| `f1` | Concatenation fusion | Concatenates the hidden states of the decision model and the GNN, then classifies them. |
-| `f2` | Graph-token fusion | Pools the GNN node embeddings into 8 graph tokens, projects them to the language-model width and prepends them to the text. |
+**What is in this package.** `matdecision` implements THIS-THAT, CGTNet-R and their fusion: mode `pure` for the decision model, `gnn` for the GNN, and `f1` for frozen concatenation fusion. AtomNet and ALIGNN plug in through [`scripts/baselines/`](scripts/baselines/), which also holds the Roost and LightGBM runners. The package also includes a graph-token fusion mode (`f2`) that the paper does not use. Some code for the Qwen baselines is not in the repository yet; [`scripts/README.md`](scripts/README.md) lists what is missing.
 
-**Evaluation.** Each run reports:
-- accuracy and AUROC;
-- temperature-scaled probabilities, fitted only on a held-out calibration split, with ECE, NLL and Brier score;
-- batch-1 latency and throughput, covering text generation, tokenisation, graph construction and the forward pass.
-
-Splits are grouped by composition or by structure matching, so near-duplicates do not cross between train and test.
+**Evaluation.**
+- **Classification:** accuracy and AUROC.
+- **Probability quality:** NLL, Brier score and 15-bin ECE, measured after post-hoc temperature scaling fitted on the held-out calibration split.
+- **Selective screening:** Risk@80%, the error rate on the 80% most confident predictions, and AURC, the area under the risk–coverage curve.
+- **Cost:** median batch-1 latency (p50), throughput and single-GPU fine-tuning time.
+- **Statistics:** paired comparisons use 2,000 composition-cluster bootstrap resamples. All results are averaged over seeds 17, 42 and 2026.
 
 ## Key results
 
-Phase 3 compares the models on two JARVIS-DFT binary tasks: MBJ band gap and spin–orbit spillage. All language-model inputs use the C1 format. AtomNet, ALIGNN and the Qwen baselines are not part of this package; they were run on the same data split (identical split and row hashes in the CSVs). Values are means over three training seeds on one fixed test split. NLL is computed after temperature scaling, and throughput is measured on the MBJ task at batch size 1.
+Three-seed means, from Table I of the paper.
 
-| Model | MBJ AUROC | MBJ NLL | Spillage AUROC | Spillage NLL | Materials / s |
-|---|---:|---:|---:|---:|---:|
-| THIS-THAT | 0.962 | 0.252 | 0.830 | 0.446 | 10.4 |
-| CGTNet | 0.937 | 0.314 | 0.814 | 0.460 | 113.5 |
-| AtomNet | 0.959 | 0.259 | 0.797 | 0.476 | 111.5 |
-| ALIGNN | 0.950 | 0.278 | 0.834 | 0.439 | 29.4 |
-| THIS-THAT + CGTNet | 0.963 | 0.245 | 0.836 | 0.443 | 9.2 |
-| THIS-THAT + AtomNet | 0.970 | 0.222 | 0.836 | 0.440 | 9.6 |
-| THIS-THAT + ALIGNN | 0.969 | 0.225 | 0.855 | 0.416 | 7.7 |
+**Composition tasks** (five-fold cross-validation, view C0):
 
-- **Lattice helps; coordinates as text do not.** On MBJ, adding lattice information (C0 → C1) raises the decision model's AUROC by 0.010. Adding atomic coordinates as text (C1 → C2) gives no further gain.
-- **Fusion helps.** On both tasks, every fused model has higher AUROC and lower NLL than either of its components.
-- **Fusion costs speed.** A standalone GNN is 3–11 times faster than the decision model. The fused models are about as slow as the decision model alone.
+| Model | Expt-is-metal AUROC | Glass AUROC | Latency p50 (ms) |
+|---|---:|---:|---:|
+| Decider 4B v3 | 0.961 | 0.886 | 193 |
+| THIS-THAT 1.0 (2B) | 0.954 | 0.881 | 144 |
+| JevEmbed 0.6B | 0.944 | 0.854 | 89.7 |
+| Roost | 0.957 | 0.901 | 14.0 |
+| LightGBM | 0.958 | 0.931 | CPU |
 
-The full results are in [`reports/phase3_20261109/`](reports/phase3_20261109/README.md):
-- full tables and per-seed results;
-- low-data and synthetic-geometry experiments;
-- 30 mechanism interventions, such as replacing a material's graph with the graph of another material that has the same composition;
-- Qwen-based language-model baselines.
+The latency column shows Expt-is-metal values.
 
-The seed standard deviations reflect training variance on a single split. They are not confidence intervals.
+**Crystal tasks** (grouped holdout, view C1):
+
+| Model | MBJ AUROC | MBJ NLL | MBJ Risk@80% | Spillage AUROC | Spillage NLL | Spillage Risk@80% | MBJ materials / s |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| THIS-THAT | 0.962 | 0.252 | 0.046 | 0.830 | 0.446 | 0.178 | 10.4 |
+| Qwen-clf | 0.943 | 0.307 | 0.070 | 0.825 | 0.452 | 0.176 | 10.2 |
+| Qwen-gen | 0.961 | 0.253 | 0.048 | 0.814 | 0.459 | 0.188 | 4.26 |
+| CGTNet-R | 0.937 | 0.314 | 0.070 | 0.814 | 0.460 | 0.179 | 114 |
+| AtomNet | 0.959 | 0.259 | 0.047 | 0.797 | 0.476 | 0.191 | 112 |
+| ALIGNN | 0.950 | 0.278 | 0.057 | 0.834 | 0.439 | 0.172 | 29.4 |
+| THIS-THAT + CGTNet-R | 0.963 | 0.245 | 0.043 | 0.836 | 0.443 | 0.170 | 9.15 |
+| THIS-THAT + AtomNet | **0.970** | **0.222** | **0.034** | 0.836 | 0.440 | 0.167 | 9.61 |
+| THIS-THAT + ALIGNN | 0.969 | 0.225 | 0.035 | **0.855** | **0.416** | **0.149** | 7.69 |
+
+- **Decision models without text generation.** On composition tasks, the decision models match dedicated predictors on Expt-is-metal. On Glass, LightGBM and Roost stay ahead. Going from THIS-THAT (2B) to JevEmbed (0.6B) cuts median latency by about 38% and fine-tuning time by 27–38%. On crystal tasks, THIS-THAT matches or beats the parameter-matched Qwen baselines without autoregressive decoding.
+- **Frozen fusion helps every combination.** All six THIS-THAT + GNN models beat both of their unimodal parts in mean accuracy and AUROC. The paired 95% intervals against each standalone GNN all lie above zero. Against standalone THIS-THAT, five of the six intervals exclude zero.
+- **Better probabilities and screening.** Against text alone, fusion lowers calibrated NLL by up to 12% and Brier score by up to 13%. On the 80% most confident MBJ crystals, AtomNet fusion lowers the error rate from 4.6% to 3.4%.
+- **Geometry needs a graph.** Adding unit-cell parameters (C0 → C1) raises THIS-THAT AUROC on MBJ by 0.010. Adding atomic coordinates as text (C1 → C2) gives no further gain. On synthetic crystals with purely geometric labels, text-only models stay near chance, while the GNN and the fused model reach 0.99 AUROC.
+
+The CSV tables behind these results, including per-seed runs, input-view ablations, low-data curves, synthetic-geometry experiments, graph perturbation tests, Qwen controls and the paired bootstrap intervals, are in [`reports/`](reports/README.md).
 
 ## Installation
 
@@ -161,7 +182,7 @@ scripts/           data management, baselines, experiments, controls and analysi
 tests/             unit and integration tests
 vendor/cgtnet/     vendored CGTNet source used by the graph adapter
 data/              data manifests and audits (raw data is not in Git)
-reports/           result tables: Phase 2, Phase 3, controls and statistics (CSV)
+reports/           result tables: composition tasks, crystal tasks, controls and statistics (CSV)
 docs/              implementation and interface notes; docs/research/evidence holds benchmark records
 ```
 
