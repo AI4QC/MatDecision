@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "MatDecision"
+type: software
+license: MIT
+repository-code: "https://github.com/AI4QC/MatDecision"
+url: "https://arxiv.org/abs/2612.11173"
+authors:
+  - family-names: Ting
+    given-names: Hiuyu
+  - family-names: Song
+    given-names: Zhilong
+  - family-names: Cheng
+    given-names: Lixue
+preferred-citation:
+  type: article
+  title: "Semantic Decision Models Fused with Crystal Graphs for Materials Property Prediction"
+  authors:
+    - family-names: Ting
+      given-names: Hiuyu
+    - family-names: Song
+      given-names: Zhilong
+    - family-names: Cheng
+      given-names: Lixue
+  year: 2026
+  journal: "arXiv preprint"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.11173"
+  url: "https://arxiv.org/abs/2612.11173"

@@ -6,6 +6,10 @@
 
 **Decision-tuned language models and crystal graph neural networks for materials property classification.**
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.11173-b31b1b.svg)](https://arxiv.org/abs/2612.11173)
+
+Paper: [Semantic Decision Models Fused with Crystal Graphs for Materials Property Prediction](https://arxiv.org/abs/2612.11173) (arXiv:2612.11173).
+
 MatDecision asks what each model contributes when a language model and a graph neural network (GNN) are combined to classify crystals. A decision-tuned language model reads a text description of the material and returns a probability for each class. A periodic GNN reads the crystal graph. The project controls how much structural information the text carries and fuses the two models in different ways. This separates the contributions of **composition**, **lattice** and **atomic geometry**. Accuracy, calibrated uncertainty and inference cost are reported side by side.
 
 ## Approach
@@ -159,6 +163,22 @@ vendor/cgtnet/     vendored CGTNet source used by the graph adapter
 data/              data manifests and audits (raw data is not in Git)
 reports/           result tables: Phase 2, Phase 3, controls and statistics (CSV)
 docs/              implementation and interface notes; docs/research/evidence holds benchmark records
+```
+
+## Citation
+
+If you use MatDecision, please cite:
+
+```bibtex
+@misc{ting2026semanticdecisionmodelsfused,
+  title         = {Semantic Decision Models Fused with Crystal Graphs for Materials Property Prediction},
+  author        = {Hiuyu Ting and Zhilong Song and Lixue Cheng},
+  year          = {2026},
+  eprint        = {2612.11173},
+  archivePrefix = {arXiv},
+  primaryClass  = {cond-mat.mtrl-sci},
+  url           = {https://arxiv.org/abs/2612.11173}
+}
 ```
 
 ## License
