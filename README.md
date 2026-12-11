@@ -4,7 +4,7 @@
 
 # MatDecision
 
-**Decision-tuned language models and crystal graph neural networks for materials property classification.**
+**Semantic decision models fused with crystal graphs for materials property prediction.**
 
 [![arXiv](https://img.shields.io/badge/arXiv-2612.11173-b31b1b.svg)](https://arxiv.org/abs/2612.11173)
 
