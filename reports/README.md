@@ -14,10 +14,11 @@ Result tables (CSV) behind the paper [arXiv:2612.11173](https://arxiv.org/abs/26
   - `token_budget_summary.csv`: token lengths of each text view per model family and partition.
   - `training_curves.csv`: per-epoch training and validation losses.
   - `same_composition_coverage.csv`: coverage of same-composition donor structures for the graph-swap intervention.
-- `CHECKSUMS.txt`: BLAKE2b and MD5 digests and byte sizes for every file in `data/` and `reports/`. Verify with:
+- `CHECKSUMS.txt`: SHA-256 digests for every file in `data/` and `reports/`. Verify with:
 
   ```bash
   python scripts/analysis/generate_data_checksums.py --verify
+  # or: sha256sum -c reports/CHECKSUMS.txt (macOS: shasum -a 256 -c reports/CHECKSUMS.txt)
   ```
 
 The three-objective summary and the fusion joint-gain table are in [`docs/research/evidence/2026-11-10/`](../docs/research/evidence/2026-11-10/).

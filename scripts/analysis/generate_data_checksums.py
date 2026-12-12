@@ -1,9 +1,9 @@
-"""Generate and verify BLAKE2b and MD5 checksums for MatDecision data and reports.
+"""Generate and verify SHA-256 checksums for MatDecision data and reports.
 
 Scans all regular files under ``data/`` and ``reports/`` (excluding
 ``reports/CHECKSUMS.txt`` itself and hidden macOS ``.DS_Store`` files),
-computes deterministic 64-byte BLAKE2b and 32-char MD5 digests alongside
-byte sizes, and writes ``reports/CHECKSUMS.txt``.
+computes SHA-256 digests, and writes ``reports/CHECKSUMS.txt`` in standard
+``sha256sum`` format.
 
 Usage:
     python scripts/analysis/generate_data_checksums.py
@@ -39,57 +39,47 @@ def iter_target_files(repo_root: Path, output_path: Path) -> list[Path]:
     return sorted(files, key=lambda p: p.relative_to(repo_root).as_posix())
 
 
-def hash_file(path: Path) -> tuple[str, str, int]:
-    """Compute (blake2b_hex, md5_hex, byte_size) for a single file."""
-    b2b = hashlib.blake2b()
-    md5 = hashlib.md5()
-    size = 0
+def hash_file(path: Path) -> str:
+    """Compute the SHA-256 hex digest for a single file."""
+    sha256 = hashlib.sha256()
     with path.open("rb") as handle:
         while chunk := handle.read(CHUNK_SIZE):
-            b2b.update(chunk)
-            md5.update(chunk)
-            size += len(chunk)
-    return b2b.hexdigest(), md5.hexdigest(), size
+            sha256.update(chunk)
+    return sha256.hexdigest()
 
 
 def write_checksums(repo_root: Path, output_path: Path) -> int:
-    """Compute hashes for all target files and write reports/CHECKSUMS.txt."""
+    """Compute SHA-256 hashes for all target files and write reports/CHECKSUMS.txt."""
     files = iter_target_files(repo_root, output_path)
     lines = [
-        "# MatDecision data and quantitative results checksums",
-        "# Format: <blake2b_hex>\\t<md5_hex>\\t<bytes>\\t<relative_path>",
+        f"{hash_file(path)}  {path.relative_to(repo_root).as_posix()}"
+        for path in files
     ]
-    for path in files:
-        b2b_hex, md5_hex, size = hash_file(path)
-        rel = path.relative_to(repo_root).as_posix()
-        lines.append(f"{b2b_hex}\t{md5_hex}\t{size}\t{rel}")
     output_path.parent.mkdir(parents=True, exist_ok=True)
     output_path.write_text("\n".join(lines) + "\n", encoding="utf-8")
     return len(files)
 
 
 def verify_checksums(repo_root: Path, checksum_path: Path) -> tuple[int, list[str]]:
-    """Verify every recorded BLAKE2b, MD5, and byte size against disk."""
+    """Verify every recorded SHA-256 digest against disk."""
     errors: list[str] = []
     checked = 0
     for lineno, raw in enumerate(checksum_path.read_text(encoding="utf-8").splitlines(), start=1):
         line = raw.strip()
         if not line or line.startswith("#"):
             continue
-        parts = line.split("\t")
-        if len(parts) != 4:
+        if "  " not in line:
             errors.append(f"Line {lineno}: malformed entry: {raw}")
             continue
-        exp_b2b, exp_md5, exp_size_str, rel = parts
+        exp_sha256, rel = line.split("  ", 1)
         target = repo_root / rel
         if not target.is_file():
             errors.append(f"Missing file: {rel}")
             continue
-        actual_b2b, actual_md5, actual_size = hash_file(target)
-        if actual_b2b != exp_b2b or actual_md5 != exp_md5 or str(actual_size) != exp_size_str:
+        actual_sha256 = hash_file(target)
+        if actual_sha256 != exp_sha256:
             errors.append(
-                f"Mismatch for {rel}: expected ({exp_b2b[:12]}..., {exp_md5}, {exp_size_str}), "
-                f"got ({actual_b2b[:12]}..., {actual_md5}, {actual_size})"
+                f"Mismatch for {rel}: expected {exp_sha256[:12]}..., got {actual_sha256[:12]}..."
             )
         checked += 1
     return checked, errors
@@ -108,7 +98,7 @@ def main() -> int:
             for err in errors:
                 print(f"ERROR: {err}")
             return 1
-        print(f"Verified {checked} files (BLAKE2b + MD5 + size): OK")
+        print(f"Verified {checked} files (SHA-256): OK")
         return 0
 
     count = write_checksums(args.repo_root.resolve(), args.output.resolve())
