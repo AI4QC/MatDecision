@@ -1,6 +1,18 @@
 # Data directory
 
-**2026-10-26 next-stage delivery:** 100 data/cache files, including the complete Matbench, three JARVIS snapshots, five official classification protocols, and two sets of structure-bound data: one that keeps the official splits and one that removes cross-split duplicate IDs. Attachments are in [data-v2026.10.26](https://github.com/AI4QC/matdicision/releases/tag/data-v2026.10.26); see the [data delivery notes](PHASE2_DATA.md) and the [full manifest](phase2_manifest.json). The first-stage data description below remains valid.
+## Latest GitHub Release archives
+
+Processed datasets, splits, per-material predictions, inference-time graph intervention outputs and control-experiment artifacts are distributed in the [latest GitHub Release](https://github.com/AI4QC/MatDecision/releases/latest) (indexed in [releases/latest.json](releases/latest.json) with [SHA256SUMS](https://github.com/AI4QC/MatDecision/releases/latest/download/SHA256SUMS)):
+
+| Archive | Unpacks into | Contents |
+|---|---|---|
+| [`matdecision-phase2-data-2026-10-26.tar.gz`](https://github.com/AI4QC/MatDecision/releases/latest/download/matdecision-phase2-data-2026-10-26.tar.gz) | `data/` | Processed Matbench composition datasets, JARVIS snapshots and splits |
+| [`matdecision-phase3-data-2026-12-12.tar.gz`](https://github.com/AI4QC/MatDecision/releases/latest/download/matdecision-phase3-data-2026-12-12.tar.gz) | `raw-data/phase3/` | All 18 processed datasets and splits (`rows.jsonl`, `split.json`, `task.json`) for `reports/phase3_20261109/model_runs.csv` |
+| [`matdecision-phase3-predictions-2026-12-12.tar.gz`](https://github.com/AI4QC/MatDecision/releases/latest/download/matdecision-phase3-predictions-2026-12-12.tar.gz) | `raw-data/phase3/` | Per-material calibration and test predictions for all 253 main runs |
+| [`matdecision-phase3-mechanism-2026-12-12.tar.gz`](https://github.com/AI4QC/MatDecision/releases/latest/download/matdecision-phase3-mechanism-2026-12-12.tar.gz) | `raw-data/phase3/` | Inference-time graph intervention summaries and predictions (30 interventions) |
+| [`matdecision-controls-2026-12-12.tar.gz`](https://github.com/AI4QC/MatDecision/releases/latest/download/matdecision-controls-2026-12-12.tar.gz) | `raw-data/controls/` | Supplementary controls: 5-fold outer splits (`outer-folds/`), 18 `qwen-f1` runs and 10 `open-gen` runs |
+
+**2026-10-26 next-stage delivery:** 100 data/cache files, including the complete Matbench, three JARVIS snapshots, five official classification protocols, and two sets of structure-bound data: one that keeps the official splits and one that removes cross-split duplicate IDs. Attachments are in the [latest GitHub Release](https://github.com/AI4QC/MatDecision/releases/latest); see the [data delivery notes](PHASE2_DATA.md) and the [full manifest](phase2_manifest.json). The first-stage data description below remains valid.
 
 All manifest paths are relative to the repository root. [sources.yaml](../configs/data/sources.yaml) defines the data entry points, and [manifest.json](manifest.json) records the source URL, size and SHA-256 of every file.
 
@@ -23,4 +35,4 @@ python scripts/manage_data.py status --group prepared
 
 The script resolves the repository root relative to its own location and does not depend on the caller's current working directory. By default, `fetch` restores the raw data from upstream; it does not try to download model weights or start training.
 
-All raw data and graph caches are also stored as two attachments in the [data Release](https://github.com/AI4QC/matdicision/releases/tag/data-v2026.09.29). The attachments contain only data files listed in the manifest, under `data/raw/` and `data/prepared/` respectively; unpack them at the repository root. Download, archive verification and unpacking commands are in the [project README](../README.md). The SHA-256 of each archive is published with the Release in `SHA256SUMS`; after unpacking, run the per-file verification above.
+All raw data and graph caches are also stored as attachments in the [latest GitHub Release](https://github.com/AI4QC/MatDecision/releases/latest). Unpack the archives at the repository root. Download, archive verification and unpacking commands are in the [project README](../README.md). The SHA-256 of each archive is published with the Release in `SHA256SUMS`; after unpacking, run the per-file verification above.

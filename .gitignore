@@ -11,6 +11,7 @@ __pycache__/
 /checkpoints/
 /data/raw/
 /data/prepared/
+/raw-data/
 *.part
 *.egg-info/
 .venv-gpu/

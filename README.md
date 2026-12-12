@@ -110,20 +110,43 @@ The smoke test runs `pure`, `gnn`, `f1` and `f2` end to end on synthetic crystal
 
 ## Data
 
-Git holds only the data manifests ([`data/manifest.json`](data/manifest.json)): source URLs, sizes and SHA-256 hashes. The data files themselves are release attachments:
-- all 13 Matbench v0.1 tasks;
-- JARVIS-DFT snapshots;
-- Matbench Discovery files;
-- optional graph caches.
+Git holds only the data manifests ([`data/manifest.json`](data/manifest.json) and [`data/releases/latest.json`](data/releases/latest.json)): source URLs, sizes and SHA-256 hashes. Processed datasets, splits, per-material predictions and intervention outputs are hosted in the [latest GitHub Release](https://github.com/AI4QC/MatDecision/releases/latest):
+- processed datasets and train/val/cal/test splits for the composition and 3D crystal benchmarks, synthetic geometry benchmarks and low-data splits (`matdecision-phase2-data-2026-10-26.tar.gz`, `matdecision-phase3-data-2026-12-12.tar.gz`);
+- per-material calibration and test predictions for all 253 main runs (`matdecision-phase3-predictions-2026-12-12.tar.gz`);
+- inference-time graph intervention outputs for all 30 interventions (`matdecision-phase3-mechanism-2026-12-12.tar.gz`);
+- supplementary control experiment splits and predictions (`matdecision-controls-2026-12-12.tar.gz`, covering `outer-folds`, `qwen-f1` and `open-gen`);
+- combined checksums (`SHA256SUMS`).
 
-To restore and verify the data:
+To download, verify and unpack the release archives at the repository root:
+
+```bash
+BASE="https://github.com/AI4QC/MatDecision/releases/latest/download"
+for f in \
+  SHA256SUMS \
+  matdecision-phase2-data-2026-10-26.tar.gz \
+  matdecision-phase3-data-2026-12-12.tar.gz \
+  matdecision-phase3-predictions-2026-12-12.tar.gz \
+  matdecision-phase3-mechanism-2026-12-12.tar.gz \
+  matdecision-controls-2026-12-12.tar.gz; do
+  curl -fLO "${BASE}/${f}"
+done
+sha256sum -c SHA256SUMS
+for f in matdecision-*.tar.gz; do tar -xzf "$f"; done
+
+# Verify paired bootstrap intervals directly against the unpacked predictions
+python scripts/analysis/paired_bootstrap.py \
+  --report-dir reports/phase3_20261109 \
+  --path-prefix =raw-data/phase3/
+```
+
+To restore raw upstream datasets directly from their original sources instead:
 
 ```bash
 python scripts/manage_data.py fetch            # download raw data from upstream sources
 python scripts/manage_data.py verify --all     # check every file against the manifest
 ```
 
-`fetch --group matbench` or `fetch --group jarvis` restores only that subset. Downloads use pinned URLs and checksums and never overwrite a file that fails its checksum. [`data/README.md`](data/README.md) has the full inventory and the release attachments.
+`fetch --group matbench` or `fetch --group jarvis` restores only that subset. Downloads use pinned URLs and checksums and never overwrite a file that fails its checksum. [`data/README.md`](data/README.md) has the full inventory and release archive table.
 
 ## Usage
 

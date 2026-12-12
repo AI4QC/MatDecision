@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "updated_on": "2026-12-12",
+  "repository": "AI4QC/MatDecision",
+  "release_url": "https://github.com/AI4QC/MatDecision/releases/latest",
+  "checksums_url": "https://github.com/AI4QC/MatDecision/releases/latest/download/SHA256SUMS",
+  "weights_included": false,
+  "archives": [
+    {
+      "name": "matdecision-phase2-data-2026-10-26.tar.gz",
+      "bytes": 155881905,
+      "sha256": "23aa668eab05cef80da677702dd1e313822e5a7db0333546fd3528a26d79efb4",
+      "unpack_root": "data/",
+      "description": "Processed Matbench composition datasets, JARVIS snapshots, and splits.",
+      "download_url": "https://github.com/AI4QC/MatDecision/releases/latest/download/matdecision-phase2-data-2026-10-26.tar.gz"
+    },
+    {
+      "name": "matdecision-phase3-data-2026-12-12.tar.gz",
+      "bytes": 86128444,
+      "sha256": "3ad0b003505fca53b938fb478344581844aab681fcf191bd091fb0b943eab7f9",
+      "unpack_root": "raw-data/phase3/",
+      "description": "All 18 processed datasets and splits (rows.jsonl, split.json, task.json) referenced by reports/phase3_20261109/model_runs.csv.",
+      "download_url": "https://github.com/AI4QC/MatDecision/releases/latest/download/matdecision-phase3-data-2026-12-12.tar.gz"
+    },
+    {
+      "name": "matdecision-phase3-predictions-2026-12-12.tar.gz",
+      "bytes": 119315834,
+      "sha256": "0b1704011a0eebc95dcb6e5b68c81288a01963b54fe50f4f9b824a31859f3416",
+      "unpack_root": "raw-data/phase3/",
+      "description": "Per-material calibration and test predictions and run metrics for all 253 runs in reports/phase3_20261109/model_runs.csv.",
+      "download_url": "https://github.com/AI4QC/MatDecision/releases/latest/download/matdecision-phase3-predictions-2026-12-12.tar.gz"
+    },
+    {
+      "name": "matdecision-phase3-mechanism-2026-12-12.tar.gz",
+      "bytes": 3719652,
+      "sha256": "37d87520d9b728ba61ef2bfc3cf6fa0edab533dab37893fdb43fd6ff4070f679",
+      "unpack_root": "raw-data/phase3/",
+      "description": "Inference-time graph intervention summaries and per-material predictions for all 30 interventions in reports/phase3_20261109/mechanism_results.csv.",
+      "download_url": "https://github.com/AI4QC/MatDecision/releases/latest/download/matdecision-phase3-mechanism-2026-12-12.tar.gz"
+    },
+    {
+      "name": "matdecision-controls-2026-12-12.tar.gz",
+      "bytes": 20010324,
+      "sha256": "e7e27b1a0d15156cfa8e32c1a3e8b87e3d306097929402f7cb2be835c93c4883",
+      "unpack_root": "raw-data/controls/",
+      "description": "Supplementary control experiment artifacts: 5-fold outer splits (outer-folds/), 18 Qwen+GNN F1 runs (qwen-f1/), and 10 open-generation runs (open-gen/).",
+      "download_url": "https://github.com/AI4QC/MatDecision/releases/latest/download/matdecision-controls-2026-12-12.tar.gz"
+    }
+  ]
+}

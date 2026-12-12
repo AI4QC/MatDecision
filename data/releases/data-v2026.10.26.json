@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "prepared_on": "2026-10-26",
-  "repository": "AI4QC/matdicision",
+  "repository": "AI4QC/MatDecision",
   "planned_tag": "data-v2026.10.26",
   "status": "all_assets_uploaded_and_remote_sha256_verified",
   "uploaded": true,
@@ -37,7 +37,7 @@
       ],
       "release_tag": "data-v2026.10.26",
       "asset_id": 678231021,
-      "download_url": "https://github.com/AI4QC/Matdicision/releases/download/untagged-c963ae34eb7efc974927/matdecision-phase2-data-2026-10-26.tar.gz",
+      "download_url": "https://github.com/AI4QC/MatDecision/releases/latest/download/matdecision-phase2-data-2026-10-26.tar.gz",
       "remote_sha256_verified": true
     },
     {
@@ -156,7 +156,7 @@
   "weights_included": false,
   "model_training_launched": false,
   "release_id": 424275930,
-  "release_url": "https://github.com/AI4QC/Matdicision/releases/tag/data-v2026.10.26",
+  "release_url": "https://github.com/AI4QC/MatDecision/releases/latest",
   "distribution": "New phase2 archive and combined checksums in data-v2026.10.26; unchanged raw/prepared archives reused from data-v2026.09.29.",
   "checksum_asset_id": 678231048,
   "checksum_sha256": "a7a5ac1ebc22292d3be605e5860be9426943bb6768eff8650c840948ea2e1deb"
